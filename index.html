@@ -1,3 +1,2115 @@
-<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>云南去哪儿 · 选点地图</title><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"><script defer src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script><script defer src="map.js"></script><header><nav><a href="index.html">云南选点</a><a href="research.md">研究底稿</a></nav></header><main><section class="hero"><div><p class="kicker">云南旅行研究</p><h1>云南去哪儿</h1><p class="lead">按片区比较风景、季节与交通成本，挑出值得为它留时间的地方。</p><a class="primary" href="#selection">查看候选地图</a></div><figure><img src="snow-mountain.webp" alt="从丽江眺望玉龙雪山"><figcaption>从丽江眺望玉龙雪山</figcaption></figure></section>
-<section class="choices"><h2>先比较这几种取舍</h2><ul><li><strong>湖边慢走</strong> 洱海西岸重骑行与村落，抚仙湖适合昆明周边留白，泸沽湖需要留公路和过夜时间。</li><li><strong>雪山和高原</strong> 玉龙雪山看索道与风，飞来寺看能见度和公路投入，独克宗适合减少当天活动量。</li><li><strong>雨林、茶村或梯田</strong> 版纳植物园易按半天或一天取舍，景迈山与元阳更依赖末段接驳和过夜。</li></ul></section>
-<section id="selection"><h2>候选地图</h2><p>点位用于比较地理位置。景区实际入口与上车点按出行日复核。住区和交通枢纽见对应地点。</p><div class="filters"><label>片区 <select id="region"><option value="">全部片区</option><option value="center">滇中</option><option value="northwest">滇西北</option><option value="south">滇南</option><option value="tropical">普洱与版纳</option><option value="west">滇西</option><option value="east">滇东和滇东南</option></select></label><label>选点判断 <select id="grade"><option value="">全部</option><option>专程</option><option>顺路</option><option>看条件</option></select></label><output id="count" aria-live="polite">24 个候选</output></div><div id="map" aria-label="云南候选地图"><p>底图未载入时可以直接浏览下方候选列表。</p></div><div class="cards"><article id="spot-1" data-group="center" data-grade="顺路"><small>滇中 · 顺路</small><h3><a href="spots/1.html">翠湖与昆明老城</a></h3><p>翠湖、街巷和馆舍，适合抵达日或中转留白</p><p class="meta">昆明站／昆明南站 · 建议留 半天</p><button class="locate" data-id="1">地图定位</button></article><article id="spot-2" data-group="center" data-grade="顺路"><small>滇中 · 顺路</small><h3><a href="spots/2.html">石林</a></h3><p>喀斯特石峰，适合想看地貌的人</p><p class="meta">石林西站／昆明 · 建议留 半天至一天</p><button class="locate" data-id="2">地图定位</button></article><article id="spot-3" data-group="center" data-grade="看条件"><small>滇中 · 看条件</small><h3><a href="spots/3.html">抚仙湖</a></h3><p>开阔湖面，适合想把节奏放慢的人</p><p class="meta">昆明南站／澄江 · 建议留 半天至一天</p><button class="locate" data-id="3">地图定位</button></article><article id="spot-4" data-group="northwest" data-grade="专程"><small>滇西北 · 专程</small><h3><a href="spots/4.html">洱海西岸</a></h3><p>龙龛至才村骑行，湖面和村落可组合</p><p class="meta">大理站 · 建议留 半天至一天</p><button class="locate" data-id="4">地图定位</button></article><article id="spot-5" data-group="northwest" data-grade="顺路"><small>滇西北 · 顺路</small><h3><a href="spots/5.html">喜洲</a></h3><p>白族民居和田间步行</p><p class="meta">大理站 · 建议留 半天</p><button class="locate" data-id="5">地图定位</button></article><article id="spot-6" data-group="northwest" data-grade="看条件"><small>滇西北 · 看条件</small><h3><a href="spots/6.html">沙溪</a></h3><p>寺登街、桥与河谷，适合慢逛和过夜</p><p class="meta">剑川／大理／丽江 · 建议留 一晚起</p><button class="locate" data-id="6">地图定位</button></article><article id="spot-7" data-group="northwest" data-grade="顺路"><small>滇西北 · 顺路</small><h3><a href="spots/7.html">丽江古城</a></h3><p>大研看古城水系，白沙与束河是不同聚落</p><p class="meta">丽江站 · 建议留 半天至一天</p><button class="locate" data-id="7">地图定位</button></article><article id="spot-8" data-group="northwest" data-grade="专程"><small>滇西北 · 专程</small><h3><a href="spots/8.html">玉龙雪山</a></h3><p>近距离雪山、索道和蓝月谷</p><p class="meta">丽江城区 · 建议留 一天</p><button class="locate" data-id="8">地图定位</button></article><article id="spot-9" data-group="northwest" data-grade="看条件"><small>滇西北 · 看条件</small><h3><a href="spots/9.html">虎跳峡</a></h3><p>上虎跳观景和高路徒步是两种投入</p><p class="meta">丽江／香格里拉 · 建议留 半天／徒步另留</p><button class="locate" data-id="9">地图定位</button></article><article id="spot-10" data-group="northwest" data-grade="顺路"><small>滇西北 · 顺路</small><h3><a href="spots/10.html">独克宗与松赞林</a></h3><p>古城慢走和藏传佛教建筑</p><p class="meta">香格里拉站 · 建议留 一天</p><button class="locate" data-id="10">地图定位</button></article><article id="spot-11" data-group="northwest" data-grade="看条件"><small>滇西北 · 看条件</small><h3><a href="spots/11.html">梅里雪山飞来寺</a></h3><p>远眺雪山，适合愿意等能见度的人</p><p class="meta">香格里拉／德钦 · 建议留 至少一晚</p><button class="locate" data-id="11">地图定位</button></article><article id="spot-12" data-group="northwest" data-grade="看条件"><small>滇西北 · 看条件</small><h3><a href="spots/12.html">泸沽湖</a></h3><p>湖岸村落，和洱海的体验有部分重合</p><p class="meta">丽江／宁蒗 · 建议留 至少一晚</p><button class="locate" data-id="12">地图定位</button></article><article id="spot-13" data-group="south" data-grade="专程"><small>滇南 · 专程</small><h3><a href="spots/13.html">建水古城与团山</a></h3><p>老城、米轨与团山民居可拆开取舍</p><p class="meta">建水站 · 建议留 一天</p><button class="locate" data-id="13">地图定位</button></article><article id="spot-14" data-group="south" data-grade="专程"><small>滇南 · 专程</small><h3><a href="spots/14.html">元阳哈尼梯田</a></h3><p>多依树、坝达及村寨，不同坡面看的是不同层次</p><p class="meta">元阳新街／建水 · 建议留 一至两晚</p><button class="locate" data-id="14">地图定位</button></article><article id="spot-15" data-group="south" data-grade="顺路"><small>滇南 · 顺路</small><h3><a href="spots/15.html">蒙自碧色寨</a></h3><p>滇越铁路遗迹，适合历史主题</p><p class="meta">蒙自站 · 建议留 半天</p><button class="locate" data-id="15">地图定位</button></article><article id="spot-16" data-group="tropical" data-grade="顺路"><small>普洱与版纳 · 顺路</small><h3><a href="spots/16.html">景洪与傣族村寨</a></h3><p>用雨林植物与村寨体验替代重复逛商业街</p><p class="meta">西双版纳站 · 建议留 一天</p><button class="locate" data-id="16">地图定位</button></article><article id="spot-17" data-group="tropical" data-grade="专程"><small>普洱与版纳 · 专程</small><h3><a href="spots/17.html">中科院版纳植物园</a></h3><p>西区专类园与东区雨林是不同体验</p><p class="meta">景洪／勐仑 · 建议留 半天至一天</p><button class="locate" data-id="17">地图定位</button></article><article id="spot-18" data-group="tropical" data-grade="专程"><small>普洱与版纳 · 专程</small><h3><a href="spots/18.html">景迈山</a></h3><p>古茶林、茶村和坡地聚落</p><p class="meta">澜沧／景洪 · 建议留 一至两晚</p><button class="locate" data-id="18">地图定位</button></article><article id="spot-19" data-group="west" data-grade="专程"><small>滇西 · 专程</small><h3><a href="spots/19.html">腾冲和顺</a></h3><p>侨乡古镇，和热海可组成完整主题</p><p class="meta">腾冲／保山站 · 建议留 半天至一天</p><button class="locate" data-id="19">地图定位</button></article><article id="spot-20" data-group="west" data-grade="顺路"><small>滇西 · 顺路</small><h3><a href="spots/20.html">腾冲热海</a></h3><p>地热景观与温泉可分开决策</p><p class="meta">腾冲城区 · 建议留 半天</p><button class="locate" data-id="20">地图定位</button></article><article id="spot-21" data-group="west" data-grade="看条件"><small>滇西 · 看条件</small><h3><a href="spots/21.html">丙中洛</a></h3><p>怒江峡谷、河湾与村落靠公路串联</p><p class="meta">六库／贡山 · 建议留 多日走廊</p><button class="locate" data-id="21">地图定位</button></article><article id="spot-22" data-group="east" data-grade="看条件"><small>滇东和滇东南 · 看条件</small><h3><a href="spots/22.html">罗平油菜花</a></h3><p>峰丛间连片油菜花，可比较金鸡峰和梯田</p><p class="meta">罗平站 · 建议留 一天</p><button class="locate" data-id="22">地图定位</button></article><article id="spot-23" data-group="east" data-grade="专程"><small>滇东和滇东南 · 专程</small><h3><a href="spots/23.html">普者黑</a></h3><p>峰林、水面与村落，可选步行或水上游览</p><p class="meta">普者黑站／丘北 · 建议留 一天至一晚</p><button class="locate" data-id="23">地图定位</button></article><article id="spot-24" data-group="east" data-grade="顺路"><small>滇东和滇东南 · 顺路</small><h3><a href="spots/24.html">弥勒</a></h3><p>温泉、轻度休闲与建筑景观</p><p class="meta">弥勒站 · 建议留 半天至一天</p><button class="locate" data-id="24">地图定位</button></article></div></section><p><a href="legacy-itinerary.html">原仓库 6／8／10 日草案</a></p></main><footer>云南旅行选点 · 2026 年 11 月 29 日</footer></html>
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>云南主要景点全景交互地图</title>
+
+  <!-- Leaflet CSS -->
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="" />
+
+  <style>
+    :root {
+      --primary: #2563eb;
+      --primary-dark: #1d4ed8;
+      --bg-glass: rgba(255, 255, 255, 0.94);
+      --bg-card: #ffffff;
+      --text-main: #0f172a;
+      --text-muted: #64748b;
+      --border-color: rgba(226, 232, 240, 0.95);
+      --shadow-lg: 0 14px 36px -4px rgba(15, 23, 42, 0.14), 0 4px 12px -2px rgba(15, 23, 42, 0.08);
+      --sidebar-width: 260px;
+      --drawer-width: min(890px, 72vw);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "WenQuanYi Micro Hei", sans-serif;
+      color: var(--text-main);
+      background-color: #0f172a;
+      overflow: hidden;
+      height: 100vh;
+      width: 100vw;
+    }
+
+    #app {
+      position: relative;
+      width: 100vw;
+      height: 100vh;
+      display: flex;
+    }
+
+    #map {
+      width: 100%;
+      height: 100%;
+      z-index: 1;
+      background: #f1f5f9;
+    }
+
+    /* Top Floating Toolbar */
+    .top-toolbar {
+      position: absolute;
+      top: 16px;
+      left: 16px;
+      z-index: 1000;
+      display: flex;
+      gap: 10px;
+      align-items: center;
+      max-width: calc(100vw - 32px);
+    }
+
+    .brand-pill {
+      background: var(--bg-glass);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border: 1px solid var(--border-color);
+      border-radius: 9999px;
+      padding: 8px 16px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      box-shadow: var(--shadow-lg);
+      cursor: pointer;
+      user-select: none;
+      transition: all 0.2s ease;
+    }
+
+    .brand-pill:hover {
+      background: #ffffff;
+      transform: translateY(-1px);
+    }
+
+    .itinerary-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      min-height: 40px;
+      padding: 8px 14px;
+      border: 1px solid rgba(255,255,255,.88);
+      border-radius: 9999px;
+      background: #0f2942;
+      color: #ffffff;
+      box-shadow: var(--shadow-lg);
+      font-size: 12px;
+      font-weight: 700;
+      text-decoration: none;
+      white-space: nowrap;
+      transition: transform .2s ease, background .2s ease;
+    }
+
+    .itinerary-link:hover {
+      background: #167c75;
+      transform: translateY(-1px);
+    }
+
+    .brand-title {
+      font-weight: 700;
+      font-size: 14px;
+      color: #0f172a;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .brand-subtitle {
+      font-size: 11px;
+      background: #dbeafe;
+      color: #1d4ed8;
+      padding: 2px 7px;
+      border-radius: 12px;
+      font-weight: 600;
+    }
+
+    .sidebar-toggle-text {
+      font-size: 12px;
+      color: #64748b;
+      margin-left: 2px;
+    }
+
+    /* Left Drawer: Slim & Streamlined Spots Explorer */
+    .spots-sidebar {
+      position: absolute;
+      top: 72px;
+      left: 16px;
+      bottom: 24px;
+      width: var(--sidebar-width);
+      background: var(--bg-glass);
+      backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
+      border: 1px solid var(--border-color);
+      border-radius: 18px;
+      z-index: 999;
+      box-shadow: var(--shadow-lg);
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+      transition: transform 0.32s cubic-bezier(0.16, 1, 0.3, 1), opacity 0.32s ease, width 0.32s ease;
+    }
+
+    .spots-sidebar.collapsed {
+      transform: translateX(calc(-100% - 24px));
+      opacity: 0;
+      pointer-events: none;
+    }
+
+    /* Auto-collapse to mini rail when detail drawer is active */
+    .spots-sidebar.auto-mini {
+      transform: translateX(calc(-100% + 44px));
+      opacity: 0.9;
+      cursor: pointer;
+    }
+    .spots-sidebar.auto-mini:hover {
+      transform: translateX(0);
+      opacity: 1;
+    }
+
+    .sidebar-header {
+      padding: 12px 12px 8px;
+      border-bottom: 1px solid rgba(226, 232, 240, 0.7);
+    }
+
+    .search-box {
+      position: relative;
+      display: flex;
+      align-items: center;
+    }
+
+    .search-box input {
+      width: 100%;
+      height: 36px;
+      padding: 6px 30px 6px 12px;
+      border-radius: 10px;
+      border: 1px solid #cbd5e1;
+      background: rgba(255, 255, 255, 0.95);
+      font-size: 12.5px;
+      outline: none;
+      transition: border-color 0.2s, box-shadow 0.2s;
+    }
+
+    .search-box input:focus {
+      border-color: var(--primary);
+      box-shadow: 0 0 0 2px rgba(37, 99, 235, 0.15);
+      background: #ffffff;
+    }
+
+    .search-clear {
+      position: absolute;
+      right: 8px;
+      cursor: pointer;
+      color: #94a3b8;
+      font-size: 14px;
+      display: none;
+    }
+
+    /* Compact Filter Chips */
+    .filter-scroll {
+      display: flex;
+      gap: 4px;
+      overflow-x: auto;
+      padding: 8px 0 2px;
+      scrollbar-width: none;
+    }
+    .filter-scroll::-webkit-scrollbar { display: none; }
+
+    .chip {
+      padding: 3px 8px;
+      font-size: 11px;
+      font-weight: 500;
+      border-radius: 9999px;
+      background: #f1f5f9;
+      color: #475569;
+      border: 1px solid transparent;
+      white-space: nowrap;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+
+    .chip:hover { background: #e2e8f0; }
+    .chip.active {
+      background: var(--text-main);
+      color: #ffffff;
+      font-weight: 600;
+    }
+
+    .loop-toggle-row {
+      display: flex;
+      gap: 3px;
+      padding-top: 6px;
+    }
+
+    .loop-btn {
+      flex: 1;
+      padding: 4px 1px;
+      font-size: 10.5px;
+      text-align: center;
+      background: #f8fafc;
+      border: 1px solid #e2e8f0;
+      border-radius: 6px;
+      color: #64748b;
+      cursor: pointer;
+      transition: all 0.15s;
+    }
+
+    .loop-btn.active {
+      background: #eff6ff;
+      border-color: #93c5fd;
+      color: #1d4ed8;
+      font-weight: 600;
+    }
+
+    /* Streamlined Spots List (Clean & Lightweight) */
+    .spots-list {
+      flex: 1;
+      overflow-y: auto;
+      padding: 6px 8px;
+      scrollbar-width: thin;
+    }
+
+    .spot-card {
+      padding: 7px 9px;
+      background: #ffffff;
+      border: 1px solid #f1f5f9;
+      border-radius: 10px;
+      margin-bottom: 6px;
+      cursor: pointer;
+      transition: transform 0.15s ease, box-shadow 0.15s ease, border-color 0.15s ease;
+      display: flex;
+      gap: 8px;
+      align-items: center;
+    }
+
+    .spot-card:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 4px 12px -2px rgba(15, 23, 42, 0.08);
+      border-color: #cbd5e1;
+    }
+
+    .spot-card.selected {
+      border-color: var(--primary);
+      background: #f0f7ff;
+      box-shadow: 0 0 0 2px rgba(37, 99, 235, 0.25);
+    }
+
+    .spot-card-thumb {
+      width: 44px;
+      height: 44px;
+      border-radius: 8px;
+      object-fit: cover;
+      background: #e2e8f0;
+      flex-shrink: 0;
+    }
+
+    .spot-card-info {
+      flex: 1;
+      min-width: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+
+    .spot-card-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .spot-card-title {
+      font-size: 12.5px;
+      font-weight: 700;
+      color: #0f172a;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .spot-badge {
+      font-size: 9.5px;
+      padding: 1.5px 5px;
+      border-radius: 4px;
+      font-weight: 600;
+      flex-shrink: 0;
+    }
+
+    .badge-snow { background: #e0f2fe; color: #0369a1; }
+    .badge-lake { background: #ccfbf1; color: #0f766e; }
+    .badge-pass { background: #ffedd5; color: #c2410c; }
+    .badge-culture { background: #ffe4e6; color: #be123c; }
+    .badge-pasture { background: #dcfce7; color: #15803d; }
+    .badge-geology { background: #f1f5f9; color: #334155; }
+    .badge-road { background: #e2e8f0; color: #475569; }
+
+    .spot-meta {
+      display: flex;
+      gap: 6px;
+      font-size: 10.5px;
+      color: #64748b;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    /* Expanded Right Detail Drawer (Side-by-Side Two-Column Layout) */
+    .detail-drawer {
+      position: absolute;
+      top: 16px;
+      right: 16px;
+      bottom: 24px;
+      width: var(--drawer-width);
+      max-width: calc(100vw - 32px);
+      background: #ffffff;
+      border-radius: 20px;
+      box-shadow: 0 24px 54px -12px rgba(15, 23, 42, 0.28), 0 0 0 1px rgba(15, 23, 42, 0.08);
+      z-index: 1001;
+      display: flex;
+      flex-direction: row;
+      overflow: hidden;
+      transform: translateX(calc(100% + 32px));
+      transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .detail-drawer.open {
+      transform: translateX(0);
+    }
+
+    /* LEFT COLUMN: Real Photo Gallery & Media Management */
+    .drawer-left-col {
+      width: 360px;
+      flex-shrink: 0;
+      background: #f8fafc;
+      border-right: 1px solid #e2e8f0;
+      display: flex;
+      flex-direction: column;
+      height: 100%;
+      overflow: hidden;
+    }
+
+    .drawer-main-photo-box {
+      position: relative;
+      width: 100%;
+      height: 250px;
+      background: #0f172a;
+      overflow: hidden;
+      flex-shrink: 0;
+    }
+
+    .drawer-main-photo {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: opacity 0.22s ease, transform 0.3s ease;
+    }
+
+    .photo-caption-pill {
+      position: absolute;
+      bottom: 10px;
+      left: 10px;
+      background: rgba(15, 23, 42, 0.82);
+      backdrop-filter: blur(8px);
+      color: #ffffff;
+      padding: 3px 10px;
+      border-radius: 16px;
+      font-size: 11px;
+      font-weight: 600;
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      display: flex;
+      align-items: center;
+      gap: 5px;
+      z-index: 10;
+      max-width: calc(100% - 75px);
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+
+    .photo-counter-badge {
+      position: absolute;
+      bottom: 10px;
+      right: 10px;
+      background: rgba(15, 23, 42, 0.82);
+      backdrop-filter: blur(8px);
+      color: #ffffff;
+      padding: 3px 8px;
+      border-radius: 12px;
+      font-size: 10.5px;
+      font-weight: 700;
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      z-index: 10;
+    }
+
+    /* Action Toolbar under Main Photo */
+    .gallery-action-toolbar {
+      display: flex;
+      gap: 5px;
+      padding: 8px 10px;
+      background: #ffffff;
+      border-bottom: 1px solid #e2e8f0;
+      flex-shrink: 0;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+
+    .btn-gallery-tool {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      padding: 5px 8px;
+      background: #f1f5f9;
+      border: 1px solid #cbd5e1;
+      border-radius: 6px;
+      font-size: 11.5px;
+      font-weight: 600;
+      color: #334155;
+      cursor: pointer;
+      user-select: none;
+      transition: all 0.15s ease;
+    }
+
+    .btn-gallery-tool:hover {
+      background: #e2e8f0;
+      color: var(--primary);
+      border-color: #94a3b8;
+    }
+
+    .btn-gallery-tool.btn-danger {
+      color: #e11d48;
+      border-color: #fecdd3;
+      background: #fff1f2;
+    }
+
+    .btn-gallery-tool.btn-danger:hover {
+      background: #ffe4e6;
+      border-color: #fda4af;
+    }
+
+    .btn-gallery-tool.btn-reset {
+      color: #2563eb;
+      border-color: #bfdbfe;
+      background: #eff6ff;
+    }
+    .btn-gallery-tool.btn-reset:hover {
+      background: #dbeafe;
+    }
+
+    .gallery-thumbs-header {
+      padding: 8px 12px 4px;
+      font-size: 11px;
+      font-weight: 700;
+      color: #64748b;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-shrink: 0;
+    }
+
+    .gallery-thumbs-grid {
+      flex: 1;
+      overflow-y: auto;
+      padding: 6px 10px 10px;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 6px;
+      align-content: start;
+      scrollbar-width: thin;
+    }
+
+    .thumb-card {
+      position: relative;
+      height: 64px;
+      border-radius: 8px;
+      overflow: hidden;
+      cursor: pointer;
+      border: 2px solid transparent;
+      background: #e2e8f0;
+      transition: all 0.18s ease;
+    }
+
+    .thumb-card:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 4px 10px rgba(0,0,0,0.12);
+    }
+
+    .thumb-card.active {
+      border-color: var(--primary);
+      box-shadow: 0 0 0 2px rgba(37, 99, 235, 0.3);
+    }
+
+    .thumb-card img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .thumb-tag-badge {
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      background: rgba(15, 23, 42, 0.78);
+      color: #ffffff;
+      font-size: 9px;
+      text-align: center;
+      padding: 1.5px 2px;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .thumb-delete-icon {
+      position: absolute;
+      top: 2px;
+      right: 2px;
+      width: 18px;
+      height: 18px;
+      border-radius: 50%;
+      background: rgba(0,0,0,0.7);
+      color: #ffffff;
+      font-size: 10px;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      transition: background 0.15s;
+    }
+
+    .thumb-card:hover .thumb-delete-icon {
+      display: flex;
+    }
+
+    .thumb-delete-icon:hover {
+      background: #e11d48;
+    }
+
+    .gallery-footer-tips {
+      padding: 8px 10px;
+      font-size: 10.5px;
+      line-height: 1.45;
+      color: #64748b;
+      background: #f1f5f9;
+      border-top: 1px solid #e2e8f0;
+      flex-shrink: 0;
+    }
+
+    /* RIGHT COLUMN: Rich Information & Specs */
+    .drawer-right-col {
+      flex: 1;
+      min-width: 0;
+      display: flex;
+      flex-direction: column;
+      height: 100%;
+      overflow: hidden;
+      background: #ffffff;
+    }
+
+    .drawer-header-row {
+      padding: 14px 18px 12px;
+      border-bottom: 1px solid #e2e8f0;
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 12px;
+      flex-shrink: 0;
+      background: #ffffff;
+    }
+
+    .drawer-header-text {
+      flex: 1;
+      min-width: 0;
+    }
+
+    .spot-header-tags {
+      display: flex;
+      gap: 6px;
+      align-items: center;
+      margin-bottom: 4px;
+      flex-wrap: wrap;
+    }
+
+    .spot-main-title {
+      font-size: 21px;
+      font-weight: 800;
+      color: #0f172a;
+      line-height: 1.25;
+      letter-spacing: -0.01em;
+    }
+
+    .spot-alias-text {
+      font-size: 12.5px;
+      color: #64748b;
+      margin-top: 3px;
+    }
+
+    .drawer-close-btn {
+      width: 32px;
+      height: 32px;
+      border-radius: 50%;
+      background: #f1f5f9;
+      border: 1px solid #cbd5e1;
+      color: #475569;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 16px;
+      cursor: pointer;
+      transition: all 0.2s;
+      flex-shrink: 0;
+    }
+
+    .drawer-close-btn:hover {
+      background: #e2e8f0;
+      color: #0f172a;
+      transform: scale(1.08);
+    }
+
+    /* Scrollable Information Body (Spacious & Large Font Tolerant) */
+    .drawer-scroll-body {
+      flex: 1;
+      overflow-y: auto;
+      padding: 16px 20px;
+      scrollbar-width: thin;
+      font-size: 13.5px;
+    }
+
+    /* Specs Grid */
+    .specs-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 8px;
+      margin-bottom: 14px;
+    }
+
+    .spec-card {
+      background: #f8fafc;
+      border: 1px solid #e2e8f0;
+      border-radius: 10px;
+      padding: 8px 12px;
+    }
+
+    .spec-label {
+      font-size: 11px;
+      color: #64748b;
+      margin-bottom: 2px;
+      font-weight: 500;
+    }
+
+    .spec-value {
+      font-size: 13.5px;
+      font-weight: 700;
+      color: #0f172a;
+      word-break: break-word;
+    }
+
+    .section-title {
+      font-size: 13.5px;
+      font-weight: 700;
+      color: #0f172a;
+      margin: 14px 0 6px;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .section-title::before {
+      content: '';
+      display: inline-block;
+      width: 4px;
+      height: 13px;
+      background: var(--primary);
+      border-radius: 2px;
+    }
+
+    .detail-p {
+      font-size: 13.5px;
+      line-height: 1.65;
+      color: #334155;
+      margin-bottom: 8px;
+    }
+
+    .highlight-card {
+      border-radius: 10px;
+      padding: 10px 14px;
+      margin-bottom: 10px;
+      font-size: 13px;
+      line-height: 1.6;
+    }
+
+    .card-autumn { background: #fffbeb; border: 1px solid #fde68a; color: #92400e; }
+    .card-traffic { background: #f0fdf4; border: 1px solid #bbf7d0; color: #166534; }
+    .card-weather { background: #f0f9ff; border: 1px solid #bae6fd; color: #0369a1; }
+    .card-tip { background: #fdf2f8; border: 1px solid #fbcfe8; color: #9d174d; }
+
+    .source-tag-line {
+      font-size: 11.5px;
+      color: #94a3b8;
+      margin-top: 14px;
+      padding-top: 10px;
+      border-top: 1px dashed #e2e8f0;
+      line-height: 1.45;
+    }
+
+    .drawer-bottom-actions {
+      padding: 10px 18px;
+      border-top: 1px solid #e2e8f0;
+      background: #f8fafc;
+      display: flex;
+      gap: 10px;
+      flex-shrink: 0;
+    }
+
+    .btn-action {
+      flex: 1;
+      height: 38px;
+      border-radius: 8px;
+      font-size: 12.5px;
+      font-weight: 600;
+      border: none;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      transition: all 0.15s ease;
+    }
+
+    .btn-primary { background: var(--primary); color: #ffffff; }
+    .btn-primary:hover { background: var(--primary-dark); }
+    .btn-secondary { background: #e2e8f0; color: #334155; }
+    .btn-secondary:hover { background: #cbd5e1; }
+
+    .btn-standalone-guide {
+      width: 100%;
+      padding: 10px 14px;
+      background: linear-gradient(135deg, #1e293b, #0f172a);
+      color: #38bdf8;
+      border: 1.5px solid #38bdf8;
+      border-radius: 12px;
+      font-size: 13px;
+      font-weight: 700;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+      transition: all 0.2s ease;
+      margin-bottom: 12px;
+    }
+    .btn-standalone-guide:hover {
+      background: linear-gradient(135deg, #0f172a, #1e293b);
+      transform: translateY(-1px);
+      box-shadow: 0 6px 18px rgba(56, 189, 248, 0.28);
+      color: #7dd3fc;
+    }
+
+    /* Modal for Pasting Image URL */
+    .photo-modal-backdrop {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100vw;
+      height: 100vh;
+      background: rgba(15, 23, 42, 0.65);
+      backdrop-filter: blur(6px);
+      z-index: 3000;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+    }
+
+    .photo-modal-card {
+      background: #ffffff;
+      border-radius: 16px;
+      width: min(500px, 94vw);
+      box-shadow: 0 20px 45px rgba(0,0,0,0.3);
+      overflow: hidden;
+      animation: modalPop 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    @keyframes modalPop {
+      from { opacity: 0; transform: scale(0.95); }
+      to { opacity: 1; transform: scale(1); }
+    }
+
+    .photo-modal-header {
+      padding: 14px 18px;
+      border-bottom: 1px solid #e2e8f0;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: #f8fafc;
+    }
+
+    .photo-modal-title {
+      font-size: 14.5px;
+      font-weight: 700;
+      color: #0f172a;
+    }
+
+    .photo-modal-close {
+      background: none;
+      border: none;
+      font-size: 18px;
+      color: #64748b;
+      cursor: pointer;
+    }
+
+    .photo-modal-close:hover { color: #0f172a; }
+
+    .photo-modal-body {
+      padding: 16px 18px;
+    }
+
+    .photo-form-group {
+      margin-bottom: 12px;
+    }
+
+    .photo-form-group label {
+      display: block;
+      font-size: 12px;
+      font-weight: 600;
+      color: #334155;
+      margin-bottom: 5px;
+    }
+
+    .photo-form-group input {
+      width: 100%;
+      height: 36px;
+      padding: 6px 10px;
+      border-radius: 8px;
+      border: 1px solid #cbd5e1;
+      font-size: 12.5px;
+      outline: none;
+      transition: border-color 0.2s;
+    }
+
+    .photo-form-group input:focus {
+      border-color: var(--primary);
+      box-shadow: 0 0 0 2px rgba(37, 99, 235, 0.15);
+    }
+
+    .photo-modal-hint {
+      font-size: 11px;
+      color: #64748b;
+      background: #eff6ff;
+      border: 1px solid #bfdbfe;
+      border-radius: 8px;
+      padding: 8px 10px;
+      line-height: 1.5;
+    }
+
+    .photo-modal-footer {
+      padding: 10px 18px;
+      border-top: 1px solid #e2e8f0;
+      background: #f8fafc;
+      display: flex;
+      gap: 10px;
+      justify-content: flex-end;
+    }
+
+    /* Toast Notification */
+    .toast-popup {
+      position: fixed;
+      top: 24px;
+      left: 50%;
+      transform: translateX(-50%);
+      background: rgba(15, 23, 42, 0.94);
+      color: #ffffff;
+      padding: 8px 18px;
+      border-radius: 30px;
+      font-size: 13px;
+      font-weight: 600;
+      z-index: 4000;
+      box-shadow: 0 8px 24px rgba(0,0,0,0.25);
+      pointer-events: none;
+      animation: toastAnim 2.6s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+    }
+
+    @keyframes toastAnim {
+      0% { opacity: 0; transform: translate(-50%, -12px); }
+      12% { opacity: 1; transform: translate(-50%, 0); }
+      82% { opacity: 1; transform: translate(-50%, 0); }
+      100% { opacity: 0; transform: translate(-50%, -12px); }
+    }
+
+    /* Bottom Map Controls Bar */
+    .map-controls-bottom {
+      position: absolute;
+      bottom: 24px;
+      left: 50%;
+      transform: translateX(-50%);
+      z-index: 998;
+      background: var(--bg-glass);
+      backdrop-filter: blur(16px);
+      border: 1px solid var(--border-color);
+      border-radius: 9999px;
+      padding: 6px 14px;
+      box-shadow: var(--shadow-lg);
+      display: flex;
+      gap: 6px;
+      align-items: center;
+      white-space: nowrap;
+    }
+
+    .route-toggle {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 11.5px;
+      font-weight: 600;
+      color: #475569;
+      padding: 4px 9px;
+      border-radius: 20px;
+      cursor: pointer;
+      user-select: none;
+      transition: all 0.15s;
+    }
+
+    .route-toggle:hover { background: #e2e8f0; }
+    .route-toggle.active { background: #eff6ff; color: var(--primary); }
+
+    .route-color-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+    }
+
+    /* Compact Pin Marker with Always-Visible Text Label */
+    .spot-marker-wrap {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      cursor: pointer;
+      pointer-events: auto;
+      transform: translate3d(0, 0, 0);
+      transition: transform 0.18s cubic-bezier(0.34, 1.56, 0.64, 1);
+    }
+
+    .spot-marker-wrap:hover {
+      transform: scale(1.18);
+      z-index: 1000 !important;
+    }
+
+    .spot-marker-wrap.selected {
+      transform: scale(1.25);
+      z-index: 1001 !important;
+    }
+
+    .marker-pin-compact {
+      width: 20px;
+      height: 20px;
+      border-radius: 50% 50% 50% 0;
+      transform: rotate(-45deg);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.3);
+      border: 1.5px solid #ffffff;
+    }
+
+    .marker-icon-compact {
+      transform: rotate(45deg);
+      font-size: 10px;
+      line-height: 1;
+      display: block;
+    }
+
+    .marker-label-tag {
+      margin-top: 3px;
+      background: rgba(15, 23, 42, 0.88);
+      backdrop-filter: blur(4px);
+      color: #ffffff;
+      font-size: 10.5px;
+      font-weight: 600;
+      padding: 1px 6px;
+      border-radius: 4px;
+      white-space: nowrap;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.25);
+      border: 1px solid rgba(255,255,255,0.25);
+      pointer-events: none;
+      letter-spacing: 0.01em;
+    }
+
+    .spot-marker-wrap.selected .marker-label-tag {
+      background: #1d4ed8;
+      border-color: #93c5fd;
+      font-weight: 700;
+    }
+
+    .prefecture-label-badge {
+      background: rgba(255, 255, 255, 0.92);
+      border: 1px solid #94a3b8;
+      border-radius: 6px;
+      padding: 3px 10px;
+      font-size: 12.5px;
+      font-weight: 800;
+      color: #1e293b;
+      box-shadow: 0 3px 10px rgba(0,0,0,0.12);
+      pointer-events: none;
+      white-space: nowrap;
+      letter-spacing: 0.05em;
+    }
+
+    /* Responsive */
+    @media (max-width: 820px) {
+      .spots-sidebar {
+        width: calc(100vw - 32px);
+        left: 16px;
+        right: 16px;
+        top: 70px;
+        bottom: auto;
+        height: 380px;
+      }
+      .detail-drawer {
+        width: 100vw;
+        max-width: 100vw;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        top: 56px;
+        border-radius: 20px 20px 0 0;
+        transform: translateY(100%);
+        flex-direction: column;
+      }
+      .detail-drawer.open { transform: translateY(0); }
+      .drawer-left-col {
+        width: 100%;
+        height: auto;
+        max-height: 270px;
+        border-right: none;
+        border-bottom: 1px solid #e2e8f0;
+      }
+      .drawer-main-photo-box {
+        height: 160px;
+      }
+      .gallery-thumbs-grid {
+        display: flex;
+        overflow-x: auto;
+        max-height: none;
+        padding: 6px 8px;
+      }
+      .thumb-card {
+        width: 76px;
+        height: 52px;
+        flex-shrink: 0;
+      }
+      .drawer-right-col {
+        flex: 1;
+        overflow: hidden;
+      }
+      .map-controls-bottom {
+        bottom: 10px;
+        max-width: calc(100% - 24px);
+        overflow-x: auto;
+      }
+    }
+  </style>
+</head>
+<body>
+<a href="legacy-itinerary.html" style="position:fixed;right:14px;bottom:24px;z-index:2000;background:#17382f;color:white;padding:12px 16px;border-radius:14px;text-decoration:none">📱 原行程草案</a>
+
+<div id="app">
+  <!-- Interactive Map -->
+  <div id="map"></div>
+
+  <!-- Top Floating Toolbar -->
+  <div class="top-toolbar">
+    <div class="brand-pill" id="btnToggleSidebar">
+      <div class="brand-title">
+        <span>🏔️ 云南全景交互地图</span>
+      </div>
+      <div class="brand-subtitle" id="statsCount">24 个点位</div>
+      <span class="sidebar-toggle-text" id="sidebarToggleLabel">☰ 列表</span>
+    </div>
+    <a class="itinerary-link" href="research.md" title="打开云南选点研究底稿">📖 选点研究底稿 ↗</a>
+  </div>
+
+  <!-- Left Spots Explorer Sidebar (Slimmer & Auto-Collapsible) -->
+  <div class="spots-sidebar" id="spotsSidebar">
+    <div class="sidebar-header">
+      <div class="search-box">
+        <input type="text" id="searchInput" placeholder="搜索景点 / 片区 / 枢纽 (如: 洱海, 建水)..." />
+        <span class="search-clear" id="searchClear">✕</span>
+      </div>
+
+      <!-- Type Filter Chips -->
+      <div class="filter-scroll" id="typeFilters"><button class="chip active" data-type="all">全部 (24)</button><button class="chip" data-type="snow">🏔️ 雪山</button><button class="chip" data-type="lake">💧 湖泊</button><button class="chip" data-type="pass">🌄 峡谷</button><button class="chip" data-type="culture">🏯 人文</button><button class="chip" data-type="pasture">🌿 田园</button><button class="chip" data-type="geology">🗿 地质</button></div>
+
+      <!-- Route Loop Filter -->
+      <div class="loop-toggle-row" id="loopFilters"><button class="loop-btn active" data-loop="all">全部</button><button class="loop-btn" data-loop="center">滇中</button><button class="loop-btn" data-loop="northwest">滇西北</button><button class="loop-btn" data-loop="south">滇南</button><button class="loop-btn" data-loop="tropical">普洱与版纳</button><button class="loop-btn" data-loop="west">滇西</button><button class="loop-btn" data-loop="east">滇东和滇东南</button></div>
+    </div>
+
+    <!-- Spots List -->
+    <div class="spots-list" id="spotsList"></div>
+  </div>
+
+  <!-- Bottom Route & Administrative Controls Bar -->
+  <div class="map-controls-bottom">
+    <div class="route-toggle" id="toggleBoundary">
+      <span class="route-color-dot" style="background: #3b82f6;"></span>
+      <span>🏛️ 交通枢纽</span>
+    </div>
+    <div class="route-toggle" id="toggleSmallLoop">
+      <span class="route-color-dot" style="background: #2563eb;"></span>
+      <span>滇西北 · 示意</span>
+    </div>
+    <div class="route-toggle" id="toggle318">
+      <span class="route-color-dot" style="background: #e11d48;"></span>
+      <span>滇南 · 示意</span>
+    </div>
+    <div class="route-toggle" id="toggle317">
+      <span class="route-color-dot" style="background: #d97706;"></span>
+      <span>普洱版纳 · 示意</span>
+    </div>
+    <div class="route-toggle" id="toggleAbaLoop">
+      <span class="route-color-dot" style="background: #059669;"></span>
+      <span>滇西 · 示意</span>
+    </div>
+    <div class="route-toggle" id="toggleLixiao">
+      <span class="route-color-dot" style="background: #7c3aed;"></span>
+      <span>滇东南 · 示意</span>
+    </div>
+  </div>
+
+  <!-- Expanded Right Detail Drawer (Two-Column Side-by-Side) -->
+  <div class="detail-drawer" id="detailDrawer">
+    <!-- LEFT COLUMN: Real Photo Gallery & Management -->
+    <div class="drawer-left-col">
+      <!-- Main Photo Box -->
+      <div class="drawer-main-photo-box">
+        <img src="" alt="" class="drawer-main-photo" id="drawerMainPhoto" referrerpolicy="no-referrer" />
+        <div class="photo-caption-pill" id="photoCaptionPill">
+          <span>📷</span>
+          <span id="photoCaptionText">视角 1</span>
+        </div>
+        <div class="photo-counter-badge" id="photoCounterBadge">1 / 1</div>
+      </div>
+
+      <!-- Gallery Toolbar: Add URL / Local File / Delete / Reset -->
+      <div class="gallery-action-toolbar">
+        <button class="btn-gallery-tool" id="btnPasteImageUrl" title="粘贴网络图片URL链接">
+          <span>🔗</span> 粘贴外链
+        </button>
+        <label class="btn-gallery-tool" title="从电脑选择本地图片导入">
+          <span>📁</span> 本地导入
+          <input type="file" id="localFileInput" accept="image/*" style="display:none;" />
+        </label>
+        <button class="btn-gallery-tool btn-danger" id="btnDeleteCurrentPhoto" title="删除当前显示的这张图片">
+          <span>🗑️</span> 删此图
+        </button>
+        <button class="btn-gallery-tool btn-reset" id="btnResetPhotos" title="恢复默认实拍照片" style="display: none;">
+          <span>↺</span> 恢复默认
+        </button>
+      </div>
+
+      <!-- Thumbnails Grid Header & List -->
+      <div class="gallery-thumbs-header">
+        <span>多视角与秋景画廊</span>
+        <span id="galleryCountText">共 0 张</span>
+      </div>
+      <div class="gallery-thumbs-grid" id="galleryThumbsGrid"></div>
+
+      <div class="gallery-footer-tips">
+        💡 提示：支持粘贴外链或导入本地图，已开启防盗链支持，更改将持久保存在本地。
+      </div>
+    </div>
+
+    <!-- RIGHT COLUMN: Detailed Information & Specs -->
+    <div class="drawer-right-col">
+      <!-- Spot Header with Close Button -->
+      <div class="drawer-header-row">
+        <div class="drawer-header-text">
+          <div class="spot-header-tags" id="drawerTags"></div>
+          <div class="spot-main-title" id="drawerTitle">景点名称</div>
+          <div class="spot-alias-text" id="drawerAlias">别名与特色</div>
+        </div>
+        <button class="drawer-close-btn" id="drawerCloseBtn" title="关闭 (Esc)">✕</button>
+      </div>
+
+      <!-- Scrollable Information Body -->
+      <div class="drawer-scroll-body" id="drawerScrollBody">
+        <!-- Standalone Deep Guide Banner Link -->
+        <div id="standaloneBanner" style="display: none; margin-bottom: 12px;">
+          <button class="btn-standalone-guide" id="btnOpenStandalonePage">
+            <span>📖 打开该景点选点详情 ↗</span>
+          </button>
+        </div>
+
+        <!-- Specs Grid -->
+        <div class="specs-grid">
+          <div class="spec-card">
+            <div class="spec-label">⏱️ 建议停留</div>
+            <div class="spec-value" id="specAltitude">--</div>
+          </div>
+          <div class="spec-card">
+            <div class="spec-label">📍 地理区位</div>
+            <div class="spec-value" id="specLocation">--</div>
+          </div>
+          <div class="spec-card">
+            <div class="spec-label">☀️ 天气依赖</div>
+            <div class="spec-value" id="specWeather">--</div>
+          </div>
+          <div class="spec-card">
+            <div class="spec-label">🚗 建议车型</div>
+            <div class="spec-value" id="specVehicle">--</div>
+          </div>
+        </div>
+
+        <!-- Highlights -->
+        <div class="section-title">核心看点（到底看什么）</div>
+        <p class="detail-p" id="descCore"></p>
+
+        <!-- Autumn Feature -->
+        <div class="section-title">季节与观赏条件</div>
+        <div class="highlight-card card-autumn" id="descAutumn"></div>
+
+        <!-- Chengdu Traffic & Route -->
+        <div class="section-title">🚗 到达与末段接驳</div>
+        <div class="highlight-card card-traffic" id="descChengdu"></div>
+
+        <!-- Ticket & Transit Fees -->
+        <div class="section-title">💰 门票及内部小交通费用明细 (淡旺季/索道/电瓶车/骑马)</div>
+        <div class="highlight-card card-autumn" id="descFees"></div>
+
+        <!-- Internal Transit & Hardcore Hiking Check -->
+        <div class="section-title">⚠️ 内部游览与交通投入</div>
+        <div class="highlight-card card-tip" id="descInternalTransit"></div>
+
+        <!-- Weather & Visibility -->
+        <div class="section-title">天气与能见度依赖</div>
+        <div class="highlight-card card-weather" id="descWeather"></div>
+
+        <!-- Traffic & Carpool -->
+        <div class="section-title">公共交通、拼车与路况</div>
+        <div class="highlight-card card-traffic" id="descTraffic"></div>
+
+        <!-- Practical Tip / Reservation -->
+        <div class="section-title">预约门票与避坑提示</div>
+        <div class="highlight-card card-tip" id="descTips"></div>
+
+        <!-- Source Citation -->
+        <div class="source-tag-line" id="descSource"></div>
+      </div>
+
+      <!-- Drawer Footer Actions -->
+      <div class="drawer-bottom-actions">
+        <button class="btn-action btn-secondary" id="btnFlyTo">📍 地图居中定位</button>
+        <button class="btn-action btn-primary" id="btnExternalMap">🧭 高德搜索景点</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal Dialog for Pasting Image URL -->
+  <div class="photo-modal-backdrop" id="photoUrlModal" style="display: none;">
+    <div class="photo-modal-card">
+      <div class="photo-modal-header">
+        <div class="photo-modal-title">🔗 粘贴网络图片链接</div>
+        <button class="photo-modal-close" id="btnClosePhotoModal">✕</button>
+      </div>
+      <div class="photo-modal-body">
+        <div class="photo-form-group">
+          <label for="inputPhotoUrl">图片直链 URL (支持 http/https 网络图片、或 DataURL)：</label>
+          <input type="url" id="inputPhotoUrl" placeholder="https://example.com/autumn.jpg" />
+        </div>
+        <div class="photo-form-group">
+          <label for="inputPhotoTitle">照片视角说明 (可选)：</label>
+          <input type="text" id="inputPhotoTitle" placeholder="例如：金秋彩林倒影 / 傍晚日照金山" />
+        </div>
+        <div class="photo-modal-hint">
+          💡 系统已自动开启防盗链穿透（referrerpolicy="no-referrer"），支持小红书、微博等网络图床直链。添加后将持久保存在本地，下次打开仍然可见。
+        </div>
+      </div>
+      <div class="photo-modal-footer">
+        <button class="btn-action btn-secondary" id="btnCancelPhotoModal" style="flex: 0 0 80px; height: 34px;">取消</button>
+        <button class="btn-action btn-primary" id="btnConfirmPhotoAdd" style="flex: 1; height: 34px;">加入画廊并保存</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification Container -->
+  <div id="toastContainer"></div>
+</div>
+
+<!-- Load Local Sichuan Administrative Boundaries GeoJSON -->
+
+
+<!-- Leaflet JS -->
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+
+<script>
+// ==================== 0. STANDALONE DEEP ROADBOOK PAGES MAPPING ====================
+const STANDALONE_PAGES = {"1": "spots/1.html", "2": "spots/2.html", "3": "spots/3.html", "4": "spots/4.html", "5": "spots/5.html", "6": "spots/6.html", "7": "spots/7.html", "8": "spots/8.html", "9": "spots/9.html", "10": "spots/10.html", "11": "spots/11.html", "12": "spots/12.html", "13": "spots/13.html", "14": "spots/14.html", "15": "spots/15.html", "16": "spots/16.html", "17": "spots/17.html", "18": "spots/18.html", "19": "spots/19.html", "20": "spots/20.html", "21": "spots/21.html", "22": "spots/22.html", "23": "spots/23.html", "24": "spots/24.html"};
+const SPOTS_DATA = [{"id": "1", "name": "翠湖与昆明老城", "alias": "翠湖、街巷和馆舍，适合抵达日或中转留白", "lat": 25.049, "lng": 102.702, "altitude": "半天", "location": "昆明站／昆明南站", "category": "culture", "categoryName": "人文", "loop": "center", "region": "滇中", "grade": "顺路", "vehicle": "市内轨道+步行，按进出站选住区", "weatherDep": "冬季观鸟为加分项", "photos": [], "core": "翠湖、街巷和馆舍，适合抵达日或中转留白", "autumn": "冬季观鸟为加分项", "weather": "冬季观鸟为加分项", "traffic": "市内轨道+步行，按进出站选住区", "tips": "建议留 半天。实际班次、开放和价格按出行日核对。", "source": "<a href=\"https://zhuanti.mct.gov.cn/yn.html\">文旅部 · 云南乡村旅游线路</a> · <a href=\"research.md\">研究底稿</a>"}, {"id": "2", "name": "石林", "alias": "喀斯特石峰，适合想看地貌的人", "lat": 24.82, "lng": 103.323, "altitude": "半天至一天", "location": "石林西站／昆明", "category": "geology", "categoryName": "地质", "loop": "center", "region": "滇中", "grade": "顺路", "vehicle": "接驳到景区入口，别把高铁站当入口", "weatherDep": "阴天仍可看石峰", "photos": [], "core": "喀斯特石峰，适合想看地貌的人", "autumn": "阴天仍可看石峰", "weather": "阴天仍可看石峰", "traffic": "接驳到景区入口，别把高铁站当入口", "tips": "建议留 半天至一天。实际班次、开放和价格按出行日核对。", "source": "<a href=\"https://zhuanti.mct.gov.cn/yn.html\">文旅部 · 云南乡村旅游线路</a> · <a href=\"research.md\">研究底稿</a>"}, {"id": "3", "name": "抚仙湖", "alias": "开阔湖面，适合想把节奏放慢的人", "lat": 24.56, "lng": 102.903, "altitude": "半天至一天", "location": "昆明南站／澄江", "category": "lake", "categoryName": "湖泊", "loop": "center", "region": "滇中", "grade": "看条件", "vehicle": "北岸与西岸选一侧，住澄江或已选岸段", "weatherDep": "靠能见度和风，和洱海二选一也合理", "photos": [], "core": "开阔湖面，适合想把节奏放慢的人", "autumn": "靠能见度和风，和洱海二选一也合理", "weather": "靠能见度和风，和洱海二选一也合理", "traffic": "北岸与西岸选一侧，住澄江或已选岸段", "tips": "建议留 半天至一天。实际班次、开放和价格按出行日核对。", "source": "<a href=\"https://zhuanti.mct.gov.cn/yn.html\">文旅部 · 云南乡村旅游线路</a> · <a href=\"research.md\">研究底稿</a>"}, {"id": "4", "name": "洱海西岸", "alias": "龙龛至才村骑行，湖面和村落可组合", "lat": 25.706, "lng": 100.198, "altitude": "半天至一天", "location": "大理站", "category": "lake", "categoryName": "湖泊", "loop": "northwest", "region": "滇西北", "grade": "专程", "vehicle": "住大理古城外围，接驳到廊道入口", "weatherDep": "大风改村落与短步行", "photos": [], "core": "龙龛—才村适合把湖面与骑行放在一起。喜洲的价值主要是民居和田间停留。只有半天时先选一个体验，拒绝绕湖的长接驳。", "autumn": "大风改村落与短步行", "weather": "大风改村落与短步行", "traffic": "住大理古城外围，接驳到廊道入口", "tips": "建议留 半天至一天。实际班次、开放和价格按出行日核对。", "source": "<a href=\"https://www.yndali.gov.cn/dlsrmzf/c106724/pc/content/1983764619263578112/content_1983764619263578112.html\">大理市政府 · 洱海生态廊道</a> · <a href=\"research.md\">研究底稿</a>"}, {"id": "5", "name": "喜洲", "alias": "白族民居和田间步行", "lat": 25.856, "lng": 100.127, "altitude": "半天", "location": "大理站", "category": "culture", "categoryName": "人文", "loop": "northwest", "region": "滇西北", "grade": "顺路", "vehicle": "和西岸联动，跨片区额外安排车", "weatherDep": "田间景色随作物阶段变化", "photos": [], "core": "白族民居和田间步行", "autumn": "田间景色随作物阶段变化", "weather": "田间景色随作物阶段变化", "traffic": "和西岸联动，跨片区额外安排车", "tips": "建议留 半天。实际班次、开放和价格按出行日核对。", "source": "<a href=\"https://zhuanti.mct.gov.cn/yn.html\">文旅部 · 云南乡村旅游线路</a> · <a href=\"research.md\">研究底稿</a>"}, {"id": "6", "name": "沙溪", "alias": "寺登街、桥与河谷，适合慢逛和过夜", "lat": 26.319, "lng": 99.85, "altitude": "一晚起", "location": "剑川／大理／丽江", "category": "culture", "categoryName": "人文", "loop": "northwest", "region": "滇西北", "grade": "看条件", "vehicle": "先到剑川或核查直达车，住寺登街步行圈", "weatherDep": "全年可比较，雨天减少乡野段", "photos": [], "core": "寺登街、桥与河谷，适合慢逛和过夜", "autumn": "全年可比较，雨天减少乡野段", "weather": "全年可比较，雨天减少乡野段", "traffic": "先到剑川或核查直达车，住寺登街步行圈", "tips": "建议留 一晚起。实际班次、开放和价格按出行日核对。", "source": "<a href=\"https://zhuanti.mct.gov.cn/yn.html\">文旅部 · 云南乡村旅游线路</a> · <a href=\"research.md\">研究底稿</a>"}, {"id": "7", "name": "丽江古城", "alias": "大研看古城水系，白沙与束河是不同聚落", "lat": 26.873, "lng": 100.235, "altitude": "半天至一天", "location": "丽江站", "category": "culture", "categoryName": "人文", "loop": "northwest", "region": "滇西北", "grade": "顺路", "vehicle": "住大研外围便于拖行李，白沙加接驳", "weatherDep": "阴雨可缩小步行范围", "photos": [], "core": "大研看古城水系，白沙与束河是不同聚落", "autumn": "阴雨可缩小步行范围", "weather": "阴雨可缩小步行范围", "traffic": "住大研外围便于拖行李，白沙加接驳", "tips": "建议留 半天至一天。实际班次、开放和价格按出行日核对。", "source": "<a href=\"https://whc.unesco.org/en/list/811/\">UNESCO · 丽江古城</a> · <a href=\"research.md\">研究底稿</a>"}, {"id": "8", "name": "玉龙雪山", "alias": "近距离雪山、索道和蓝月谷", "lat": 27.098, "lng": 100.258, "altitude": "一天", "location": "丽江城区", "category": "snow", "categoryName": "雪山", "loop": "northwest", "region": "滇西北", "grade": "专程", "vehicle": "先查景区入口、索道票种与换乘；以丽江为住宿基地", "weatherDep": "看风、云和运营，高海拔影响游览方式", "photos": [{"url": "snow-mountain.webp", "title": "从丽江眺望玉龙雪山"}], "core": "优先比较冰川公园、云杉坪与只看蓝月谷三种投入。想获得近距离高山体验才值得把风、票和海拔作为专门约束，白沙是较低投入的替代。", "autumn": "看风、云和运营，高海拔影响游览方式", "weather": "看风、云和运营，高海拔影响游览方式", "traffic": "先查景区入口、索道票种与换乘；以丽江为住宿基地", "tips": "建议留 一天。实际班次、开放和价格按出行日核对。", "source": "<a href=\"https://epaper.cs.com.cn/zgzqb/html/2026-03/24/nw.D110000zgzqb_20260324_1-B048.htm\">丽江玉龙旅游公告</a> · <a href=\"research.md\">研究底稿</a>"}, {"id": "9", "name": "虎跳峡", "alias": "上虎跳观景和高路徒步是两种投入", "lat": 27.188, "lng": 100.108, "altitude": "半天／徒步另留", "location": "丽江／香格里拉", "category": "pass", "categoryName": "峡谷", "loop": "northwest", "region": "滇西北", "grade": "看条件", "vehicle": "景区和徒步分别核实入口与返程接车", "weatherDep": "雨后优先查路况及步道公告", "photos": [], "core": "上虎跳偏站点式观景。高路徒步对天气、体力、开放路段和行李转运另有要求。当天既要转场又要走高路时，先核接车和退出点。", "autumn": "雨后优先查路况及步道公告", "weather": "雨后优先查路况及步道公告", "traffic": "景区和徒步分别核实入口与返程接车", "tips": "建议留 半天／徒步另留。实际班次、开放和价格按出行日核对。", "source": "<a href=\"https://www.xgllhtx.cn/?lang=zh_CN\">香格里拉虎跳峡景区</a> · <a href=\"research.md\">研究底稿</a>"}, {"id": "10", "name": "独克宗与松赞林", "alias": "古城慢走和藏传佛教建筑", "lat": 27.817, "lng": 99.707, "altitude": "一天", "location": "香格里拉站", "category": "culture", "categoryName": "人文", "loop": "northwest", "region": "滇西北", "grade": "顺路", "vehicle": "住独克宗外围，松赞林另接驳", "weatherDep": "刚到高海拔可只走短段", "photos": [], "core": "古城慢走和藏传佛教建筑", "autumn": "刚到高海拔可只走短段", "weather": "刚到高海拔可只走短段", "traffic": "住独克宗外围，松赞林另接驳", "tips": "建议留 一天。实际班次、开放和价格按出行日核对。", "source": "<a href=\"https://zhuanti.mct.gov.cn/yn.html\">文旅部 · 云南乡村旅游线路</a> · <a href=\"research.md\">研究底稿</a>"}, {"id": "11", "name": "梅里雪山飞来寺", "alias": "远眺雪山，适合愿意等能见度的人", "lat": 28.432, "lng": 98.866, "altitude": "至少一晚", "location": "香格里拉／德钦", "category": "snow", "categoryName": "雪山", "loop": "northwest", "region": "滇西北", "grade": "看条件", "vehicle": "德钦公路转场，住飞来寺可少一次清晨接驳", "weatherDep": "云量决定观景回报，日照金山有不确定性", "photos": [], "core": "远眺雪山，适合愿意等能见度的人", "autumn": "云量决定观景回报，日照金山有不确定性", "weather": "云量决定观景回报，日照金山有不确定性", "traffic": "德钦公路转场，住飞来寺可少一次清晨接驳", "tips": "建议留 至少一晚。实际班次、开放和价格按出行日核对。", "source": "<a href=\"https://zhuanti.mct.gov.cn/yn.html\">文旅部 · 云南乡村旅游线路</a> · <a href=\"research.md\">研究底稿</a>"}, {"id": "12", "name": "泸沽湖", "alias": "湖岸村落，和洱海的体验有部分重合", "lat": 27.706, "lng": 100.774, "altitude": "至少一晚", "location": "丽江／宁蒗", "category": "lake", "categoryName": "湖泊", "loop": "northwest", "region": "滇西北", "grade": "看条件", "vehicle": "从丽江走公路；先选湖岸住宿区再核接驳", "weatherDep": "短假期优先在两个湖区中取舍", "photos": [], "core": "湖岸村落，和洱海的体验有部分重合", "autumn": "短假期优先在两个湖区中取舍", "weather": "短假期优先在两个湖区中取舍", "traffic": "从丽江走公路；先选湖岸住宿区再核接驳", "tips": "建议留 至少一晚。实际班次、开放和价格按出行日核对。", "source": "<a href=\"https://zhuanti.mct.gov.cn/yn.html\">文旅部 · 云南乡村旅游线路</a> · <a href=\"research.md\">研究底稿</a>"}, {"id": "13", "name": "建水古城与团山", "alias": "老城、米轨与团山民居可拆开取舍", "lat": 23.618, "lng": 102.826, "altitude": "一天", "location": "建水站", "category": "culture", "categoryName": "人文", "loop": "south", "region": "滇南", "grade": "专程", "vehicle": "住古城，团山接驳或查米轨运营", "weatherDep": "阴天仍有古建和饮食", "photos": [], "core": "老城、米轨与团山民居可拆开取舍", "autumn": "阴天仍有古建和饮食", "weather": "阴天仍有古建和饮食", "traffic": "住古城，团山接驳或查米轨运营", "tips": "建议留 一天。实际班次、开放和价格按出行日核对。", "source": "<a href=\"https://zhuanti.mct.gov.cn/yn.html\">文旅部 · 云南乡村旅游线路</a> · <a href=\"research.md\">研究底稿</a>"}, {"id": "14", "name": "元阳哈尼梯田", "alias": "多依树、坝达及村寨，不同坡面看的是不同层次", "lat": 23.123, "lng": 102.788, "altitude": "一至两晚", "location": "元阳新街／建水", "category": "pasture", "categoryName": "田园", "loop": "south", "region": "滇南", "grade": "专程", "vehicle": "公路上山，住新街或选好的观景片区；跨点往返要核车", "weatherDep": "水面、稻色与云雾条件分别核对", "photos": [], "core": "多依树和坝达给不同方向的层次，阿者科更偏村寨与梯田关系。两篇小红书正文均把新街与南沙区分开，进山后依赖当地车辆，但费用不同。评论也有没拼到车、因担心返程取消坝达的实例。若核心是清晨水面，优先住多依树步行圈，先确认傍晚返程。山路与雾可能吞掉多个观景点的时间。", "autumn": "水面、稻色与云雾条件分别核对", "weather": "水面、稻色与云雾条件分别核对", "traffic": "公路上山，住新街或选好的观景片区；跨点往返要核车", "tips": "建议留 一至两晚。实际班次、开放和价格按出行日核对。", "source": "<a href=\"https://whc.unesco.org/en/list/1111\">UNESCO · 红河哈尼梯田</a> · <a href=\"research.md\">研究底稿</a>"}, {"id": "15", "name": "蒙自碧色寨", "alias": "滇越铁路遗迹，适合历史主题", "lat": 23.448, "lng": 103.468, "altitude": "半天", "location": "蒙自站", "category": "culture", "categoryName": "人文", "loop": "south", "region": "滇南", "grade": "顺路", "vehicle": "从蒙自城区接驳，和建水米轨比较后取舍", "weatherDep": "对能见度依赖较低", "photos": [], "core": "滇越铁路遗迹，适合历史主题", "autumn": "对能见度依赖较低", "weather": "对能见度依赖较低", "traffic": "从蒙自城区接驳，和建水米轨比较后取舍", "tips": "建议留 半天。实际班次、开放和价格按出行日核对。", "source": "<a href=\"https://zhuanti.mct.gov.cn/yn.html\">文旅部 · 云南乡村旅游线路</a> · <a href=\"research.md\">研究底稿</a>"}, {"id": "16", "name": "景洪与傣族村寨", "alias": "用雨林植物与村寨体验替代重复逛商业街", "lat": 22.006, "lng": 100.797, "altitude": "一天", "location": "西双版纳站", "category": "culture", "categoryName": "人文", "loop": "tropical", "region": "普洱与版纳", "grade": "顺路", "vehicle": "住景洪，村寨另核公交或车程", "weatherDep": "湿热和降雨影响户外时长", "photos": [], "core": "用雨林植物与村寨体验替代重复逛商业街", "autumn": "湿热和降雨影响户外时长", "weather": "湿热和降雨影响户外时长", "traffic": "住景洪，村寨另核公交或车程", "tips": "建议留 一天。实际班次、开放和价格按出行日核对。", "source": "<a href=\"https://zhuanti.mct.gov.cn/yn.html\">文旅部 · 云南乡村旅游线路</a> · <a href=\"research.md\">研究底稿</a>"}, {"id": "17", "name": "中科院版纳植物园", "alias": "西区专类园与东区雨林是不同体验", "lat": 21.918, "lng": 101.251, "altitude": "半天至一天", "location": "景洪／勐仑", "category": "pasture", "categoryName": "田园", "loop": "tropical", "region": "普洱与版纳", "grade": "专程", "vehicle": "景洪到勐仑；核对西门或吊桥入口，东门是工作通道", "weatherDep": "热雨天气缩短跨区步行", "photos": [], "core": "西区适合专类园和低强度游览，东区适合想看雨林与绿石林的人。官方列西门和吊桥为游客入口，东门为工作通道。时间短时集中一片，景洪往返另算。", "autumn": "热雨天气缩短跨区步行", "weather": "热雨天气缩短跨区步行", "traffic": "景洪到勐仑；核对西门或吊桥入口，东门是工作通道", "tips": "建议留 半天至一天。实际班次、开放和价格按出行日核对。", "source": "<a href=\"https://xtbg.ac.cn/2022/ykfw/ryxz/\">中科院植物园 · 入园须知</a> · <a href=\"research.md\">研究底稿</a>"}, {"id": "18", "name": "景迈山", "alias": "古茶林、茶村和坡地聚落", "lat": 22.178, "lng": 100.023, "altitude": "一至两晚", "location": "澜沧／景洪", "category": "culture", "categoryName": "人文", "loop": "tropical", "region": "普洱与版纳", "grade": "专程", "vehicle": "山区车程单算，古茶林与住宿村落提前配对", "weatherDep": "看云海要留机动，茶文化可全年考虑", "photos": [], "core": "如果只想喝茶，普洱城区更易安排。如果目标是看古茶林与村落之间的关系，再把进山和一至两晚纳入成本。住处和想看的村寨优先配对。", "autumn": "看云海要留机动，茶文化可全年考虑", "weather": "看云海要留机动，茶文化可全年考虑", "traffic": "山区车程单算，古茶林与住宿村落提前配对", "tips": "建议留 一至两晚。实际班次、开放和价格按出行日核对。", "source": "<a href=\"https://whc.unesco.org/document/198091\">UNESCO · 景迈山资料</a> · <a href=\"research.md\">研究底稿</a>"}, {"id": "19", "name": "腾冲和顺", "alias": "侨乡古镇，和热海可组成完整主题", "lat": 25.013, "lng": 98.454, "altitude": "半天至一天", "location": "腾冲／保山站", "category": "culture", "categoryName": "人文", "loop": "west", "region": "滇西", "grade": "专程", "vehicle": "住和顺慢逛，或住腾冲城区方便换车", "weatherDep": "全年候选，银杏季与古镇体验分别看", "photos": [], "core": "侨乡古镇，和热海可组成完整主题", "autumn": "全年候选，银杏季与古镇体验分别看", "weather": "全年候选，银杏季与古镇体验分别看", "traffic": "住和顺慢逛，或住腾冲城区方便换车", "tips": "建议留 半天至一天。实际班次、开放和价格按出行日核对。", "source": "<a href=\"https://zhuanti.mct.gov.cn/yn.html\">文旅部 · 云南乡村旅游线路</a> · <a href=\"research.md\">研究底稿</a>"}, {"id": "20", "name": "腾冲热海", "alias": "地热景观与温泉可分开决策", "lat": 24.95, "lng": 98.432, "altitude": "半天", "location": "腾冲城区", "category": "geology", "categoryName": "地质", "loop": "west", "region": "滇西", "grade": "顺路", "vehicle": "城区再接驳景区，核门票涵盖范围", "weatherDep": "雨天核栈道与游览条件", "photos": [], "core": "地热景观与温泉可分开决策", "autumn": "雨天核栈道与游览条件", "weather": "雨天核栈道与游览条件", "traffic": "城区再接驳景区，核门票涵盖范围", "tips": "建议留 半天。实际班次、开放和价格按出行日核对。", "source": "<a href=\"https://zhuanti.mct.gov.cn/yn.html\">文旅部 · 云南乡村旅游线路</a> · <a href=\"research.md\">研究底稿</a>"}, {"id": "21", "name": "丙中洛", "alias": "怒江峡谷、河湾与村落靠公路串联", "lat": 28.023, "lng": 98.631, "altitude": "多日走廊", "location": "六库／贡山", "category": "pass", "categoryName": "峡谷", "loop": "west", "region": "滇西", "grade": "看条件", "vehicle": "先解决返程与落脚点，山路耗时单算", "weatherDep": "雨雪季关注道路公告", "photos": [], "core": "怒江峡谷、河湾与村落靠公路串联", "autumn": "雨雪季关注道路公告", "weather": "雨雪季关注道路公告", "traffic": "先解决返程与落脚点，山路耗时单算", "tips": "建议留 多日走廊。实际班次、开放和价格按出行日核对。", "source": "<a href=\"https://jtyst.yn.gov.cn/xyxw/202601/t20260105_3431033.html\">云南省交通运输厅 · 怒江峡谷</a> · <a href=\"research.md\">研究底稿</a>"}, {"id": "22", "name": "罗平油菜花", "alias": "峰丛间连片油菜花，可比较金鸡峰和梯田", "lat": 24.891, "lng": 104.408, "altitude": "一天", "location": "罗平站", "category": "pasture", "categoryName": "田园", "loop": "east", "region": "滇东和滇东南", "grade": "看条件", "vehicle": "县城到观景点另接驳；住县城便于调车", "weatherDep": "春花期按当季花情复查", "photos": [], "core": "油菜花是是否值得绕行的主变量。2026年2月25日的马街实况只覆盖马街，和金鸡峰不同片区，出发前查两处自己的花情与天气。", "autumn": "春花期按当季花情复查", "weather": "春花期按当季花情复查", "traffic": "县城到观景点另接驳；住县城便于调车", "tips": "建议留 一天。实际班次、开放和价格按出行日核对。", "source": "<a href=\"https://nync.yn.gov.cn/html/2026/zhoushilianbo-new_0225/1424638.html\">云南省农业农村厅 · 2026 马街花情</a> · <a href=\"research.md\">研究底稿</a>"}, {"id": "23", "name": "普者黑", "alias": "峰林、水面与村落，可选步行或水上游览", "lat": 24.106, "lng": 104.1, "altitude": "一天至一晚", "location": "普者黑站／丘北", "category": "lake", "categoryName": "湖泊", "loop": "east", "region": "滇东和滇东南", "grade": "专程", "vehicle": "站到景区或住宿村另接驳", "weatherDep": "想看荷花时按当年花期判断", "photos": [], "core": "峰林、水面与村落，可选步行或水上游览", "autumn": "想看荷花时按当年花期判断", "weather": "想看荷花时按当年花期判断", "traffic": "站到景区或住宿村另接驳", "tips": "建议留 一天至一晚。实际班次、开放和价格按出行日核对。", "source": "<a href=\"https://zhuanti.mct.gov.cn/yn.html\">文旅部 · 云南乡村旅游线路</a> · <a href=\"research.md\">研究底稿</a>"}, {"id": "24", "name": "弥勒", "alias": "温泉、轻度休闲与建筑景观", "lat": 24.407, "lng": 103.443, "altitude": "半天至一天", "location": "弥勒站", "category": "geology", "categoryName": "地质", "loop": "east", "region": "滇东和滇东南", "grade": "顺路", "vehicle": "选城区温泉住宿或景区，分别核到站接驳", "weatherDep": "适合需要轻松停留的行程", "photos": [], "core": "温泉、轻度休闲与建筑景观", "autumn": "适合需要轻松停留的行程", "weather": "适合需要轻松停留的行程", "traffic": "选城区温泉住宿或景区，分别核到站接驳", "tips": "建议留 半天至一天。实际班次、开放和价格按出行日核对。", "source": "<a href=\"https://zhuanti.mct.gov.cn/yn.html\">文旅部 · 云南乡村旅游线路</a> · <a href=\"research.md\">研究底稿</a>"}];
+const HUBS = [["昆明站", 25.018, 102.722], ["大理站", 25.584, 100.238], ["丽江站", 26.82, 100.248], ["香格里拉站", 27.848, 99.648], ["建水站", 23.686, 102.861], ["西双版纳站", 21.976, 100.756], ["保山站", 25.155, 99.171], ["罗平站", 24.91, 104.31], ["普者黑站", 24.017, 104.09]];
+const ROUTES_DATA = {"smallLoop": [[25.049, 102.702], [25.706, 100.198], [26.873, 100.235], [27.817, 99.707]], "g318": [[25.049, 102.702], [23.618, 102.826], [23.123, 102.788]], "g317": [[25.049, 102.702], [22.006, 100.797], [21.918, 101.251]], "abaLoop": [[25.706, 100.198], [25.013, 98.454], [24.95, 98.432]], "lixiao": [[25.049, 102.702], [24.407, 103.443], [24.106, 104.1]]};
+
+const tileGaoDeVector = L.tileLayer('https://webrd0{s}.is.autonavi.com/appmaptile?lang=zh_cn&size=1&scale=1&style=8&x={x}&y={y}&z={z}', {
+  subdomains: ['1', '2', '3', '4'],
+  maxZoom: 18,
+  attribution: '&copy; 高德地图 AutoNavi'
+});
+
+const tileGaoDeSatImage = L.tileLayer('https://webst0{s}.is.autonavi.com/appmaptile?style=6&x={x}&y={y}&z={z}', {
+  subdomains: ['1', '2', '3', '4'],
+  maxZoom: 18,
+  attribution: '&copy; 高德卫星'
+});
+const tileGaoDeSatLabel = L.tileLayer('https://webst0{s}.is.autonavi.com/appmaptile?style=8&x={x}&y={y}&z={z}', {
+  subdomains: ['1', '2', '3', '4'],
+  maxZoom: 18
+});
+const layerGaoDeSatellite = L.layerGroup([tileGaoDeSatImage, tileGaoDeSatLabel]);
+
+const tileTopo = L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Topo_Map/MapServer/tile/{z}/{y}/{x}', {
+  maxZoom: 18,
+  attribution: 'Tiles &copy; Esri World Topo'
+});
+
+const map = L.map('map', {
+  center: [25.25, 101.45],
+  zoom: 6.5,
+  layers: [tileGaoDeVector],
+  zoomControl: false
+});
+
+tileGaoDeVector.once('tileerror', () => {
+  if (map.hasLayer(tileGaoDeVector)) {
+    map.removeLayer(tileGaoDeVector);
+    tileTopo.addTo(map);
+  }
+});
+
+L.control.zoom({ position: 'topright' }).addTo(map);
+
+const baseMaps = {
+  "🇨🇳 高德全中文标准地图 (推荐)": tileGaoDeVector,
+  "🛰️ 高德卫星影像 (含中文标注)": layerGaoDeSatellite,
+  "🏔️ Esri 地形起伏图": tileTopo
+};
+L.control.layers(baseMaps, null, { position: 'topright' }).addTo(map);
+
+// ==================== 4. PROVINCIAL & PREFECTURAL BOUNDARIES LAYER ====================
+const boundaryGroup = L.layerGroup();
+
+
+
+for (const [name, lat, lng] of HUBS) {
+  L.circleMarker([lat, lng], { radius: 5, color: '#2563eb', fillOpacity: 0.9 })
+    .bindTooltip(name).addTo(boundaryGroup);
+}
+
+document.getElementById('toggleBoundary').addEventListener('click', function() {
+  this.classList.toggle('active');
+  if (this.classList.contains('active')) boundaryGroup.addTo(map);
+  else map.removeLayer(boundaryGroup);
+});
+
+// ==================== 5. COMPACT MARKERS WITH SPOT NAMES ====================
+const markerGroup = L.layerGroup().addTo(map);
+const markersMap = new Map();
+
+function getCategoryColor(cat) {
+  switch(cat) {
+    case 'snow': return '#0284c7';
+    case 'lake': return '#0d9488';
+    case 'pass': return '#ea580c';
+    case 'culture': return '#be123c';
+    case 'pasture': return '#16a34a';
+    case 'road': return '#475569';
+    case 'geology': return '#334155';
+    default: return '#2563eb';
+  }
+}
+
+function getCategoryIcon(cat) {
+  switch(cat) {
+    case 'snow': return '🏔️';
+    case 'lake': return '💧';
+    case 'pass': return '🌄';
+    case 'culture': return '🏯';
+    case 'pasture': return '🌿';
+    case 'road': return '🛣️';
+    case 'geology': return '🗿';
+    default: return '📍';
+  }
+}
+
+function createCompactMarker(spot) {
+  const color = getCategoryColor(spot.category);
+  const icon = getCategoryIcon(spot.category);
+  const isSelected = spot.id === currentSelectedSpotId ? 'selected' : '';
+
+  const html = `
+    <div class="spot-marker-wrap ${isSelected}" id="marker-${spot.id}">
+      <div class="marker-pin-compact" style="background: ${color};">
+        <span class="marker-icon-compact">${icon}</span>
+      </div>
+      <div class="marker-label-tag">${spot.name}</div>
+    </div>
+  `;
+
+  return L.divIcon({
+    className: 'custom-spot-marker',
+    html: html,
+    iconSize: [70, 42],
+    iconAnchor: [35, 20]
+  });
+}
+
+function renderMarkers(spotsToRender) {
+  markerGroup.clearLayers();
+  markersMap.clear();
+
+  spotsToRender.forEach(spot => {
+    const marker = L.marker([spot.lat, spot.lng], {
+      icon: createCompactMarker(spot),
+      title: spot.name,
+      zIndexOffset: 100
+    });
+
+    marker.on('click', () => {
+      openSpotDetail(spot.id);
+    });
+
+    markerGroup.addLayer(marker);
+    markersMap.set(spot.id, marker);
+  });
+}
+
+// ==================== 6. ROUTE OVERLAYS ====================
+const routeLines = {
+  smallLoop: L.polyline(ROUTES_DATA.smallLoop, { color: '#2563eb', weight: 4.5, opacity: 0.85, dashArray: '8, 8' }),
+  g318: L.polyline(ROUTES_DATA.g318, { color: '#e11d48', weight: 4.5, opacity: 0.85 }),
+  g317: L.polyline(ROUTES_DATA.g317, { color: '#d97706', weight: 4.5, opacity: 0.85 }),
+  abaLoop: L.polyline(ROUTES_DATA.abaLoop, { color: '#059669', weight: 4.5, opacity: 0.85, dashArray: '6, 6' }),
+  lixiao: L.polyline(ROUTES_DATA.lixiao, { color: '#7c3aed', weight: 5, opacity: 0.9 })
+};
+
+document.getElementById('toggleSmallLoop').addEventListener('click', function() {
+  this.classList.toggle('active');
+  if (this.classList.contains('active')) routeLines.smallLoop.addTo(map);
+  else map.removeLayer(routeLines.smallLoop);
+});
+document.getElementById('toggle318').addEventListener('click', function() {
+  this.classList.toggle('active');
+  if (this.classList.contains('active')) routeLines.g318.addTo(map);
+  else map.removeLayer(routeLines.g318);
+});
+document.getElementById('toggle317').addEventListener('click', function() {
+  this.classList.toggle('active');
+  if (this.classList.contains('active')) routeLines.g317.addTo(map);
+  else map.removeLayer(routeLines.g317);
+});
+document.getElementById('toggleAbaLoop').addEventListener('click', function() {
+  this.classList.toggle('active');
+  if (this.classList.contains('active')) routeLines.abaLoop.addTo(map);
+  else map.removeLayer(routeLines.abaLoop);
+});
+document.getElementById('toggleLixiao').addEventListener('click', function() {
+  this.classList.toggle('active');
+  if (this.classList.contains('active')) routeLines.lixiao.addTo(map);
+  else map.removeLayer(routeLines.lixiao);
+});
+
+// ==================== 7. STREAMLINED SIDEBAR LOGIC ====================
+let currentFilterType = 'all';
+let currentFilterLoop = 'all';
+let currentSearchQuery = '';
+let currentSelectedSpotId = null;
+
+function filterSpots() {
+  return SPOTS_DATA.filter(spot => {
+    const matchType = (currentFilterType === 'all') || (spot.category === currentFilterType);
+    const matchLoop = (currentFilterLoop === 'all') || (spot.loop === currentFilterLoop);
+    const query = currentSearchQuery.trim().toLowerCase();
+    const matchQuery = !query ||
+      spot.name.toLowerCase().includes(query) ||
+      spot.location.toLowerCase().includes(query) ||
+      spot.core.toLowerCase().includes(query) ||
+      spot.region.includes(query) || spot.altitude.toLowerCase().includes(query);
+
+    return matchType && matchLoop && matchQuery;
+  });
+}
+
+function renderSidebarList() {
+  const filtered = filterSpots();
+  const listEl = document.getElementById('spotsList');
+  document.getElementById('statsCount').textContent = `${filtered.length} 个点位`;
+
+  if (filtered.length === 0) {
+    listEl.innerHTML = `
+      <div style="text-align: center; padding: 40px 16px; color: #94a3b8;">
+        <div style="font-size: 28px; margin-bottom: 6px;">🔍</div>
+        <div style="font-size: 12px;">未找到匹配景点</div>
+      </div>
+    `;
+    renderMarkers([]);
+    return;
+  }
+
+  let html = '';
+  filtered.forEach(spot => {
+    const isSelected = spot.id === currentSelectedSpotId ? 'selected' : '';
+    const badgeClass = `badge-${spot.category}`;
+    const firstImg = spot.photos[0]?.url;
+
+    html += `
+      <div class="spot-card ${isSelected}" data-id="${spot.id}">
+        ${firstImg ? `<img src="${firstImg}" alt="${spot.name}" class="spot-card-thumb" loading="lazy" />` : `<span class="spot-card-thumb" style="display:grid;place-items:center;font-size:22px" aria-label="暂无实拍">${getCategoryIcon(spot.category)}</span>`}
+        <div class="spot-card-info">
+          <div class="spot-card-top">
+            <span class="spot-card-title">${spot.name}</span>
+            <span class="spot-badge ${badgeClass}">${spot.categoryName}</span>
+          </div>
+          <div class="spot-meta">
+            <span>⛰️ ${spot.altitude.split(' ')[0]}</span>
+            <span>📍 ${spot.location.split('（')[0]}</span>
+          </div>
+        </div>
+      </div>
+    `;
+  });
+
+  listEl.innerHTML = html;
+  renderMarkers(filtered);
+
+  listEl.querySelectorAll('.spot-card').forEach(card => {
+    card.addEventListener('click', () => {
+      openSpotDetail(card.dataset.id);
+    });
+  });
+}
+
+// Type chip clicks
+document.querySelectorAll('#typeFilters .chip').forEach(btn => {
+  btn.addEventListener('click', function() {
+    document.querySelectorAll('#typeFilters .chip').forEach(c => c.classList.remove('active'));
+    this.classList.add('active');
+    currentFilterType = this.dataset.type;
+    renderSidebarList();
+  });
+});
+
+// Loop filter clicks
+document.querySelectorAll('#loopFilters .loop-btn').forEach(btn => {
+  btn.addEventListener('click', function() {
+    document.querySelectorAll('#loopFilters .loop-btn').forEach(c => c.classList.remove('active'));
+    this.classList.add('active');
+    currentFilterLoop = this.dataset.loop;
+    renderSidebarList();
+  });
+});
+
+// Search input
+const searchInput = document.getElementById('searchInput');
+const searchClear = document.getElementById('searchClear');
+
+searchInput.addEventListener('input', function() {
+  currentSearchQuery = this.value;
+  searchClear.style.display = this.value ? 'block' : 'none';
+  renderSidebarList();
+});
+
+searchClear.addEventListener('click', function() {
+  searchInput.value = '';
+  currentSearchQuery = '';
+  this.style.display = 'none';
+  renderSidebarList();
+});
+
+const sidebar = document.getElementById('spotsSidebar');
+document.getElementById('btnToggleSidebar').addEventListener('click', () => {
+  sidebar.classList.remove('auto-mini');
+  sidebar.classList.toggle('collapsed');
+});
+
+// ==================== 8. EXPANDED DETAIL DRAWER (TWO-COLUMN & PHOTO MANAGEMENT) ====================
+const drawer = document.getElementById('detailDrawer');
+let currentPhotoIndex = 0;
+let currentPhotosList = [];
+
+// Toast notification helper
+function showToast(msg) {
+  const container = document.getElementById('toastContainer');
+  if (!container) return;
+  const el = document.createElement('div');
+  el.className = 'toast-popup';
+  el.textContent = msg;
+  container.appendChild(el);
+  setTimeout(() => {
+    if (el.parentNode) el.parentNode.removeChild(el);
+  }, 2600);
+}
+
+// Get effective photos for a spot, combining defaults and localStorage custom/deleted
+function getSpotPhotos(spotId) {
+  const spot = SPOTS_DATA.find(s => s.id === spotId);
+  if (!spot) return [];
+
+  const defaultPhotos = (spot.photos && spot.photos.length > 0)
+    ? spot.photos.map(p => ({ url: p.url, title: p.title, isCustom: false }))
+    : [];
+
+  let customPhotos = [];
+  try {
+    const rawCustom = localStorage.getItem('yunnan_custom_photos_' + spotId);
+    if (rawCustom) customPhotos = JSON.parse(rawCustom);
+  } catch (e) { console.error(e); }
+
+  let deletedPhotos = [];
+  try {
+    const rawDeleted = localStorage.getItem('yunnan_deleted_photos_' + spotId);
+    if (rawDeleted) deletedPhotos = JSON.parse(rawDeleted);
+  } catch (e) { console.error(e); }
+
+  // Filter out deleted photos
+  const filteredDefaults = defaultPhotos.filter(p => !deletedPhotos.includes(p.url));
+  const filteredCustoms = customPhotos.filter(p => !deletedPhotos.includes(p.url));
+
+  return [...filteredDefaults, ...filteredCustoms];
+}
+
+function updateResetButtonVisibility(spotId) {
+  const btnReset = document.getElementById('btnResetPhotos');
+  if (!btnReset) return;
+  const hasCustom = !!localStorage.getItem('yunnan_custom_photos_' + spotId);
+  const hasDeleted = !!localStorage.getItem('yunnan_deleted_photos_' + spotId);
+  btnReset.style.display = (hasCustom || hasDeleted) ? 'inline-flex' : 'none';
+}
+
+function switchGalleryPhoto(index) {
+  const mainPhoto = document.getElementById('drawerMainPhoto');
+  const captionText = document.getElementById('photoCaptionText');
+  const counterBadge = document.getElementById('photoCounterBadge');
+  const btnDelete = document.getElementById('btnDeleteCurrentPhoto');
+
+  if (!currentPhotosList || currentPhotosList.length === 0) {
+    currentPhotoIndex = 0;
+    mainPhoto.style.opacity = '0.4';
+    mainPhoto.src = 'data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="400" height="300" fill="%23334155"><rect width="100%" height="100%" fill="%231e293b"/><text x="50%" y="50%" fill="%2394a3b8" font-size="16" text-anchor="middle" dominant-baseline="middle">画廊暂无图片，请点击下方添加</text></svg>';
+    captionText.textContent = "暂无实拍照片";
+    counterBadge.textContent = "0 / 0";
+    if (btnDelete) btnDelete.disabled = true;
+    return;
+  }
+
+  if (btnDelete) btnDelete.disabled = false;
+  if (index < 0) index = 0;
+  if (index >= currentPhotosList.length) index = currentPhotosList.length - 1;
+  currentPhotoIndex = index;
+
+  const p = currentPhotosList[index];
+  mainPhoto.style.opacity = '0.3';
+  setTimeout(() => {
+    mainPhoto.src = p.url;
+    mainPhoto.style.opacity = '1';
+  }, 100);
+
+  captionText.textContent = p.title || `视角 ${index + 1}`;
+  counterBadge.textContent = `${index + 1} / ${currentPhotosList.length}`;
+
+  // Update active thumbnail in grid
+  document.querySelectorAll('.thumb-card').forEach((card, idx) => {
+    card.classList.toggle('active', idx === index);
+  });
+}
+
+function renderGalleryThumbs() {
+  const thumbsGrid = document.getElementById('galleryThumbsGrid');
+  const countText = document.getElementById('galleryCountText');
+  if (!thumbsGrid) return;
+
+  countText.textContent = `共 ${currentPhotosList.length} 张`;
+
+  if (currentPhotosList.length === 0) {
+    thumbsGrid.innerHTML = `
+      <div style="grid-column: 1 / -1; text-align: center; padding: 20px 8px; color: #94a3b8; font-size: 11.5px;">
+        已删除所有照片，可点击【粘贴外链】或【恢复默认】
+      </div>
+    `;
+    return;
+  }
+
+  let html = '';
+  currentPhotosList.forEach((p, idx) => {
+    const isActive = idx === currentPhotoIndex ? 'active' : '';
+    let tag = idx === 0 ? '主视角' : (p.title && p.title.includes('秋') ? '金秋' : (p.isCustom ? '自定义' : `视角${idx+1}`));
+    html += `
+      <div class="thumb-card ${isActive}" data-idx="${idx}" title="${p.title}">
+        <img src="${p.url}" alt="${p.title}" referrerpolicy="no-referrer" />
+        <span class="thumb-tag-badge">${tag}</span>
+        <div class="thumb-delete-icon" data-del-idx="${idx}" title="从画廊中删除此图">✕</div>
+      </div>
+    `;
+  });
+
+  thumbsGrid.innerHTML = html;
+
+  // Bind clicks to switch photo
+  thumbsGrid.querySelectorAll('.thumb-card').forEach(card => {
+    card.addEventListener('click', function(e) {
+      if (e.target.classList.contains('thumb-delete-icon')) return;
+      const idx = parseInt(this.dataset.idx, 10);
+      switchGalleryPhoto(idx);
+    });
+  });
+
+  // Bind delete icon clicks
+  thumbsGrid.querySelectorAll('.thumb-delete-icon').forEach(btn => {
+    btn.addEventListener('click', function(e) {
+      e.stopPropagation();
+      const idx = parseInt(this.dataset.delIdx, 10);
+      deletePhotoAt(idx);
+    });
+  });
+}
+
+function deletePhotoAt(index) {
+  if (!currentSelectedSpotId) return;
+  if (!currentPhotosList || index < 0 || index >= currentPhotosList.length) return;
+
+  const photoToDelete = currentPhotosList[index];
+  const confirmMsg = `确定要从当前景点画廊中删除【${photoToDelete.title || '该照片'}】吗？\n（系统内置照片删除后随时可点击“恢复默认”找回）`;
+  if (!confirm(confirmMsg)) return;
+
+  // Track deletion in localStorage
+  let deletedPhotos = [];
+  try {
+    const rawDeleted = localStorage.getItem('yunnan_deleted_photos_' + currentSelectedSpotId);
+    if (rawDeleted) deletedPhotos = JSON.parse(rawDeleted);
+  } catch (e) {}
+
+  if (!deletedPhotos.includes(photoToDelete.url)) {
+    deletedPhotos.push(photoToDelete.url);
+    localStorage.setItem('yunnan_deleted_photos_' + currentSelectedSpotId, JSON.stringify(deletedPhotos));
+  }
+
+  // If it was a custom photo, also remove from custom_photos_
+  if (photoToDelete.isCustom) {
+    try {
+      const rawCustom = localStorage.getItem('yunnan_custom_photos_' + currentSelectedSpotId);
+      if (rawCustom) {
+        let customList = JSON.parse(rawCustom);
+        customList = customList.filter(cp => cp.url !== photoToDelete.url);
+        localStorage.setItem('yunnan_custom_photos_' + currentSelectedSpotId, JSON.stringify(customList));
+      }
+    } catch (e) {}
+  }
+
+  // Re-fetch and re-render
+  currentPhotosList = getSpotPhotos(currentSelectedSpotId);
+  if (currentPhotoIndex >= currentPhotosList.length) {
+    currentPhotoIndex = Math.max(0, currentPhotosList.length - 1);
+  }
+
+  renderGalleryThumbs();
+  switchGalleryPhoto(currentPhotoIndex);
+  updateResetButtonVisibility(currentSelectedSpotId);
+  showToast('🗑️ 照片已成功从画廊中移除');
+}
+
+function addCustomPhoto(url, title) {
+  if (!currentSelectedSpotId) return;
+  const cleanUrl = url.trim();
+  if (!cleanUrl) return;
+
+  const cleanTitle = title.trim() || '自选实拍图';
+
+  let customPhotos = [];
+  try {
+    const rawCustom = localStorage.getItem('yunnan_custom_photos_' + currentSelectedSpotId);
+    if (rawCustom) customPhotos = JSON.parse(rawCustom);
+  } catch (e) {}
+
+  // Remove from deleted list if it was deleted previously
+  try {
+    const rawDeleted = localStorage.getItem('yunnan_deleted_photos_' + currentSelectedSpotId);
+    if (rawDeleted) {
+      let deletedList = JSON.parse(rawDeleted);
+      deletedList = deletedList.filter(u => u !== cleanUrl);
+      localStorage.setItem('yunnan_deleted_photos_' + currentSelectedSpotId, JSON.stringify(deletedList));
+    }
+  } catch (e) {}
+
+  customPhotos.push({
+    url: cleanUrl,
+    title: cleanTitle,
+    isCustom: true
+  });
+  localStorage.setItem('yunnan_custom_photos_' + currentSelectedSpotId, JSON.stringify(customPhotos));
+
+  // Reload photos
+  currentPhotosList = getSpotPhotos(currentSelectedSpotId);
+  currentPhotoIndex = currentPhotosList.length - 1;
+  renderGalleryThumbs();
+  switchGalleryPhoto(currentPhotoIndex);
+  updateResetButtonVisibility(currentSelectedSpotId);
+  showToast('✅ 成功添加新照片并持久保存在本地！');
+}
+
+function resetSpotPhotos(spotId) {
+  if (!spotId) return;
+  if (!confirm('确定要恢复该景点的初始默认实拍照片吗？\n（将清除针对该景点的自定义添加和删除记录）')) return;
+
+  localStorage.removeItem('yunnan_custom_photos_' + spotId);
+  localStorage.removeItem('yunnan_deleted_photos_' + spotId);
+
+  currentPhotosList = getSpotPhotos(spotId);
+  currentPhotoIndex = 0;
+  renderGalleryThumbs();
+  switchGalleryPhoto(0);
+  updateResetButtonVisibility(spotId);
+  showToast('↺ 已恢复系统初始默认实拍照片！');
+}
+
+function openSpotDetail(spotId) {
+  const spot = SPOTS_DATA.find(s => s.id === spotId);
+  if (!spot) return;
+
+  currentSelectedSpotId = spotId;
+
+  // Auto-minimize left sidebar so focus is on detail & map!
+  sidebar.classList.add('auto-mini');
+  document.getElementById('sidebarToggleLabel').textContent = '展开列表';
+
+  // Highlight card in sidebar list
+  document.querySelectorAll('.spot-card').forEach(c => {
+    c.classList.toggle('selected', c.dataset.id === spotId);
+  });
+
+  // Highlight marker on map
+  document.querySelectorAll('.spot-marker-wrap').forEach(m => {
+    m.classList.remove('selected');
+  });
+  const elMarker = document.getElementById(`marker-${spotId}`);
+  if (elMarker) elMarker.classList.add('selected');
+
+  // Load photos from data repository + localStorage overrides
+  currentPhotosList = getSpotPhotos(spotId);
+  currentPhotoIndex = 0;
+
+  renderGalleryThumbs();
+  switchGalleryPhoto(0);
+  updateResetButtonVisibility(spotId);
+
+  // Header texts
+  document.getElementById('drawerTitle').textContent = spot.name;
+  document.getElementById('drawerAlias').textContent = spot.alias;
+
+  const tagsHtml = `
+    <span class="spot-badge badge-${spot.category}" style="font-size: 11px; padding: 2px 8px;">${spot.categoryName}</span>
+    <span style="font-size: 11px; background: #e0f2fe; color: #0284c7; padding: 2px 8px; border-radius: 6px; font-weight: 600;">${spot.grade}</span>
+    <span style="font-size: 11px; background: #f1f5f9; color: #475569; padding: 2px 7px; border-radius: 6px; font-weight: 500;">${spot.region}</span>
+  `;
+  document.getElementById('drawerTags').innerHTML = tagsHtml;
+
+  document.getElementById('specAltitude').textContent = spot.altitude;
+  document.getElementById('specLocation').textContent = spot.location;
+  document.getElementById('specWeather').textContent = spot.weatherDep;
+  document.getElementById('specVehicle').textContent = spot.vehicle.split('/')[0];
+
+  document.getElementById('descCore').textContent = spot.core;
+  document.getElementById('descAutumn').innerHTML = `<strong>🍁 季节与观赏条件：</strong> ${spot.autumn}`;
+
+  // Decision dimensions: Chengdu Route, Fees, Internal Hiking
+  const elChengdu = document.getElementById('descChengdu');
+  if (elChengdu) {
+    elChengdu.innerHTML = spot.chengduTraffic
+      ? `<strong>🚗 到达与末段接驳：</strong> ${spot.chengduTraffic}`
+      : `<strong>🚗 到达与末段接驳：</strong> ${spot.traffic}`;
+  }
+
+  const elFees = document.getElementById('descFees');
+  if (elFees) {
+    elFees.innerHTML = spot.feeDetail
+      ? `<strong>💰 门票与交通费用清单：</strong> ${spot.feeDetail}`
+      : `<strong>💰 门票费用：</strong> 以景区现场和官方平台公示为准。`;
+  }
+
+  const elInternalTransit = document.getElementById('descInternalTransit');
+  if (elInternalTransit) {
+    elInternalTransit.innerHTML = spot.internalTransit
+      ? `<strong>⚠️ 游览与交通投入：</strong> ${spot.internalTransit}`
+      : `<strong>⚠️ 内部交通：</strong> 实际开放区域与换乘点待按出行日核实。`;
+  }
+
+  // Standalone guide banner trigger
+  const standaloneBanner = document.getElementById('standaloneBanner');
+  const standalonePath = STANDALONE_PAGES[spotId];
+  if (standaloneBanner) {
+    if (standalonePath) {
+      standaloneBanner.style.display = 'block';
+      const btnOpen = document.getElementById('btnOpenStandalonePage');
+      if (btnOpen) {
+        btnOpen.onclick = () => window.open(standalonePath, '_blank');
+      }
+    } else {
+      standaloneBanner.style.display = 'none';
+    }
+  }
+
+  document.getElementById('descWeather').innerHTML = `<strong>☀️ 天气与能见度：</strong> ${spot.weather}`;
+  document.getElementById('descTraffic').innerHTML = `<strong>🚗 交通与路况：</strong> ${spot.traffic}`;
+  document.getElementById('descTips').innerHTML = `<strong>⚠️ 停留时间与待核实项：</strong> ${spot.tips}`;
+  document.getElementById('descSource').innerHTML = `📌 <strong>调研来源：</strong> ${spot.source}`;
+
+  // Smart fly to: Shift map center so marker sits in the middle of the VISIBLE left canvas!
+  flyToSpotWithOffset(spot.lat, spot.lng, 10.5);
+
+  // Open drawer
+  drawer.classList.add('open');
+}
+
+// Offset map center so spot is nicely centered in the left visible map area
+function flyToSpotWithOffset(lat, lng, zoom = 10.5) {
+  const isDesktop = window.innerWidth > 820;
+  const drawerW = isDesktop ? (drawer.offsetWidth || 840) : 0;
+
+  if (drawerW > 0) {
+    const targetPx = map.project([lat, lng], zoom);
+    // Shift center right by drawerW/2 -> marker appears centered in the visible left map area
+    const offsetPx = targetPx.add([drawerW / 2, 0]);
+    const offsetLatLng = map.unproject(offsetPx, zoom);
+    map.flyTo(offsetLatLng, zoom, { duration: 1.1 });
+  } else {
+    map.flyTo([lat, lng], zoom, { duration: 1.1 });
+  }
+}
+
+function closeSpotDetail() {
+  drawer.classList.remove('open');
+  currentSelectedSpotId = null;
+  document.querySelectorAll('.spot-card').forEach(c => c.classList.remove('selected'));
+  document.querySelectorAll('.spot-marker-wrap').forEach(m => m.classList.remove('selected'));
+
+  // Restore left sidebar when drawer is closed
+  sidebar.classList.remove('auto-mini');
+  document.getElementById('sidebarToggleLabel').textContent = '☰ 列表';
+}
+
+document.getElementById('drawerCloseBtn').addEventListener('click', closeSpotDetail);
+
+// FlyTo Button in Drawer
+document.getElementById('btnFlyTo').addEventListener('click', () => {
+  if (!currentSelectedSpotId) return;
+  const spot = SPOTS_DATA.find(s => s.id === currentSelectedSpotId);
+  if (spot) flyToSpotWithOffset(spot.lat, spot.lng, 11.5);
+});
+
+// External Map navigation
+document.getElementById('btnExternalMap').addEventListener('click', () => {
+  if (!currentSelectedSpotId) return;
+  const spot = SPOTS_DATA.find(s => s.id === currentSelectedSpotId);
+  if (spot) {
+    const url = `https://uri.amap.com/search?keyword=${encodeURIComponent(spot.name)}`;
+    window.open(url, '_blank');
+  }
+});
+
+// Delete Current Photo button
+document.getElementById('btnDeleteCurrentPhoto').addEventListener('click', () => {
+  deletePhotoAt(currentPhotoIndex);
+});
+
+// Reset Photos button
+document.getElementById('btnResetPhotos').addEventListener('click', () => {
+  resetSpotPhotos(currentSelectedSpotId);
+});
+
+// Local File Upload Input
+document.getElementById('localFileInput').addEventListener('change', function(e) {
+  const file = e.target.files[0];
+  if (!file) return;
+
+  const reader = new FileReader();
+  reader.onload = function(evt) {
+    const dataUrl = evt.target.result;
+    const title = `本地实拍: ${file.name.replace(/\.[^/.]+$/, '')}`;
+    addCustomPhoto(dataUrl, title);
+  };
+  reader.readAsDataURL(file);
+  this.value = ''; // Reset input so same file can be re-selected if needed
+});
+
+// Paste Image URL Modal logic
+const photoModal = document.getElementById('photoUrlModal');
+const inputPhotoUrl = document.getElementById('inputPhotoUrl');
+const inputPhotoTitle = document.getElementById('inputPhotoTitle');
+
+document.getElementById('btnPasteImageUrl').addEventListener('click', () => {
+  inputPhotoUrl.value = '';
+  inputPhotoTitle.value = '';
+  photoModal.style.display = 'flex';
+  setTimeout(() => inputPhotoUrl.focus(), 100);
+});
+
+function closePhotoModal() {
+  photoModal.style.display = 'none';
+}
+
+document.getElementById('btnClosePhotoModal').addEventListener('click', closePhotoModal);
+document.getElementById('btnCancelPhotoModal').addEventListener('click', closePhotoModal);
+
+photoModal.addEventListener('click', (e) => {
+  if (e.target === photoModal) closePhotoModal();
+});
+
+document.getElementById('btnConfirmPhotoAdd').addEventListener('click', () => {
+  const url = inputPhotoUrl.value.trim();
+  const title = inputPhotoTitle.value.trim();
+  if (!url) {
+    alert('请输入有效的图片链接 URL！');
+    inputPhotoUrl.focus();
+    return;
+  }
+  addCustomPhoto(url, title);
+  closePhotoModal();
+});
+
+// Enter key submit in modal
+inputPhotoUrl.addEventListener('keydown', (e) => {
+  if (e.key === 'Enter') {
+    document.getElementById('btnConfirmPhotoAdd').click();
+  }
+});
+inputPhotoTitle.addEventListener('keydown', (e) => {
+  if (e.key === 'Enter') {
+    document.getElementById('btnConfirmPhotoAdd').click();
+  }
+});
+
+// Escape key closes modal or drawer
+document.addEventListener('keydown', (e) => {
+  if (e.key === 'Escape') {
+    if (photoModal.style.display === 'flex') {
+      closePhotoModal();
+    } else {
+      closeSpotDetail();
+    }
+  }
+});
+
+// Initialize on Load
+renderSidebarList();
+
+// Auto-navigate and focus on spot if URL contains ?spot=<id>
+(function checkUrlSpotParam() {
+  const urlParams = new URLSearchParams(window.location.search);
+  const targetSpot = urlParams.get('spot');
+  if (targetSpot) {
+    setTimeout(() => {
+      openSpotDetail(targetSpot);
+    }, 350);
+  }
+})();
+</script>
+
+</body>
+</html>

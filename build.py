@@ -54,9 +54,48 @@ options=''.join(f'<option value="{key}">{label}</option>' for key,label in group
 cover=re.search(r'data:image/webp;base64,([A-Za-z0-9+/=]+)',(root/'legacy-itinerary.html').read_text(encoding='utf-8'))
 import base64
 (root/'snow-mountain.webp').write_bytes(base64.b64decode(cover[1]))
-scripts='<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"><script defer src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script><script defer src="map.js"></script>'
-body=f'''<main><section class="hero"><div><p class="kicker">云南旅行研究</p><h1>云南去哪儿</h1><p class="lead">按片区比较风景、季节与交通成本，挑出值得为它留时间的地方。</p><a class="primary" href="#selection">查看候选地图</a></div><figure><img src="snow-mountain.webp" alt="从丽江眺望玉龙雪山"><figcaption>从丽江眺望玉龙雪山</figcaption></figure></section>
-<section class="choices"><h2>先比较这几种取舍</h2><ul><li><strong>湖边慢走</strong> 洱海西岸重骑行与村落，抚仙湖适合昆明周边留白，泸沽湖需要留公路和过夜时间。</li><li><strong>雪山和高原</strong> 玉龙雪山看索道与风，飞来寺看能见度和公路投入，独克宗适合减少当天活动量。</li><li><strong>雨林、茶村或梯田</strong> 版纳植物园易按半天或一天取舍，景迈山与元阳更依赖末段接驳和过夜。</li></ul></section>
-<section id="selection"><h2>候选地图</h2><p>点位用于比较地理位置。景区实际入口与上车点按出行日复核。住区和交通枢纽见对应地点。</p><div class="filters"><label>片区 <select id="region"><option value="">全部片区</option>{options}</select></label><label>选点判断 <select id="grade"><option value="">全部</option><option>专程</option><option>顺路</option><option>看条件</option></select></label><output id="count" aria-live="polite">{len(items)} 个候选</output></div><div id="map" aria-label="云南候选地图"><p>底图未载入时可以直接浏览下方候选列表。</p></div><div class="cards">{''.join(map(card,items))}</div></section><p><a href="legacy-itinerary.html">原仓库 6／8／10 日草案</a></p></main>'''
-write('index.html',page('云南去哪儿 · 选点地图',body,scripts=scripts))
-write('map.js','const points = '+json.dumps(items,ensure_ascii=False)+';\n'+(root/'map.template.js').read_text(encoding='utf-8-sig'))
+categories = {
+    'snow': ('🏔️', '雪山', [8, 11]),
+    'lake': ('💧', '湖泊', [3, 4, 12, 23]),
+    'pass': ('🌄', '峡谷', [9, 21]),
+    'culture': ('🏯', '人文', [1, 5, 6, 7, 10, 13, 15, 16, 18, 19]),
+    'pasture': ('🌿', '田园', [14, 17, 22]),
+    'geology': ('🗿', '地质', [2, 20, 24]),
+}
+spots = []
+for p in items:
+    sid = p['id']
+    cat = next(key for key, (_, _, ids) in categories.items() if sid in ids)
+    source, url = sources.get(sid, ('文旅部 · 云南乡村旅游线路', 'https://zhuanti.mct.gov.cn/yn.html'))
+    spots.append(dict(
+        id=str(sid), name=p['name'], alias=p['why'], lat=p['lat'], lng=p['lon'],
+        altitude=p['time'], location=p['hub'], category=cat, categoryName=categories[cat][1],
+        loop=p['group'], region=groups[p['group']], grade=p['grade'], vehicle=p['access'],
+        weatherDep=p['season'], photos=[dict(url='snow-mountain.webp',title='从丽江眺望玉龙雪山')] if sid==8 else [],
+        core=deep.get(sid,p['why']), autumn=p['season'], weather=p['season'], traffic=p['access'],
+        tips=f'建议留 {p["time"]}。实际班次、开放和价格按出行日核对。',
+        source=f'<a href="{url}">{source}</a> · <a href="research.md">研究底稿</a>',
+    ))
+hubs = [
+    ['昆明站',25.018,102.722], ['大理站',25.584,100.238], ['丽江站',26.820,100.248],
+    ['香格里拉站',27.848,99.648], ['建水站',23.686,102.861], ['西双版纳站',21.976,100.756],
+    ['保山站',25.155,99.171], ['罗平站',24.91,104.31], ['普者黑站',24.017,104.09],
+]
+corridors = dict(smallLoop=[1,4,7,10], g318=[1,13,14], g317=[1,16,17],
+                 abaLoop=[4,19,20], lixiao=[1,24,23])
+routes = {key:[[items[i-1]['lat'],items[i-1]['lon']] for i in ids] for key,ids in corridors.items()}
+data = {
+    'STANDALONE_PAGES': {p['id']:f'spots/{p["id"]}.html' for p in spots},
+    'SPOTS_DATA': spots,
+    'HUBS': hubs,
+    'ROUTES_DATA': routes,
+}
+script = '\n'.join(f'const {name} = {json.dumps(value,ensure_ascii=False)};' for name,value in data.items())
+region_buttons = '<button class="loop-btn active" data-loop="all">全部</button>' + ''.join(
+    f'<button class="loop-btn" data-loop="{key}">{label}</button>' for key,label in groups.items()
+)
+type_buttons = f'<button class="chip active" data-type="all">全部 ({len(items)})</button>' + ''.join(
+    f'<button class="chip" data-type="{key}">{icon} {label}</button>' for key,(icon,label,_) in categories.items()
+)
+template = (root/'selection.template.html').read_text(encoding='utf-8')
+write('index.html',template.replace('@@DATA@@',script).replace('@@REGIONS@@',region_buttons).replace('@@TYPES@@',type_buttons))
