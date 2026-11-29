@@ -16,9 +16,9 @@ if (window.L) {
   mapElement.after(tileNotice);
   tileNotice.hidden = true;
 
-  const basemap = L.tileLayer('https://basemaps.cartocdn.com/light_all/{z}/{x}/{y}.png', {
+  const basemap = L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Topo_Map/MapServer/tile/{z}/{y}/{x}', {
     maxZoom: 18,
-    attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> &copy; <a href="https://carto.com/attributions">CARTO</a>'
+    attribution: 'Tiles &copy; Esri and contributors'
   });
   let loadedTiles = 0;
   let failedTiles = 0;
