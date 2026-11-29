@@ -1257,25 +1257,12 @@
         <div class="section-title">🚗 到达与末段接驳</div>
         <div class="highlight-card card-traffic" id="descChengdu"></div>
 
-        <!-- Ticket & Transit Fees -->
-        <div class="section-title">💰 费用与预约核验</div>
-        <div class="highlight-card card-autumn" id="descFees"></div>
-
         <!-- Internal Transit & Hardcore Hiking Check -->
         <div class="section-title">⚠️ 内部游览与交通投入</div>
         <div class="highlight-card card-tip" id="descInternalTransit"></div>
 
-        <!-- Weather & Visibility -->
-        <div class="section-title">天气与能见度依赖</div>
-        <div class="highlight-card card-weather" id="descWeather"></div>
-
-        <!-- Traffic & Carpool -->
-        <div class="section-title">公共交通、拼车与路况</div>
-        <div class="highlight-card card-traffic" id="descTraffic"></div>
-
-        <!-- Practical Tip / Reservation -->
-        <div class="section-title">预约门票与避坑提示</div>
-        <div class="highlight-card card-tip" id="descTips"></div>
+        <div class="section-title">与附近候选怎么取舍</div>
+        <div class="highlight-card card-tip" id="descSelection"></div>
 
         <!-- Source Citation -->
         <div class="source-tag-line" id="descSource"></div>
@@ -1887,13 +1874,6 @@ function openSpotDetail(spotId) {
       : `<strong>🚗 到达与末段接驳：</strong> ${spot.traffic}`;
   }
 
-  const elFees = document.getElementById('descFees');
-  if (elFees) {
-    elFees.innerHTML = spot.feeDetail
-      ? `<strong>💰 门票与交通费用清单：</strong> ${spot.feeDetail}`
-      : `<strong>💰 门票费用：</strong> 以景区现场和官方平台公示为准。`;
-  }
-
   const elInternalTransit = document.getElementById('descInternalTransit');
   if (elInternalTransit) {
     elInternalTransit.innerHTML = spot.internalTransit
@@ -1916,9 +1896,7 @@ function openSpotDetail(spotId) {
     }
   }
 
-  document.getElementById('descWeather').innerHTML = `<strong>☀️ 天气与能见度：</strong> ${spot.weather}`;
-  document.getElementById('descTraffic').innerHTML = `<strong>🚗 交通与路况：</strong> ${spot.traffic}`;
-  document.getElementById('descTips').innerHTML = `<strong>⚠️ 停留时间与待核实项：</strong> ${spot.tips}`;
+  document.getElementById('descSelection').textContent = spot.selectionReason;
   document.getElementById('descSource').innerHTML = `📌 <strong>调研来源：</strong> ${spot.source}`;
 
   // Smart fly to: Shift map center so marker sits in the middle of the VISIBLE left canvas!

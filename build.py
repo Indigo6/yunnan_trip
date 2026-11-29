@@ -108,11 +108,10 @@ for p in items:
         loop=p['group'], region=groups[p['group']], grade=p['grade'], vehicle=p['access'],
         weatherDep=p['season'], photos=photos.get(sid, []),
         core=spot_details[p['name']][0], autumn=p['season'], weather=p['season'], traffic=p['access'],
-        feeDetail='票价和项目价格按出行日期、具体入口和票种核对。当前未记录可复核报价。',
         internalTransit=deep.get(sid, spot_details[p['name']][1]),
+        selectionReason=spot_details[p['name']][1],
         chengduTraffic=f'参考枢纽为 {p["hub"]}。{p["access"]}',
-        tips=f'{spot_details[p["name"]][1]} 建议留 {p["time"]}。',
-        source=f'<a href="{url}">{source}</a>' + (' · <a href="https://www.xiaohongshu.com/explore/6b0bb75e000000002a00eebf">11 月 29 日游客原帖</a>' if sid == 8 else '') + ' · <a href="research.md">研究底稿</a>',
+        source=f'<a href="{url}">{source}</a>' + (' · <a href="https://www.xiaohongshu.com/explore/6b0bb75e000000002a00eebf?xsec_token=ABl5QlC0icOr0v-3XOqkIBx_IfLE2fhZvRdSOfvJgQpoo=&xsec_source=pc_feed">11 月 29 日游客原帖</a>' if sid == 8 else '') + ' · <a href="research.md">研究底稿</a>',
     ))
 hubs = [
     ['昆明站',25.018,102.722], ['大理站',25.584,100.238], ['丽江站',26.820,100.248],

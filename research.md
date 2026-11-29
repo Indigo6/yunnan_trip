@@ -14,10 +14,10 @@
 ## 原帖核验
 |原帖|样本条件及观察|可用于选点的判断|
 |---|---|---|
-|[元阳梯田公共交通攻略](https://www.xiaohongshu.com/explore/69857331000000002102a856)|页面标 02-06，实地日未明。作者称从建水客运站坐车，经南沙到新街，再拼车到西线与住宿地。单次购票 ¥48，车曾晚发。评论有人没拼成车，步行后取消坝达。|新街与南沙不能混用。住宿位置和末班前能否找到车影响景点取舍。|
-|[不跟团不自驾元阳梯田公共交通全攻略](https://www.xiaohongshu.com/explore/695cd6db000000001a02eb3f)|页面标 01-06，实地日未明。列多种公共交通方案，建议多依树或普高老寨住宿。建水车价约 ¥29，与前帖不同，是否同班同站未明。评论问日落后是否还有车。|两篇均支持末段要单算。票价和日落后返程仍须问承运方或住宿方。|
-|[元阳梯田灌水期3日游全攻略](https://www.xiaohongshu.com/explore/6b00e4c00000000024030bbb)|页面标 11-21，具体到访日未明。列多依树清晨、坝达傍晚与爱春午前，也给了每晚 ¥200–500 的民宿概算。缺少实际订单和对应住宿日期。|用作分点调研线索。不能外推水情、客流或价格。云南省水利厅材料也显示不同梯田水量条件不一。|
-|[景迈山（2日公共交通版）](https://www.xiaohongshu.com/explore/6a2acc9b000000001603e21a)|编辑于 08-19，到访日未明。作者叙述从惠民上山，糯干、翁基、芒洪之间另叫车，部分段未拼到人。回程坐公交，评论仍有人询问清晨下山衔接。|单样本验证可安排村际车，但时刻和上下车点待第二样本及承运方核实。|
+|[元阳梯田公共交通攻略](https://www.xiaohongshu.com/explore/69857331000000002102a856?xsec_token=ABwSXZ_WoMCDjn4AaK1G4drsAH-INgoa5uxyZaGR6NGa4=&xsec_source=pc_feed)|页面标 02-06，实地日未明。作者称从建水客运站坐车，经南沙到新街，再拼车到西线与住宿地。单次购票 ¥48，车曾晚发。评论有人没拼成车，步行后取消坝达。|新街与南沙不能混用。住宿位置和末班前能否找到车影响景点取舍。|
+|[不跟团不自驾元阳梯田公共交通全攻略](https://www.xiaohongshu.com/explore/695cd6db000000001a02eb3f?xsec_token=ABySgKAR2sy1qMlvcqo5b4CsJ7x2M1xAA7Zxkh07LfLOw=&xsec_source=pc_feed)|页面标 01-06，实地日未明。列多种公共交通方案，建议多依树或普高老寨住宿。建水车价约 ¥29，与前帖不同，是否同班同站未明。评论问日落后是否还有车。|两篇均支持末段要单算。票价和日落后返程仍须问承运方或住宿方。|
+|[元阳梯田灌水期3日游全攻略](https://www.xiaohongshu.com/explore/6b00e4c00000000024030bbb?xsec_token=ABfjkpKbs9kslEzJTzcADySkUIRyB5QBtUs_SnQz-eCaM=&xsec_source=pc_feed)|页面标 11-21，具体到访日未明。列多依树清晨、坝达傍晚与爱春午前，也给了每晚 ¥200–500 的民宿概算。缺少实际订单和对应住宿日期。|用作分点调研线索。不能外推水情、客流或价格。云南省水利厅材料也显示不同梯田水量条件不一。|
+|[景迈山（2日公共交通版）](https://www.xiaohongshu.com/explore/6a2acc9b000000001603e21a?xsec_token=ABPRBvbJeGO5vg5ZQ-yGwipSr66Pzh3hJNkaGvdkXBjYk=&xsec_source=pc_feed)|编辑于 08-19，到访日未明。作者叙述从惠民上山，糯干、翁基、芒洪之间另叫车，部分段未拼到人。回程坐公交，评论仍有人询问清晨下山衔接。|单样本验证可安排村际车，但时刻和上下车点待第二样本及承运方核实。|
 
 通过 Chrome DevTools MCP 打开上述正文，能读到元阳两篇和景迈山一篇的可见评论。链接仅保留公开文章标识，脱离原浏览器后的可达性未验证。发帖日不充当到访日，样本之间价格不合并。其余候选的游客体验交叉核验、实景素材授权、实测入口坐标和住宿报价仍待补。
 
@@ -46,7 +46,7 @@
 
 34 个候选各配一张来自 Wikimedia Commons 的授权实景照片。原文件页、作者和许可见 photo-research.json 及详情页。照片只证明所示景观在其拍摄时的样貌，不能代替目标月份的实况。个别照片对应县域或山区，尚未核到具体入口或子景点。
 
-小红书原帖核验示例见 [沙溪玉津桥 11 月 29 日晨雾实况](https://www.xiaohongshu.com/explore/6b0b96af000000002b01f33d)。原帖的地点和日期明确，网页所用沙溪照片另有授权来源，二者不能混作同一次拍摄。
+小红书原帖核验示例见 [沙溪玉津桥 11 月 29 日晨雾实况](https://www.xiaohongshu.com/explore/6b0b96af000000002b01f33d?xsec_token=ABl5QlC0icOr0v-3XOqkIBx2vqSIQYYKG-nMVPGFPRk2U=&xsec_source=pc_feed)。原帖的地点和日期明确，网页所用沙溪照片另有授权来源，二者不能混作同一次拍摄。
 
 底部五条坐标直连线已移除。底部按钮现在只定位片区，并同步左侧候选筛选。具体交通廊道仍需根据出行月份、交通方式和官方班次研究后绘制。
 
@@ -64,4 +64,4 @@
 
 在 Chrome DevTools MCP 中并排打开川西和云南选点网页，检查抽屉结构、预览图尺寸和画廊。原云南版每个景点只有一张 960 像素缩略实景图。现为 27 个景点补第二张 Wikimedia Commons 授权照片，另外 7 个保持一张。图片、作者、许可和原文件页记录在 photo-research.json。34 个景点仍须逐个核照片是否对准具体子景点，尤其包含多个地点的组合卡。
 
-[玉龙雪山 11 月底公交实测原帖](https://www.xiaohongshu.com/explore/6b0bb75e000000002a00eebf)在 Chrome DevTools MCP 读到云杉坪、蓝月谷和冰川公园的当日顺序及排队经历。作者只记录了单次淡季行程，不能视为班次与等候时间承诺。
+[玉龙雪山 11 月底公交实测原帖](https://www.xiaohongshu.com/explore/6b0bb75e000000002a00eebf?xsec_token=ABl5QlC0icOr0v-3XOqkIBx_IfLE2fhZvRdSOfvJgQpoo=&xsec_source=pc_feed)在 Chrome DevTools MCP 读到云杉坪、蓝月谷和冰川公园的当日顺序及排队经历。作者只记录了单次淡季行程，不能视为班次与等候时间承诺。
