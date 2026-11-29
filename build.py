@@ -62,6 +62,10 @@ deep={
 17:'西区适合专类园和低强度游览，东区适合想看雨林与绿石林的人。官方列西门和吊桥为游客入口，东门为工作通道。时间短时集中一片，景洪往返另算。',
 18:'如果只想喝茶，普洱城区更易安排。如果目标是看古茶林与村落之间的关系，再把进山和一至两晚纳入成本。住处和想看的村寨优先配对。',
 22:'油菜花是是否值得绕行的主变量。2026年2月25日的马街实况只覆盖马街，和金鸡峰不同片区，出发前查两处自己的花情与天气。'}
+spot_details = {}
+for row in (root/'spot-details.tsv').read_text(encoding='utf-8-sig').splitlines():
+    name, highlights, decision = row.split('|')
+    spot_details[name] = (highlights, decision)
 (root/'spots').mkdir(exist_ok=True)
 for p in items:
     sid=p['id']
@@ -73,8 +77,9 @@ for p in items:
         if image.get('source'):
             credit = f' · <a href="{image["source"]}">{image["author"]}</a> · <a href="{image["license_url"]}">{image["license"]}</a>'
         photo += f'<figure><img src="{location}{image["url"]}" alt="{image["title"]}"><figcaption>{image["title"]}{credit}</figcaption></figure>'
+    highlights, decision = spot_details[p['name']]
     detail=f'<p>{deep[sid]}</p>' if sid in deep else ''
-    body=f'<main class="detail"><a href="../index.html#spot-{sid}">← 返回候选列表</a><p class="kicker">{groups[p["group"]]} · {p["grade"]}</p><h1>{p["name"]}</h1><p class="lead">{p["why"]}</p>{photo}<section><h2>值不值得留时间</h2>{detail}<p>建议留 {p["time"]}。{p["season"]}。</p></section><section><h2>从哪里进出</h2><p>参考枢纽为 {p["hub"]}。{p["access"]}。</p><p>实际班次、开放和价格按出行日再核。</p></section><section><h2>资料与现场图</h2><p><a href="{url}">{source}</a></p><p><a href="../research.md">核验范围和调研记录</a></p></section></main>'
+    body=f'<main class="detail"><a href="../index.html#spot-{sid}">← 返回候选列表</a><p class="kicker">{groups[p["group"]]} · {p["grade"]}</p><h1>{p["name"]}</h1><p class="lead">{p["why"]}</p>{photo}<section><h2>核心看点与分区</h2><p>{highlights}</p></section><section><h2>怎么取舍</h2><p>{decision}</p>{detail}<p>建议留 {p["time"]}。{p["season"]}。</p></section><section><h2>从哪里进出</h2><p>参考枢纽为 {p["hub"]}。{p["access"]}。</p><p>实际班次、开放和价格按出行日再核。</p></section><section><h2>资料与现场图</h2><p><a href="{url}">{source}</a></p><p><a href="../research.md">核验范围和调研记录</a></p></section></main>'
     write(f'spots/{sid}.html',page(p['name']+' · 云南选点',body,'../'))
 options=''.join(f'<option value="{key}">{label}</option>' for key,label in groups.items())
 cover=re.search(r'data:image/webp;base64,([A-Za-z0-9+/=]+)',(root/'legacy-itinerary.html').read_text(encoding='utf-8'))
@@ -98,8 +103,11 @@ for p in items:
         altitude=p['time'], location=p['hub'], category=cat, categoryName=categories[cat][1],
         loop=p['group'], region=groups[p['group']], grade=p['grade'], vehicle=p['access'],
         weatherDep=p['season'], photos=photos.get(sid, []),
-        core=deep.get(sid,p['why']), autumn=p['season'], weather=p['season'], traffic=p['access'],
-        tips=f'建议留 {p["time"]}。实际班次、开放和价格按出行日核对。',
+        core=spot_details[p['name']][0], autumn=p['season'], weather=p['season'], traffic=p['access'],
+        feeDetail='票价和项目价格按出行日期、具体入口和票种核对。当前未记录可复核报价。',
+        internalTransit=spot_details[p['name']][1],
+        chengduTraffic=f'参考枢纽为 {p["hub"]}。{p["access"]}',
+        tips=f'{spot_details[p["name"]][1]} 建议留 {p["time"]}。',
         source=f'<a href="{url}">{source}</a> · <a href="research.md">研究底稿</a>',
     ))
 hubs = [
