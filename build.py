@@ -46,24 +46,13 @@ sources.update({
 from hashlib import md5
 from urllib.parse import quote
 
-photo_files = {
-    9: ('Gorges du saut du tigre.jpg', '虎跳峡峡谷 · 2008-10', 'Ray Devlin', 'CC BY 2.0', 'by/2.0', False),
-    12: ('Lugu lake China Yunnan.jpg', '云南侧泸沽湖岸 · 2023-08', 'Aqu1248050', 'CC BY-SA 4.0', 'by-sa/4.0', False),
-    14: ('Yuanyang Rice Terraces (48633469617).jpg', '元阳梯田 · 2019-04，具体观景台未确认', 'David Stanley', 'CC BY 2.0', 'by/2.0', False),
-    22: ('Canola field in Luoping.JPG', '罗平油菜花田 · 具体观景点未确认', 'Fanghong', 'CC BY-SA 3.0', 'by-sa/3.0', True),
-}
-photos = {8: [dict(url='snow-mountain.webp', title='从丽江眺望玉龙雪山 · 原仓库收录')]}
-for sid, (filename, label, author, license_name, license_path, thumb) in photo_files.items():
-    filename = filename.replace(' ', '_')
-    digest = md5(filename.encode()).hexdigest()
-    name = quote(filename)
-    path = f'{digest[0]}/{digest[:2]}/{name}'
-    url = f'https://upload.wikimedia.org/wikipedia/commons/{path}'
-    if thumb:
-        url = f'https://upload.wikimedia.org/wikipedia/commons/thumb/{path}/960px-{name}'
-    photos[sid] = [dict(url=url, title=label, author=author, license=license_name,
-                       source=f'https://commons.wikimedia.org/wiki/File:{name}',
-                       license_url=f'https://creativecommons.org/licenses/{license_path}/')]
+photo_records = json.loads((root/'photo-research.json').read_text(encoding='utf-8'))
+photos = {}
+for key, image in photo_records.items():
+    sid = int(key)
+    photos[sid] = [dict(url=image['local'], title=image['title'].removeprefix('File:'),
+                        author=re.sub('<[^>]+>', '', image['artist']), license=image['license'],
+                        source=image['source'], license_url='https://commons.wikimedia.org/wiki/Commons:Reusing_content_outside_Wikimedia')]
 
 deep={
 4:'龙龛—才村适合把湖面与骑行放在一起。喜洲的价值主要是民居和田间停留。只有半天时先选一个体验，拒绝绕湖的长接驳。',
@@ -79,7 +68,7 @@ for p in items:
     source,url=sources.get(sid,('文旅部 · 云南乡村旅游线路','https://zhuanti.mct.gov.cn/yn.html'))
     photo = ''
     for image in photos.get(sid, []):
-        location = '../' if sid == 8 else ''
+        location = '../'
         credit = ''
         if image.get('source'):
             credit = f' · <a href="{image["source"]}">{image["author"]}</a> · <a href="{image["license_url"]}">{image["license"]}</a>'
@@ -118,9 +107,8 @@ hubs = [
     ['香格里拉站',27.848,99.648], ['建水站',23.686,102.861], ['西双版纳站',21.976,100.756],
     ['保山站',25.155,99.171], ['罗平站',24.91,104.31], ['普者黑站',24.017,104.09],
 ]
-corridors = dict(smallLoop=[1,4,7,10], g318=[1,13,14], g317=[1,16,17],
-                 abaLoop=[4,19,20], lixiao=[1,24,23])
-routes = {key:[[items[i-1]['lat'],items[i-1]['lon']] for i in ids] for key,ids in corridors.items()}
+# Region filters use the researched candidates and hub points. No inferred route geometry.
+routes = {}
 data = {
     'STANDALONE_PAGES': {p['id']:f'spots/{p["id"]}.html' for p in spots},
     'SPOTS_DATA': spots,

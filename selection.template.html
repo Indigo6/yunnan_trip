@@ -1149,32 +1149,16 @@
     <div class="spots-list" id="spotsList"></div>
   </div>
 
-  <!-- Bottom Route & Administrative Controls Bar -->
-  <div class="map-controls-bottom">
-    <div class="route-toggle" id="toggleBoundary">
-      <span class="route-color-dot" style="background: #3b82f6;"></span>
-      <span>🏛️ 交通枢纽</span>
-    </div>
-    <div class="route-toggle" id="toggleSmallLoop">
-      <span class="route-color-dot" style="background: #2563eb;"></span>
-      <span>滇西北 · 示意</span>
-    </div>
-    <div class="route-toggle" id="toggle318">
-      <span class="route-color-dot" style="background: #e11d48;"></span>
-      <span>滇南 · 示意</span>
-    </div>
-    <div class="route-toggle" id="toggle317">
-      <span class="route-color-dot" style="background: #d97706;"></span>
-      <span>普洱版纳 · 示意</span>
-    </div>
-    <div class="route-toggle" id="toggleAbaLoop">
-      <span class="route-color-dot" style="background: #059669;"></span>
-      <span>滇西 · 示意</span>
-    </div>
-    <div class="route-toggle" id="toggleLixiao">
-      <span class="route-color-dot" style="background: #7c3aed;"></span>
-      <span>滇东南 · 示意</span>
-    </div>
+  <div class="map-controls-bottom" id="corridorControls" aria-label="片区定位">
+    <div class="route-toggle" id="toggleBoundary"><span>📍 交通枢纽</span></div>
+    <div class="route-toggle" data-focus="northwest"><span>滇西北</span></div>
+    <div class="route-toggle" data-focus="south"><span>滇南</span></div>
+    <div class="route-toggle" data-focus="tropical"><span>普洱版纳</span></div>
+    <div class="route-toggle" data-focus="west"><span>滇西</span></div>
+    <div class="route-toggle" data-focus="east"><span>滇东南</span></div>
+    <div class="route-toggle" data-focus="northeast"><span>滇东北</span></div>
+    <div class="route-toggle" data-focus="southwest"><span>滇西南</span></div>
+    <div class="route-toggle" data-focus="center"><span>滇中</span></div>
   </div>
 
   <!-- Expanded Right Detail Drawer (Two-Column Side-by-Side) -->
@@ -1479,39 +1463,19 @@ function renderMarkers(spotsToRender) {
   });
 }
 
-// ==================== 6. ROUTE OVERLAYS ====================
-const routeLines = {
-  smallLoop: L.polyline(ROUTES_DATA.smallLoop, { color: '#2563eb', weight: 4.5, opacity: 0.85, dashArray: '8, 8' }),
-  g318: L.polyline(ROUTES_DATA.g318, { color: '#e11d48', weight: 4.5, opacity: 0.85 }),
-  g317: L.polyline(ROUTES_DATA.g317, { color: '#d97706', weight: 4.5, opacity: 0.85 }),
-  abaLoop: L.polyline(ROUTES_DATA.abaLoop, { color: '#059669', weight: 4.5, opacity: 0.85, dashArray: '6, 6' }),
-  lixiao: L.polyline(ROUTES_DATA.lixiao, { color: '#7c3aed', weight: 5, opacity: 0.9 })
-};
-
-document.getElementById('toggleSmallLoop').addEventListener('click', function() {
-  this.classList.toggle('active');
-  if (this.classList.contains('active')) routeLines.smallLoop.addTo(map);
-  else map.removeLayer(routeLines.smallLoop);
-});
-document.getElementById('toggle318').addEventListener('click', function() {
-  this.classList.toggle('active');
-  if (this.classList.contains('active')) routeLines.g318.addTo(map);
-  else map.removeLayer(routeLines.g318);
-});
-document.getElementById('toggle317').addEventListener('click', function() {
-  this.classList.toggle('active');
-  if (this.classList.contains('active')) routeLines.g317.addTo(map);
-  else map.removeLayer(routeLines.g317);
-});
-document.getElementById('toggleAbaLoop').addEventListener('click', function() {
-  this.classList.toggle('active');
-  if (this.classList.contains('active')) routeLines.abaLoop.addTo(map);
-  else map.removeLayer(routeLines.abaLoop);
-});
-document.getElementById('toggleLixiao').addEventListener('click', function() {
-  this.classList.toggle('active');
-  if (this.classList.contains('active')) routeLines.lixiao.addTo(map);
-  else map.removeLayer(routeLines.lixiao);
+// The bottom controls focus each researched region on the map.
+// They do not imply a road, rail service or confirmed travel itinerary.
+document.querySelectorAll('#corridorControls [data-focus]').forEach(control => {
+  control.addEventListener('click', () => {
+    const region = control.dataset.focus;
+    document.querySelectorAll('#corridorControls [data-focus]').forEach(item => {
+      item.classList.toggle('active', item === control);
+    });
+    const bounds = SPOTS_DATA.filter(spot => spot.loop === region).map(spot => [spot.lat, spot.lng]);
+    if (bounds.length) map.fitBounds(bounds, { padding: [55, 55], maxZoom: 10 });
+    const filter = document.querySelector(`#loopFilters [data-loop="${region}"]`);
+    if (filter) filter.click();
+  });
 });
 
 // ==================== 7. STREAMLINED SIDEBAR LOGIC ====================
