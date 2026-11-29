@@ -1124,7 +1124,7 @@
       <div class="brand-title">
         <span>🏔️ 云南全景交互地图</span>
       </div>
-      <div class="brand-subtitle" id="statsCount">24 个点位</div>
+      <div class="brand-subtitle" id="statsCount">34 个点位</div>
       <span class="sidebar-toggle-text" id="sidebarToggleLabel">☰ 列表</span>
     </div>
     <a class="itinerary-link" href="research.md" title="打开云南选点研究底稿">📖 选点研究底稿 ↗</a>
@@ -1651,7 +1651,7 @@ function getSpotPhotos(spotId) {
   if (!spot) return [];
 
   const defaultPhotos = (spot.photos && spot.photos.length > 0)
-    ? spot.photos.map(p => ({ url: p.url, title: p.title, isCustom: false }))
+    ? spot.photos.map(p => ({ url: p.url, title: p.author ? `${p.title} · ${p.author} · ${p.license}` : p.title, isCustom: false }))
     : [];
 
   let customPhotos = [];

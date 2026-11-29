@@ -31,6 +31,40 @@ sources={
 # IDs below follow the source table order.
 
 
+sources.update({
+    25: ('云南省林草局 · 大山包', 'https://lcj.yn.gov.cn/html/2026/zdlyxxgkqt_0525/76591.html'),
+    26: ('云南宣传 · 昭通取景手册', 'https://www.ynxc.gov.cn/uploadfile/s61/2024/0419/20240419093607213.pdf'),
+    27: ('云南省林草局 · 大海草山', 'https://lcj.yn.gov.cn/html/2026/zuixindongtai_0529/76617.html'),
+    28: ('文旅部 · 芒市旅游示范区', 'https://www.mct.gov.cn/wlbphone/wlbydd/xxfb/qglb/yn/202005/t20200519_853418.html'),
+    29: ('云南文旅厅 · A级景区名录', 'https://dct.yn.gov.cn/ggfw/wldt/202510/P020251023702702006221.pdf'),
+    30: ('临沧市宣传部 · 翁丁与滇红', 'https://www.ynxc.gov.cn/html/2026/ggzslm_0615/3034710.html'),
+    31: ('临沧市宣传部 · 翁丁与滇红', 'https://www.ynxc.gov.cn/html/2026/ggzslm_0615/3034710.html'),
+    32: ('元谋县政府 · 景区简介', 'https://yncxym.gov.cn/info/2333/42874.htm'),
+    33: ('云南景区汇总 · 玉溪', 'https://www.huamei.org.cn/yunnan/2023/01/29/1915.html'),
+    34: ('云南文旅规划 · 建水—石屏', 'https://swt.yn.gov.cn/gzdt/zwwj/szfwj/202205/t20220530_1896729.html'),
+})
+from hashlib import md5
+from urllib.parse import quote
+
+photo_files = {
+    9: ('Gorges du saut du tigre.jpg', '虎跳峡峡谷 · 2008-10', 'Ray Devlin', 'CC BY 2.0', 'by/2.0', False),
+    12: ('Lugu lake China Yunnan.jpg', '云南侧泸沽湖岸 · 2023-08', 'Aqu1248050', 'CC BY-SA 4.0', 'by-sa/4.0', False),
+    14: ('Yuanyang Rice Terraces (48633469617).jpg', '元阳梯田 · 2019-04，具体观景台未确认', 'David Stanley', 'CC BY 2.0', 'by/2.0', False),
+    22: ('Canola field in Luoping.JPG', '罗平油菜花田 · 具体观景点未确认', 'Fanghong', 'CC BY-SA 3.0', 'by-sa/3.0', True),
+}
+photos = {8: [dict(url='snow-mountain.webp', title='从丽江眺望玉龙雪山 · 原仓库收录')]}
+for sid, (filename, label, author, license_name, license_path, thumb) in photo_files.items():
+    filename = filename.replace(' ', '_')
+    digest = md5(filename.encode()).hexdigest()
+    name = quote(filename)
+    path = f'{digest[0]}/{digest[:2]}/{name}'
+    url = f'https://upload.wikimedia.org/wikipedia/commons/{path}'
+    if thumb:
+        url = f'https://upload.wikimedia.org/wikipedia/commons/thumb/{path}/960px-{name}'
+    photos[sid] = [dict(url=url, title=label, author=author, license=license_name,
+                       source=f'https://commons.wikimedia.org/wiki/File:{name}',
+                       license_url=f'https://creativecommons.org/licenses/{license_path}/')]
+
 deep={
 4:'龙龛—才村适合把湖面与骑行放在一起。喜洲的价值主要是民居和田间停留。只有半天时先选一个体验，拒绝绕湖的长接驳。',
 8:'优先比较冰川公园、云杉坪与只看蓝月谷三种投入。想获得近距离高山体验才值得把风、票和海拔作为专门约束，白沙是较低投入的替代。',
@@ -43,10 +77,13 @@ deep={
 for p in items:
     sid=p['id']
     source,url=sources.get(sid,('文旅部 · 云南乡村旅游线路','https://zhuanti.mct.gov.cn/yn.html'))
-    if sid==8:
-        photo='<figure><img src="../snow-mountain.webp" alt="从丽江眺望玉龙雪山"><figcaption>原仓库收录 · 从丽江眺望玉龙雪山</figcaption></figure>'
-    else:
-        photo=''
+    photo = ''
+    for image in photos.get(sid, []):
+        location = '../' if sid == 8 else ''
+        credit = ''
+        if image.get('source'):
+            credit = f' · <a href="{image["source"]}">{image["author"]}</a> · <a href="{image["license_url"]}">{image["license"]}</a>'
+        photo += f'<figure><img src="{location}{image["url"]}" alt="{image["title"]}"><figcaption>{image["title"]}{credit}</figcaption></figure>'
     detail=f'<p>{deep[sid]}</p>' if sid in deep else ''
     body=f'<main class="detail"><a href="../index.html#spot-{sid}">← 返回候选列表</a><p class="kicker">{groups[p["group"]]} · {p["grade"]}</p><h1>{p["name"]}</h1><p class="lead">{p["why"]}</p>{photo}<section><h2>值不值得留时间</h2>{detail}<p>建议留 {p["time"]}。{p["season"]}。</p></section><section><h2>从哪里进出</h2><p>参考枢纽为 {p["hub"]}。{p["access"]}。</p><p>实际班次、开放和价格按出行日再核。</p></section><section><h2>资料与现场图</h2><p><a href="{url}">{source}</a></p><p><a href="../research.md">核验范围和调研记录</a></p></section></main>'
     write(f'spots/{sid}.html',page(p['name']+' · 云南选点',body,'../'))
@@ -57,10 +94,10 @@ import base64
 categories = {
     'snow': ('🏔️', '雪山', [8, 11]),
     'lake': ('💧', '湖泊', [3, 4, 12, 23]),
-    'pass': ('🌄', '峡谷', [9, 21]),
-    'culture': ('🏯', '人文', [1, 5, 6, 7, 10, 13, 15, 16, 18, 19]),
-    'pasture': ('🌿', '田园', [14, 17, 22]),
-    'geology': ('🗿', '地质', [2, 20, 24]),
+    'pass': ('🌄', '峡谷', [9, 21, 29, 33]),
+    'culture': ('🏯', '人文', [1, 5, 6, 7, 10, 13, 15, 16, 18, 19, 26, 28, 30, 31, 34]),
+    'pasture': ('🌿', '田园', [14, 17, 22, 25, 27]),
+    'geology': ('🗿', '地质', [2, 20, 24, 32]),
 }
 spots = []
 for p in items:
@@ -71,7 +108,7 @@ for p in items:
         id=str(sid), name=p['name'], alias=p['why'], lat=p['lat'], lng=p['lon'],
         altitude=p['time'], location=p['hub'], category=cat, categoryName=categories[cat][1],
         loop=p['group'], region=groups[p['group']], grade=p['grade'], vehicle=p['access'],
-        weatherDep=p['season'], photos=[dict(url='snow-mountain.webp',title='从丽江眺望玉龙雪山')] if sid==8 else [],
+        weatherDep=p['season'], photos=photos.get(sid, []),
         core=deep.get(sid,p['why']), autumn=p['season'], weather=p['season'], traffic=p['access'],
         tips=f'建议留 {p["time"]}。实际班次、开放和价格按出行日核对。',
         source=f'<a href="{url}">{source}</a> · <a href="research.md">研究底稿</a>',
