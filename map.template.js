@@ -9,9 +9,28 @@ const markers = new Map();
 if (window.L) {
   mapElement.replaceChildren();
   map = L.map(mapElement, { scrollWheelZoom: false }).setView([25.2, 101.2], 6);
-  L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
-    maxZoom: 18, attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'
-  }).addTo(map);
+  const tileNotice = document.createElement('div');
+  tileNotice.className = 'map-notice';
+  tileNotice.setAttribute('role', 'status');
+  mapElement.after(tileNotice);
+  tileNotice.hidden = true;
+
+  const basemap = L.tileLayer('https://basemaps.cartocdn.com/light_all/{z}/{x}/{y}.png', {
+    maxZoom: 18,
+    attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> &copy; <a href="https://carto.com/attributions">CARTO</a>'
+  });
+  let loadedTiles = 0;
+  let failedTiles = 0;
+  basemap.on('loading', () => { loadedTiles = 0; failedTiles = 0; });
+  basemap.on('tileload', () => { loadedTiles++; });
+  basemap.on('tileerror', () => { failedTiles++; });
+  basemap.on('load', () => {
+    tileNotice.hidden = failedTiles === 0;
+    tileNotice.textContent = loadedTiles
+      ? '部分底图未能加载，候选点和交通枢纽仍可使用。'
+      : '底图暂不可用，仍可点选候选位置，或在下方列表查看交通和详情。';
+  });
+  basemap.addTo(map);
   layer = L.layerGroup().addTo(map);
   const hubs = [
     ['昆明站', 25.018, 102.722], ['大理站', 25.584, 100.238], ['丽江站', 26.820, 100.248],
