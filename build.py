@@ -53,10 +53,14 @@ for key, image in photo_records.items():
     photos[sid] = [dict(url=image['local'], title=image['title'].removeprefix('File:'),
                         author=re.sub('<[^>]+>', '', image['artist']), license=image['license'],
                         source=image['source'], license_url='https://commons.wikimedia.org/wiki/Commons:Reusing_content_outside_Wikimedia')]
+    for extra in image.get('gallery', []):
+        photos[sid].append(dict(url=extra['local'], title=extra['title'].removeprefix('File:'),
+                                author=extra['artist'], license=extra['license'],
+                                source=extra['source'], license_url='https://commons.wikimedia.org/wiki/Commons:Reusing_content_outside_Wikimedia'))
 
 deep={
 4:'龙龛—才村适合把湖面与骑行放在一起。喜洲的价值主要是民居和田间停留。只有半天时先选一个体验，拒绝绕湖的长接驳。',
-8:'优先比较冰川公园、云杉坪与只看蓝月谷三种投入。想获得近距离高山体验才值得把风、票和海拔作为专门约束，白沙是较低投入的替代。',
+8:'冰川公园、云杉坪与蓝月谷的索道、排队和海拔投入不同。2026 年 11 月 29 日一位公交出行游客记录了先云杉坪、再蓝月谷、最后冰川公园的走法。其大索道下站仍排了约 40 分钟，返程索道也预留了排队。此为淡季单次经历，实际游览顺序应以预约时段、风力和当日运营为准。想降低海拔与票务约束，可优先比较云杉坪和蓝月谷。',
 9:'上虎跳偏站点式观景。高路徒步对天气、体力、开放路段和行李转运另有要求。当天既要转场又要走高路时，先核接车和退出点。',
 14:'多依树和坝达给不同方向的层次，阿者科更偏村寨与梯田关系。两篇小红书正文均把新街与南沙区分开，进山后依赖当地车辆，但费用不同。评论也有没拼到车、因担心返程取消坝达的实例。若核心是清晨水面，优先住多依树步行圈，先确认傍晚返程。山路与雾可能吞掉多个观景点的时间。',
 17:'西区适合专类园和低强度游览，东区适合想看雨林与绿石林的人。官方列西门和吊桥为游客入口，东门为工作通道。时间短时集中一片，景洪往返另算。',
@@ -105,10 +109,10 @@ for p in items:
         weatherDep=p['season'], photos=photos.get(sid, []),
         core=spot_details[p['name']][0], autumn=p['season'], weather=p['season'], traffic=p['access'],
         feeDetail='票价和项目价格按出行日期、具体入口和票种核对。当前未记录可复核报价。',
-        internalTransit=spot_details[p['name']][1],
+        internalTransit=deep.get(sid, spot_details[p['name']][1]),
         chengduTraffic=f'参考枢纽为 {p["hub"]}。{p["access"]}',
         tips=f'{spot_details[p["name"]][1]} 建议留 {p["time"]}。',
-        source=f'<a href="{url}">{source}</a> · <a href="research.md">研究底稿</a>',
+        source=f'<a href="{url}">{source}</a>' + (' · <a href="https://www.xiaohongshu.com/explore/6b0bb75e000000002a00eebf">11 月 29 日游客原帖</a>' if sid == 8 else '') + ' · <a href="research.md">研究底稿</a>',
     ))
 hubs = [
     ['昆明站',25.018,102.722], ['大理站',25.584,100.238], ['丽江站',26.820,100.248],

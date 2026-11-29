@@ -5,7 +5,41 @@
     "title": "File:Southwest part of Cuihu Park, Kunming (20240214121712).jpg",
     "license": "CC BY-SA 4.0",
     "artist": "<a href=\"//commons.wikimedia.org/wiki/User:N509FZ\" title=\"User:N509FZ\">N509FZ</a>",
-    "local": "photos/1.jpg"
+    "local": "photos/1.jpg",
+    "alternatives": [
+      {
+        "title": "File:Southeast part of Cuihu Park, Kunming (20240214122512).jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Southeast_part_of_Cuihu_Park%2C_Kunming_%2820240214122512%29.jpg/1280px-Southeast_part_of_Cuihu_Park%2C_Kunming_%2820240214122512%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source": "https://commons.wikimedia.org/wiki/File:Southeast_part_of_Cuihu_Park,_Kunming_(20240214122512).jpg",
+        "license": "CC BY-SA 4.0",
+        "artist": "N509FZ"
+      },
+      {
+        "title": "File:Southeast part of Cuihu Park, Kunming (20240214124419).jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Southeast_part_of_Cuihu_Park%2C_Kunming_%2820240214124419%29.jpg/1280px-Southeast_part_of_Cuihu_Park%2C_Kunming_%2820240214124419%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source": "https://commons.wikimedia.org/wiki/File:Southeast_part_of_Cuihu_Park,_Kunming_(20240214124419).jpg",
+        "license": "CC BY-SA 4.0",
+        "artist": "N509FZ"
+      },
+      {
+        "title": "File:Bamboo forest of Cuihu Park, Kunming (20240214125109).jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Bamboo_forest_of_Cuihu_Park%2C_Kunming_%2820240214125109%29.jpg/1280px-Bamboo_forest_of_Cuihu_Park%2C_Kunming_%2820240214125109%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source": "https://commons.wikimedia.org/wiki/File:Bamboo_forest_of_Cuihu_Park,_Kunming_(20240214125109).jpg",
+        "license": "CC BY-SA 4.0",
+        "artist": "N509FZ",
+        "local": "photos/1-2.jpg"
+      }
+    ],
+    "gallery": [
+      {
+        "title": "File:Bamboo forest of Cuihu Park, Kunming (20240214125109).jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Bamboo_forest_of_Cuihu_Park%2C_Kunming_%2820240214125109%29.jpg/1280px-Bamboo_forest_of_Cuihu_Park%2C_Kunming_%2820240214125109%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source": "https://commons.wikimedia.org/wiki/File:Bamboo_forest_of_Cuihu_Park,_Kunming_(20240214125109).jpg",
+        "license": "CC BY-SA 4.0",
+        "artist": "N509FZ",
+        "local": "photos/1-2.jpg"
+      }
+    ]
   },
   "2": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Shilin_Yunnan_China_Shilin-Stone-Forest-03a.jpg/960px-Shilin_Yunnan_China_Shilin-Stone-Forest-03a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -13,7 +47,41 @@
     "title": "File:Shilin Yunnan China Shilin-Stone-Forest-03a.jpg",
     "license": "CC BY-SA 3.0",
     "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Cccefalon\" title=\"User:Cccefalon\">CEphoto, Uwe Aranas</a>",
-    "local": "photos/2.jpg"
+    "local": "photos/2.jpg",
+    "alternatives": [
+      {
+        "title": "File:Shilin Yunnan China Shilin-Stone-Forest-03.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Shilin_Yunnan_China_Shilin-Stone-Forest-03.jpg/1280px-Shilin_Yunnan_China_Shilin-Stone-Forest-03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source": "https://commons.wikimedia.org/wiki/File:Shilin_Yunnan_China_Shilin-Stone-Forest-03.jpg",
+        "license": "CC BY-SA 3.0",
+        "artist": "CEphoto, Uwe Aranas"
+      },
+      {
+        "title": "File:Shilin Yunnan China Shilin-Stone-Forest-01.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Shilin_Yunnan_China_Shilin-Stone-Forest-01.jpg/1280px-Shilin_Yunnan_China_Shilin-Stone-Forest-01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source": "https://commons.wikimedia.org/wiki/File:Shilin_Yunnan_China_Shilin-Stone-Forest-01.jpg",
+        "license": "CC BY-SA 3.0",
+        "artist": "CEphoto, Uwe Aranas",
+        "local": "photos/2-2.jpg"
+      },
+      {
+        "title": "File:Shilin Yunnan China Shilin-Stone-Forest-05.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Shilin_Yunnan_China_Shilin-Stone-Forest-05.jpg/1280px-Shilin_Yunnan_China_Shilin-Stone-Forest-05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source": "https://commons.wikimedia.org/wiki/File:Shilin_Yunnan_China_Shilin-Stone-Forest-05.jpg",
+        "license": "CC BY-SA 3.0",
+        "artist": "CEphoto, Uwe Aranas"
+      }
+    ],
+    "gallery": [
+      {
+        "title": "File:Shilin Yunnan China Shilin-Stone-Forest-01.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Shilin_Yunnan_China_Shilin-Stone-Forest-01.jpg/1280px-Shilin_Yunnan_China_Shilin-Stone-Forest-01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source": "https://commons.wikimedia.org/wiki/File:Shilin_Yunnan_China_Shilin-Stone-Forest-01.jpg",
+        "license": "CC BY-SA 3.0",
+        "artist": "CEphoto, Uwe Aranas",
+        "local": "photos/2-2.jpg"
+      }
+    ]
   },
   "3": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Black-headed_Gulls_in_Fuxian_Lake%2C_Yunnan%2C_China.jpg/960px-Black-headed_Gulls_in_Fuxian_Lake%2C_Yunnan%2C_China.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -21,7 +89,41 @@
     "title": "File:Black-headed Gulls in Fuxian Lake, Yunnan, China.jpg",
     "license": "CC BY-SA 3.0",
     "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Zhangmoon618\" title=\"User:Zhangmoon618\">Zhangmoon618</a>",
-    "local": "photos/3.jpg"
+    "local": "photos/3.jpg",
+    "alternatives": [
+      {
+        "title": "File:Sunset at Fuxian Lake (20210318185138).jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Sunset_at_Fuxian_Lake_%2820210318185138%29.jpg/1280px-Sunset_at_Fuxian_Lake_%2820210318185138%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source": "https://commons.wikimedia.org/wiki/File:Sunset_at_Fuxian_Lake_(20210318185138).jpg",
+        "license": "CC BY-SA 4.0",
+        "artist": "N509FZ",
+        "local": "photos/3-2.jpg"
+      },
+      {
+        "title": "File:Fuxian Lake 202107201.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Fuxian_Lake_202107201.jpg/1280px-Fuxian_Lake_202107201.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source": "https://commons.wikimedia.org/wiki/File:Fuxian_Lake_202107201.jpg",
+        "license": "CC BY 3.0",
+        "artist": "Huangdan2060"
+      },
+      {
+        "title": "File:Fuxian Lake after snow (20200125095701).jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Fuxian_Lake_after_snow_%2820200125095701%29.jpg/1280px-Fuxian_Lake_after_snow_%2820200125095701%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source": "https://commons.wikimedia.org/wiki/File:Fuxian_Lake_after_snow_(20200125095701).jpg",
+        "license": "CC BY-SA 4.0",
+        "artist": "N509FZ"
+      }
+    ],
+    "gallery": [
+      {
+        "title": "File:Sunset at Fuxian Lake (20210318185138).jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Sunset_at_Fuxian_Lake_%2820210318185138%29.jpg/1280px-Sunset_at_Fuxian_Lake_%2820210318185138%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source": "https://commons.wikimedia.org/wiki/File:Sunset_at_Fuxian_Lake_(20210318185138).jpg",
+        "license": "CC BY-SA 4.0",
+        "artist": "N509FZ",
+        "local": "photos/3-2.jpg"
+      }
+    ]
   },
   "4": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/20260223_Erhai_Park_in_Dali%2C_Yunnan_NW.jpg/960px-20260223_Erhai_Park_in_Dali%2C_Yunnan_NW.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -29,7 +131,34 @@
     "title": "File:20260223 Erhai Park in Dali, Yunnan NW.jpg",
     "license": "CC BY-SA 4.0",
     "artist": "<a href=\"//commons.wikimedia.org/wiki/User:%E7%A5%9D%E9%B1%BC%E8%B4%B5\" title=\"User:祝鱼贵\">Ngguls</a>",
-    "local": "photos/4.jpg"
+    "local": "photos/4.jpg",
+    "alternatives": [
+      {
+        "title": "File:And the Sky Opened! (28832266262).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/2f/And_the_Sky_Opened%21_%2828832266262%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "source": "https://commons.wikimedia.org/wiki/File:And_the_Sky_Opened!_(28832266262).jpg",
+        "license": "CC BY 2.0",
+        "artist": "Drouyn Cambridge",
+        "local": "photos/4-2.jpg"
+      },
+      {
+        "title": "File:A history of North American birds (microform) - land birds (IA cihm01317).pdf",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/A_history_of_North_American_birds_%28microform%29_-_land_birds_%28IA_cihm01317%29.pdf/page1-1280px-A_history_of_North_American_birds_%28microform%29_-_land_birds_%28IA_cihm01317%29.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source": "https://commons.wikimedia.org/wiki/File:A_history_of_North_American_birds_(microform)_-_land_birds_(IA_cihm01317).pdf",
+        "license": "Public domain",
+        "artist": "\nBaird, Spencer F., 1823-1887\nBrewer, T. M. (Thomas Mayo), 1814-1880\nRidgway, Robert, 1850-1929"
+      }
+    ],
+    "gallery": [
+      {
+        "title": "File:And the Sky Opened! (28832266262).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/2f/And_the_Sky_Opened%21_%2828832266262%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "source": "https://commons.wikimedia.org/wiki/File:And_the_Sky_Opened!_(28832266262).jpg",
+        "license": "CC BY 2.0",
+        "artist": "Drouyn Cambridge",
+        "local": "photos/4-2.jpg"
+      }
+    ]
   },
   "5": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Xizhou_03.JPG/960px-Xizhou_03.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -37,7 +166,8 @@
     "title": "File:Xizhou 03.JPG",
     "license": "Public domain",
     "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Br%C3%BCcke-Osteuropa\" class=\"mw-redirect\" title=\"User:Brücke-Osteuropa\">Brücke-Osteuropa</a>",
-    "local": "photos/5.jpg"
+    "local": "photos/5.jpg",
+    "alternatives": []
   },
   "6": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Shaxi_Village_-_panoramio_%286%29.jpg/960px-Shaxi_Village_-_panoramio_%286%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -45,7 +175,41 @@
     "title": "File:Shaxi Village - panoramio (6).jpg",
     "license": "CC BY 3.0",
     "artist": "<a rel=\"nofollow\" class=\"external text\" href=\"https://web.archive.org/web/20161029170002/http://www.panoramio.com/user/6925966?with_photo_id=105443986\">Anders Johnson</a>",
-    "local": "photos/6.jpg"
+    "local": "photos/6.jpg",
+    "alternatives": [
+      {
+        "title": "File:Shaxi Village - panoramio.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Shaxi_Village_-_panoramio.jpg/1280px-Shaxi_Village_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source": "https://commons.wikimedia.org/wiki/File:Shaxi_Village_-_panoramio.jpg",
+        "license": "CC BY 3.0",
+        "artist": "Anders Johnson",
+        "local": "photos/6-2.jpg"
+      },
+      {
+        "title": "File:Shaxi Village - panoramio (1).jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Shaxi_Village_-_panoramio_%281%29.jpg/1280px-Shaxi_Village_-_panoramio_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source": "https://commons.wikimedia.org/wiki/File:Shaxi_Village_-_panoramio_(1).jpg",
+        "license": "CC BY 3.0",
+        "artist": "Anders Johnson"
+      },
+      {
+        "title": "File:Shaxi Village - panoramio (3).jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Shaxi_Village_-_panoramio_%283%29.jpg/1280px-Shaxi_Village_-_panoramio_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source": "https://commons.wikimedia.org/wiki/File:Shaxi_Village_-_panoramio_(3).jpg",
+        "license": "CC BY 3.0",
+        "artist": "Anders Johnson"
+      }
+    ],
+    "gallery": [
+      {
+        "title": "File:Shaxi Village - panoramio.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Shaxi_Village_-_panoramio.jpg/1280px-Shaxi_Village_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source": "https://commons.wikimedia.org/wiki/File:Shaxi_Village_-_panoramio.jpg",
+        "license": "CC BY 3.0",
+        "artist": "Anders Johnson",
+        "local": "photos/6-2.jpg"
+      }
+    ]
   },
   "7": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/1_lijiang_old_town_night.jpg/960px-1_lijiang_old_town_night.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -53,7 +217,41 @@
     "title": "File:1 lijiang old town night.jpg",
     "license": "CC BY-SA 4.0",
     "artist": "chensiyuan",
-    "local": "photos/7.jpg"
+    "local": "photos/7.jpg",
+    "alternatives": [
+      {
+        "title": "File:Lijiang Yunnan Doors- in-old-town-01.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Lijiang_Yunnan_Doors-_in-old-town-01.jpg/1280px-Lijiang_Yunnan_Doors-_in-old-town-01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source": "https://commons.wikimedia.org/wiki/File:Lijiang_Yunnan_Doors-_in-old-town-01.jpg",
+        "license": "CC BY-SA 3.0",
+        "artist": "CEphoto, Uwe Aranas",
+        "local": "photos/7-2.jpg"
+      },
+      {
+        "title": "File:Lijiang Yunnan Heritage-shops-in-old-town-01.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Lijiang_Yunnan_Heritage-shops-in-old-town-01.jpg/1280px-Lijiang_Yunnan_Heritage-shops-in-old-town-01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source": "https://commons.wikimedia.org/wiki/File:Lijiang_Yunnan_Heritage-shops-in-old-town-01.jpg",
+        "license": "CC BY-SA 3.0",
+        "artist": "CEphoto, Uwe Aranas"
+      },
+      {
+        "title": "File:Lijiang Yunnan China-Firefighting-Equipment-in-Old-Town-01.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Lijiang_Yunnan_China-Firefighting-Equipment-in-Old-Town-01.jpg/1280px-Lijiang_Yunnan_China-Firefighting-Equipment-in-Old-Town-01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source": "https://commons.wikimedia.org/wiki/File:Lijiang_Yunnan_China-Firefighting-Equipment-in-Old-Town-01.jpg",
+        "license": "CC BY-SA 3.0",
+        "artist": "CEphoto, Uwe Aranas"
+      }
+    ],
+    "gallery": [
+      {
+        "title": "File:Lijiang Yunnan Doors- in-old-town-01.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Lijiang_Yunnan_Doors-_in-old-town-01.jpg/1280px-Lijiang_Yunnan_Doors-_in-old-town-01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source": "https://commons.wikimedia.org/wiki/File:Lijiang_Yunnan_Doors-_in-old-town-01.jpg",
+        "license": "CC BY-SA 3.0",
+        "artist": "CEphoto, Uwe Aranas",
+        "local": "photos/7-2.jpg"
+      }
+    ]
   },
   "8": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Lijiang_Yunnan_China_Jade-Dragon-Snow-Mountain-01.jpg/960px-Lijiang_Yunnan_China_Jade-Dragon-Snow-Mountain-01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -61,7 +259,41 @@
     "title": "File:Lijiang Yunnan China Jade-Dragon-Snow-Mountain-01.jpg",
     "license": "CC BY-SA 3.0",
     "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Cccefalon\" title=\"User:Cccefalon\">CEphoto, Uwe Aranas</a>",
-    "local": "photos/8.jpg"
+    "local": "photos/8.jpg",
+    "alternatives": [
+      {
+        "title": "File:Lijiang Yunnan China-Naxi-people-carrying-baskets-01.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Lijiang_Yunnan_China-Naxi-people-carrying-baskets-01.jpg/1280px-Lijiang_Yunnan_China-Naxi-people-carrying-baskets-01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source": "https://commons.wikimedia.org/wiki/File:Lijiang_Yunnan_China-Naxi-people-carrying-baskets-01.jpg",
+        "license": "CC BY-SA 3.0",
+        "artist": "CEphoto, Uwe Aranas"
+      },
+      {
+        "title": "File:Lijiang Yunnan China-View-of-Jade-Dragon-Mountain-01.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Lijiang_Yunnan_China-View-of-Jade-Dragon-Mountain-01.jpg/1280px-Lijiang_Yunnan_China-View-of-Jade-Dragon-Mountain-01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source": "https://commons.wikimedia.org/wiki/File:Lijiang_Yunnan_China-View-of-Jade-Dragon-Mountain-01.jpg",
+        "license": "CC BY-SA 3.0",
+        "artist": "CEphoto, Uwe Aranas",
+        "local": "photos/8-2.jpg"
+      },
+      {
+        "title": "File:Jade Dragon Snow Mountain 20260221-1.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Jade_Dragon_Snow_Mountain_20260221-1.jpg/1280px-Jade_Dragon_Snow_Mountain_20260221-1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source": "https://commons.wikimedia.org/wiki/File:Jade_Dragon_Snow_Mountain_20260221-1.jpg",
+        "license": "CC BY-SA 4.0",
+        "artist": "ShuQizhe"
+      }
+    ],
+    "gallery": [
+      {
+        "title": "File:Lijiang Yunnan China-View-of-Jade-Dragon-Mountain-01.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Lijiang_Yunnan_China-View-of-Jade-Dragon-Mountain-01.jpg/1280px-Lijiang_Yunnan_China-View-of-Jade-Dragon-Mountain-01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source": "https://commons.wikimedia.org/wiki/File:Lijiang_Yunnan_China-View-of-Jade-Dragon-Mountain-01.jpg",
+        "license": "CC BY-SA 3.0",
+        "artist": "CEphoto, Uwe Aranas",
+        "local": "photos/8-2.jpg"
+      }
+    ]
   },
   "9": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Yunnan_China_Tiger-Leaping-Gorge-06.jpg/960px-Yunnan_China_Tiger-Leaping-Gorge-06.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -69,7 +301,41 @@
     "title": "File:Yunnan China Tiger-Leaping-Gorge-06.jpg",
     "license": "CC BY-SA 3.0",
     "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Cccefalon\" title=\"User:Cccefalon\">CEphoto, Uwe Aranas</a>",
-    "local": "photos/9.jpg"
+    "local": "photos/9.jpg",
+    "alternatives": [
+      {
+        "title": "File:Yunnan China Tiger-Leaping-Gorge-05.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Yunnan_China_Tiger-Leaping-Gorge-05.jpg/1280px-Yunnan_China_Tiger-Leaping-Gorge-05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source": "https://commons.wikimedia.org/wiki/File:Yunnan_China_Tiger-Leaping-Gorge-05.jpg",
+        "license": "CC BY-SA 3.0",
+        "artist": "CEphoto, Uwe Aranas",
+        "local": "photos/9-2.jpg"
+      },
+      {
+        "title": "File:Yunnan China Tiger-Leaping-Gorge-04.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Yunnan_China_Tiger-Leaping-Gorge-04.jpg/1280px-Yunnan_China_Tiger-Leaping-Gorge-04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source": "https://commons.wikimedia.org/wiki/File:Yunnan_China_Tiger-Leaping-Gorge-04.jpg",
+        "license": "CC BY-SA 3.0",
+        "artist": "CEphoto, Uwe Aranas"
+      },
+      {
+        "title": "File:Yunnan China Tiger-Leaping-Gorge-07.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Yunnan_China_Tiger-Leaping-Gorge-07.jpg/1280px-Yunnan_China_Tiger-Leaping-Gorge-07.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source": "https://commons.wikimedia.org/wiki/File:Yunnan_China_Tiger-Leaping-Gorge-07.jpg",
+        "license": "CC BY-SA 3.0",
+        "artist": "CEphoto, Uwe Aranas"
+      }
+    ],
+    "gallery": [
+      {
+        "title": "File:Yunnan China Tiger-Leaping-Gorge-05.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Yunnan_China_Tiger-Leaping-Gorge-05.jpg/1280px-Yunnan_China_Tiger-Leaping-Gorge-05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source": "https://commons.wikimedia.org/wiki/File:Yunnan_China_Tiger-Leaping-Gorge-05.jpg",
+        "license": "CC BY-SA 3.0",
+        "artist": "CEphoto, Uwe Aranas",
+        "local": "photos/9-2.jpg"
+      }
+    ]
   },
   "10": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/20260225_Skyline_of_Dukezong_Ancient_Town_Shangri-La_01.jpg/960px-20260225_Skyline_of_Dukezong_Ancient_Town_Shangri-La_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -77,7 +343,41 @@
     "title": "File:20260225 Skyline of Dukezong Ancient Town Shangri-La 01.jpg",
     "license": "CC BY-SA 4.0",
     "artist": "<a href=\"//commons.wikimedia.org/wiki/User:%E7%A5%9D%E9%B1%BC%E8%B4%B5\" title=\"User:祝鱼贵\">祝鱼贵</a>",
-    "local": "photos/10.jpg"
+    "local": "photos/10.jpg",
+    "alternatives": [
+      {
+        "title": "File:20260225 Skyline of Dukezong Ancient Town Shangri-La 03.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/20260225_Skyline_of_Dukezong_Ancient_Town_Shangri-La_03.jpg/1280px-20260225_Skyline_of_Dukezong_Ancient_Town_Shangri-La_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source": "https://commons.wikimedia.org/wiki/File:20260225_Skyline_of_Dukezong_Ancient_Town_Shangri-La_03.jpg",
+        "license": "CC BY-SA 4.0",
+        "artist": "祝鱼贵",
+        "local": "photos/10-2.jpg"
+      },
+      {
+        "title": "File:20260225 Skyline of Dukezong Ancient Town Shangri-La 02.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/20260225_Skyline_of_Dukezong_Ancient_Town_Shangri-La_02.jpg/1280px-20260225_Skyline_of_Dukezong_Ancient_Town_Shangri-La_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source": "https://commons.wikimedia.org/wiki/File:20260225_Skyline_of_Dukezong_Ancient_Town_Shangri-La_02.jpg",
+        "license": "CC BY-SA 4.0",
+        "artist": "祝鱼贵"
+      },
+      {
+        "title": "File:20260225 Skyline of Dukezong Ancient Town Shangri-La 09.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/20260225_Skyline_of_Dukezong_Ancient_Town_Shangri-La_09.jpg/1280px-20260225_Skyline_of_Dukezong_Ancient_Town_Shangri-La_09.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source": "https://commons.wikimedia.org/wiki/File:20260225_Skyline_of_Dukezong_Ancient_Town_Shangri-La_09.jpg",
+        "license": "CC BY-SA 4.0",
+        "artist": "祝鱼贵"
+      }
+    ],
+    "gallery": [
+      {
+        "title": "File:20260225 Skyline of Dukezong Ancient Town Shangri-La 03.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/20260225_Skyline_of_Dukezong_Ancient_Town_Shangri-La_03.jpg/1280px-20260225_Skyline_of_Dukezong_Ancient_Town_Shangri-La_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source": "https://commons.wikimedia.org/wiki/File:20260225_Skyline_of_Dukezong_Ancient_Town_Shangri-La_03.jpg",
+        "license": "CC BY-SA 4.0",
+        "artist": "祝鱼贵",
+        "local": "photos/10-2.jpg"
+      }
+    ]
   },
   "11": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Meili_Snow_Mountain%2C_Deqin_County%2C_Yunnan_%28cropped%29.jpg/960px-Meili_Snow_Mountain%2C_Deqin_County%2C_Yunnan_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -85,7 +385,41 @@
     "title": "File:Meili Snow Mountain, Deqin County, Yunnan (cropped).jpg",
     "license": "CC BY 2.0",
     "artist": "<a href=\"//www.flickr.com/people/7679455@N03\" class=\"extiw\" title=\"flickruser:7679455@N03\">Kevin Poh</a>",
-    "local": "photos/11.jpg"
+    "local": "photos/11.jpg",
+    "alternatives": [
+      {
+        "title": "File:Meili Snow Mountains - R0010879.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Meili_Snow_Mountains_-_R0010879.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "source": "https://commons.wikimedia.org/wiki/File:Meili_Snow_Mountains_-_R0010879.jpg",
+        "license": "CC BY 2.5",
+        "artist": "No machine-readable author provided. Webturtle~commonswiki assumed (based on copyright claims).",
+        "local": "photos/11-2.jpg"
+      },
+      {
+        "title": "File:Meili Snow Mountain, Deqin County, Yunnan.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Meili_Snow_Mountain%2C_Deqin_County%2C_Yunnan.jpg/1280px-Meili_Snow_Mountain%2C_Deqin_County%2C_Yunnan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source": "https://commons.wikimedia.org/wiki/File:Meili_Snow_Mountain,_Deqin_County,_Yunnan.jpg",
+        "license": "CC BY 2.0",
+        "artist": "Kevin Poh"
+      },
+      {
+        "title": "File:Kawagebo 卡瓦格博, Meili Snow Mountains 梅里雪山, Yunnan, 2009 - 51993305224.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Kawagebo_%E5%8D%A1%E7%93%A6%E6%A0%BC%E5%8D%9A%2C_Meili_Snow_Mountains_%E6%A2%85%E9%87%8C%E9%9B%AA%E5%B1%B1%2C_Yunnan%2C_2009_-_51993305224.jpg/1280px-Kawagebo_%E5%8D%A1%E7%93%A6%E6%A0%BC%E5%8D%9A%2C_Meili_Snow_Mountains_%E6%A2%85%E9%87%8C%E9%9B%AA%E5%B1%B1%2C_Yunnan%2C_2009_-_51993305224.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source": "https://commons.wikimedia.org/wiki/File:Kawagebo_%E5%8D%A1%E7%93%A6%E6%A0%BC%E5%8D%9A,_Meili_Snow_Mountains_%E6%A2%85%E9%87%8C%E9%9B%AA%E5%B1%B1,_Yunnan,_2009_-_51993305224.jpg",
+        "license": "CC BY-SA 2.0",
+        "artist": "Cogburn CC"
+      }
+    ],
+    "gallery": [
+      {
+        "title": "File:Meili Snow Mountains - R0010879.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Meili_Snow_Mountains_-_R0010879.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "source": "https://commons.wikimedia.org/wiki/File:Meili_Snow_Mountains_-_R0010879.jpg",
+        "license": "CC BY 2.5",
+        "artist": "No machine-readable author provided. Webturtle~commonswiki assumed (based on copyright claims).",
+        "local": "photos/11-2.jpg"
+      }
+    ]
   },
   "12": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Lugu_Lake_from_Lige_Observation_Deck_%2820230930180236%29.jpg/960px-Lugu_Lake_from_Lige_Observation_Deck_%2820230930180236%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -93,7 +427,41 @@
     "title": "File:Lugu Lake from Lige Observation Deck (20230930180236).jpg",
     "license": "CC BY-SA 4.0",
     "artist": "<a href=\"//commons.wikimedia.org/wiki/User:N509FZ\" title=\"User:N509FZ\">N509FZ</a>",
-    "local": "photos/12.jpg"
+    "local": "photos/12.jpg",
+    "alternatives": [
+      {
+        "title": "File:Lake Lugu, Yunnan - 44579786302.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Lake_Lugu%2C_Yunnan_-_44579786302.jpg/1280px-Lake_Lugu%2C_Yunnan_-_44579786302.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source": "https://commons.wikimedia.org/wiki/File:Lake_Lugu,_Yunnan_-_44579786302.jpg",
+        "license": "CC BY-SA 2.0",
+        "artist": "Rod Waddington"
+      },
+      {
+        "title": "File:Lake Lugu, Yunnan - 52393856687.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Lake_Lugu%2C_Yunnan_-_52393856687.jpg/1280px-Lake_Lugu%2C_Yunnan_-_52393856687.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source": "https://commons.wikimedia.org/wiki/File:Lake_Lugu,_Yunnan_-_52393856687.jpg",
+        "license": "CC BY-SA 2.0",
+        "artist": "Rod Waddington"
+      },
+      {
+        "title": "File:20260226 Lover's Beach, Lugu Lake Scenic Area, Yunnan 01.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/20260226_Lover%27s_Beach%2C_Lugu_Lake_Scenic_Area%2C_Yunnan_01.jpg/1280px-20260226_Lover%27s_Beach%2C_Lugu_Lake_Scenic_Area%2C_Yunnan_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source": "https://commons.wikimedia.org/wiki/File:20260226_Lover%27s_Beach,_Lugu_Lake_Scenic_Area,_Yunnan_01.jpg",
+        "license": "CC BY-SA 4.0",
+        "artist": "祝鱼贵",
+        "local": "photos/12-2.jpg"
+      }
+    ],
+    "gallery": [
+      {
+        "title": "File:20260226 Lover's Beach, Lugu Lake Scenic Area, Yunnan 01.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/20260226_Lover%27s_Beach%2C_Lugu_Lake_Scenic_Area%2C_Yunnan_01.jpg/1280px-20260226_Lover%27s_Beach%2C_Lugu_Lake_Scenic_Area%2C_Yunnan_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source": "https://commons.wikimedia.org/wiki/File:20260226_Lover%27s_Beach,_Lugu_Lake_Scenic_Area,_Yunnan_01.jpg",
+        "license": "CC BY-SA 4.0",
+        "artist": "祝鱼贵",
+        "local": "photos/12-2.jpg"
+      }
+    ]
   },
   "13": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Jianshui_-_old_city_-_P1370486.JPG/960px-Jianshui_-_old_city_-_P1370486.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -101,7 +469,34 @@
     "title": "File:Jianshui - old city - P1370486.JPG",
     "license": "CC BY-SA 3.0",
     "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Vmenkov\" title=\"User:Vmenkov\">User:Vmenkov</a>",
-    "local": "photos/13.jpg"
+    "local": "photos/13.jpg",
+    "alternatives": [
+      {
+        "title": "File:臨安路路標 20191225114308.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/%E8%87%A8%E5%AE%89%E8%B7%AF%E8%B7%AF%E6%A8%99_20191225114308.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "source": "https://commons.wikimedia.org/wiki/File:%E8%87%A8%E5%AE%89%E8%B7%AF%E8%B7%AF%E6%A8%99_20191225114308.jpg",
+        "license": "CC BY-SA 4.0",
+        "artist": "Ping an Chang"
+      },
+      {
+        "title": "File:朝陽樓西面West facade of Chaoyang Gate 20191225114117.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/%E6%9C%9D%E9%99%BD%E6%A8%93%E8%A5%BF%E9%9D%A2West_facade_of_Chaoyang_Gate_20191225114117.jpg/1280px-%E6%9C%9D%E9%99%BD%E6%A8%93%E8%A5%BF%E9%9D%A2West_facade_of_Chaoyang_Gate_20191225114117.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source": "https://commons.wikimedia.org/wiki/File:%E6%9C%9D%E9%99%BD%E6%A8%93%E8%A5%BF%E9%9D%A2West_facade_of_Chaoyang_Gate_20191225114117.jpg",
+        "license": "CC BY-SA 4.0",
+        "artist": "Ping an Chang",
+        "local": "photos/13-2.jpg"
+      }
+    ],
+    "gallery": [
+      {
+        "title": "File:朝陽樓西面West facade of Chaoyang Gate 20191225114117.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/%E6%9C%9D%E9%99%BD%E6%A8%93%E8%A5%BF%E9%9D%A2West_facade_of_Chaoyang_Gate_20191225114117.jpg/1280px-%E6%9C%9D%E9%99%BD%E6%A8%93%E8%A5%BF%E9%9D%A2West_facade_of_Chaoyang_Gate_20191225114117.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source": "https://commons.wikimedia.org/wiki/File:%E6%9C%9D%E9%99%BD%E6%A8%93%E8%A5%BF%E9%9D%A2West_facade_of_Chaoyang_Gate_20191225114117.jpg",
+        "license": "CC BY-SA 4.0",
+        "artist": "Ping an Chang",
+        "local": "photos/13-2.jpg"
+      }
+    ]
   },
   "14": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Yuanyang_Hani_Rice_Terraces_at_Sunrise.jpg/960px-Yuanyang_Hani_Rice_Terraces_at_Sunrise.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -109,7 +504,41 @@
     "title": "File:Yuanyang Hani Rice Terraces at Sunrise.jpg",
     "license": "CC BY-SA 2.0",
     "artist": "Chiu Ho-yang",
-    "local": "photos/14.jpg"
+    "local": "photos/14.jpg",
+    "alternatives": [
+      {
+        "title": "File:Terrace field yunnan china denoised.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Terrace_field_yunnan_china_denoised.jpg/1280px-Terrace_field_yunnan_china_denoised.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source": "https://commons.wikimedia.org/wiki/File:Terrace_field_yunnan_china_denoised.jpg",
+        "license": "CC BY-SA 3.0",
+        "artist": "Jialiang Gao, www.peace-on-earth.org",
+        "local": "photos/14-2.jpg"
+      },
+      {
+        "title": "File:Yuanyang Rice Terraces (48639450842).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Yuanyang_Rice_Terraces_%2848639450842%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "source": "https://commons.wikimedia.org/wiki/File:Yuanyang_Rice_Terraces_(48639450842).jpg",
+        "license": "CC BY 2.0",
+        "artist": "David Stanley from Nanaimo, Canada"
+      },
+      {
+        "title": "File:Yuanyang Rice Terraces (48633469617).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Yuanyang_Rice_Terraces_%2848633469617%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "source": "https://commons.wikimedia.org/wiki/File:Yuanyang_Rice_Terraces_(48633469617).jpg",
+        "license": "CC BY 2.0",
+        "artist": "David Stanley from Nanaimo, Canada"
+      }
+    ],
+    "gallery": [
+      {
+        "title": "File:Terrace field yunnan china denoised.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Terrace_field_yunnan_china_denoised.jpg/1280px-Terrace_field_yunnan_china_denoised.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source": "https://commons.wikimedia.org/wiki/File:Terrace_field_yunnan_china_denoised.jpg",
+        "license": "CC BY-SA 3.0",
+        "artist": "Jialiang Gao, www.peace-on-earth.org",
+        "local": "photos/14-2.jpg"
+      }
+    ]
   },
   "15": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Bisezhai_Railway_Station_01.jpg/960px-Bisezhai_Railway_Station_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -117,7 +546,41 @@
     "title": "File:Bisezhai Railway Station 01.jpg",
     "license": "CC BY-SA 4.0",
     "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Zhangmoon618\" title=\"User:Zhangmoon618\">Zhangmoon618</a>",
-    "local": "photos/15.jpg"
+    "local": "photos/15.jpg",
+    "alternatives": [
+      {
+        "title": "File:Bisezhai Railway Station (20230405122039).jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Bisezhai_Railway_Station_%2820230405122039%29.jpg/1280px-Bisezhai_Railway_Station_%2820230405122039%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source": "https://commons.wikimedia.org/wiki/File:Bisezhai_Railway_Station_(20230405122039).jpg",
+        "license": "CC BY-SA 4.0",
+        "artist": "N509FZ",
+        "local": "photos/15-2.jpg"
+      },
+      {
+        "title": "File:Bisezhai Railway Station (20230405125903).jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Bisezhai_Railway_Station_%2820230405125903%29.jpg/1280px-Bisezhai_Railway_Station_%2820230405125903%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source": "https://commons.wikimedia.org/wiki/File:Bisezhai_Railway_Station_(20230405125903).jpg",
+        "license": "CC BY-SA 4.0",
+        "artist": "N509FZ"
+      },
+      {
+        "title": "File:Bisezhai Railway Station.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Bisezhai_Railway_Station.jpg/1280px-Bisezhai_Railway_Station.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source": "https://commons.wikimedia.org/wiki/File:Bisezhai_Railway_Station.jpg",
+        "license": "CC BY-SA 4.0",
+        "artist": "Zhangmoon618"
+      }
+    ],
+    "gallery": [
+      {
+        "title": "File:Bisezhai Railway Station (20230405122039).jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Bisezhai_Railway_Station_%2820230405122039%29.jpg/1280px-Bisezhai_Railway_Station_%2820230405122039%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source": "https://commons.wikimedia.org/wiki/File:Bisezhai_Railway_Station_(20230405122039).jpg",
+        "license": "CC BY-SA 4.0",
+        "artist": "N509FZ",
+        "local": "photos/15-2.jpg"
+      }
+    ]
   },
   "16": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Jinghong%2C_Xishuangbanna%2C_Yunnan%2C_China_-_panoramio.jpg/960px-Jinghong%2C_Xishuangbanna%2C_Yunnan%2C_China_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -125,7 +588,41 @@
     "title": "File:Jinghong, Xishuangbanna, Yunnan, China - panoramio.jpg",
     "license": "CC BY-SA 3.0",
     "artist": "<a rel=\"nofollow\" class=\"external text\" href=\"https://web.archive.org/web/20161027105302/http://www.panoramio.com/user/2884780?with_photo_id=23413542\">18600025200</a>",
-    "local": "photos/16.jpg"
+    "local": "photos/16.jpg",
+    "alternatives": [
+      {
+        "title": "File:20251226 Xishuangbanna Gasa International Airport seen from the Manguanglong Temple.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/20251226_Xishuangbanna_Gasa_International_Airport_seen_from_the_Manguanglong_Temple.jpg/1280px-20251226_Xishuangbanna_Gasa_International_Airport_seen_from_the_Manguanglong_Temple.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source": "https://commons.wikimedia.org/wiki/File:20251226_Xishuangbanna_Gasa_International_Airport_seen_from_the_Manguanglong_Temple.jpg",
+        "license": "CC BY-SA 4.0",
+        "artist": "Yumeto"
+      },
+      {
+        "title": "File:Jinghong, Xishuangbanna, Yunnan, China - panoramio - 18600025200.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/01/Jinghong%2C_Xishuangbanna%2C_Yunnan%2C_China_-_panoramio_-_18600025200.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "source": "https://commons.wikimedia.org/wiki/File:Jinghong,_Xishuangbanna,_Yunnan,_China_-_panoramio_-_18600025200.jpg",
+        "license": "CC BY-SA 3.0",
+        "artist": "18600025200"
+      },
+      {
+        "title": "File:Jinghong Xishuangbanna Daizu Yuan 20250809 091109.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Jinghong_Xishuangbanna_Daizu_Yuan_20250809_091109.jpg/1280px-Jinghong_Xishuangbanna_Daizu_Yuan_20250809_091109.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source": "https://commons.wikimedia.org/wiki/File:Jinghong_Xishuangbanna_Daizu_Yuan_20250809_091109.jpg",
+        "license": "CC BY-SA 4.0",
+        "artist": "Zhangzhugang",
+        "local": "photos/16-2.jpg"
+      }
+    ],
+    "gallery": [
+      {
+        "title": "File:Jinghong Xishuangbanna Daizu Yuan 20250809 091109.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Jinghong_Xishuangbanna_Daizu_Yuan_20250809_091109.jpg/1280px-Jinghong_Xishuangbanna_Daizu_Yuan_20250809_091109.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source": "https://commons.wikimedia.org/wiki/File:Jinghong_Xishuangbanna_Daizu_Yuan_20250809_091109.jpg",
+        "license": "CC BY-SA 4.0",
+        "artist": "Zhangzhugang",
+        "local": "photos/16-2.jpg"
+      }
+    ]
   },
   "17": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Tropical_Botanical_Garden%2C_Xishuangbanna_-_panoramio.jpg/960px-Tropical_Botanical_Garden%2C_Xishuangbanna_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -133,7 +630,41 @@
     "title": "File:Tropical Botanical Garden, Xishuangbanna - panoramio.jpg",
     "license": "CC BY-SA 3.0",
     "artist": "<a rel=\"nofollow\" class=\"external text\" href=\"https://web.archive.org/web/20161010235438/http://www.panoramio.com/user/1256083?with_photo_id=8853745\">Colin W</a>",
-    "local": "photos/17.jpg"
+    "local": "photos/17.jpg",
+    "alternatives": [
+      {
+        "title": "File:Tropical Botanical Garden, Xishuangbanna - panoramio - Colin W (1).jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Tropical_Botanical_Garden%2C_Xishuangbanna_-_panoramio_-_Colin_W_%281%29.jpg/1280px-Tropical_Botanical_Garden%2C_Xishuangbanna_-_panoramio_-_Colin_W_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source": "https://commons.wikimedia.org/wiki/File:Tropical_Botanical_Garden,_Xishuangbanna_-_panoramio_-_Colin_W_(1).jpg",
+        "license": "CC BY-SA 3.0",
+        "artist": "Colin W",
+        "local": "photos/17-2.jpg"
+      },
+      {
+        "title": "File:Tropical Botanical Garden, Xishuangbanna - panoramio - Colin W.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Tropical_Botanical_Garden%2C_Xishuangbanna_-_panoramio_-_Colin_W.jpg/1280px-Tropical_Botanical_Garden%2C_Xishuangbanna_-_panoramio_-_Colin_W.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source": "https://commons.wikimedia.org/wiki/File:Tropical_Botanical_Garden,_Xishuangbanna_-_panoramio_-_Colin_W.jpg",
+        "license": "CC BY-SA 3.0",
+        "artist": "Colin W"
+      },
+      {
+        "title": "File:Tropical Botanical Garden, Xishuangbanna - panoramio - Colin W (2).jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Tropical_Botanical_Garden%2C_Xishuangbanna_-_panoramio_-_Colin_W_%282%29.jpg/1280px-Tropical_Botanical_Garden%2C_Xishuangbanna_-_panoramio_-_Colin_W_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source": "https://commons.wikimedia.org/wiki/File:Tropical_Botanical_Garden,_Xishuangbanna_-_panoramio_-_Colin_W_(2).jpg",
+        "license": "CC BY-SA 3.0",
+        "artist": "Colin W"
+      }
+    ],
+    "gallery": [
+      {
+        "title": "File:Tropical Botanical Garden, Xishuangbanna - panoramio - Colin W (1).jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Tropical_Botanical_Garden%2C_Xishuangbanna_-_panoramio_-_Colin_W_%281%29.jpg/1280px-Tropical_Botanical_Garden%2C_Xishuangbanna_-_panoramio_-_Colin_W_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source": "https://commons.wikimedia.org/wiki/File:Tropical_Botanical_Garden,_Xishuangbanna_-_panoramio_-_Colin_W_(1).jpg",
+        "license": "CC BY-SA 3.0",
+        "artist": "Colin W",
+        "local": "photos/17-2.jpg"
+      }
+    ]
   },
   "18": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Old_Tea_Forest_of_the_Jingmai_Mountain.jpg/960px-Old_Tea_Forest_of_the_Jingmai_Mountain.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -141,7 +672,41 @@
     "title": "File:Old Tea Forest of the Jingmai Mountain.jpg",
     "license": "CC BY-SA 4.0",
     "artist": "<a href=\"//commons.wikimedia.org/wiki/User:919sth.\" title=\"User:919sth.\">919sth.</a>",
-    "local": "photos/18.jpg"
+    "local": "photos/18.jpg",
+    "alternatives": [
+      {
+        "title": "File:普洱景迈山古茶林文化景观 范围图.png",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/ca/%E6%99%AE%E6%B4%B1%E6%99%AF%E8%BF%88%E5%B1%B1%E5%8F%A4%E8%8C%B6%E6%9E%97%E6%96%87%E5%8C%96%E6%99%AF%E8%A7%82_%E8%8C%83%E5%9B%B4%E5%9B%BE.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "source": "https://commons.wikimedia.org/wiki/File:%E6%99%AE%E6%B4%B1%E6%99%AF%E8%BF%88%E5%B1%B1%E5%8F%A4%E8%8C%B6%E6%9E%97%E6%96%87%E5%8C%96%E6%99%AF%E8%A7%82_%E8%8C%83%E5%9B%B4%E5%9B%BE.png",
+        "license": "CC BY-SA 4.0",
+        "artist": "Kcx36"
+      },
+      {
+        "title": "File:澜沧 景迈山茶林古树 02.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/%E6%BE%9C%E6%B2%A7_%E6%99%AF%E8%BF%88%E5%B1%B1%E8%8C%B6%E6%9E%97%E5%8F%A4%E6%A0%91_02.jpg/1280px-%E6%BE%9C%E6%B2%A7_%E6%99%AF%E8%BF%88%E5%B1%B1%E8%8C%B6%E6%9E%97%E5%8F%A4%E6%A0%91_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source": "https://commons.wikimedia.org/wiki/File:%E6%BE%9C%E6%B2%A7_%E6%99%AF%E8%BF%88%E5%B1%B1%E8%8C%B6%E6%9E%97%E5%8F%A4%E6%A0%91_02.jpg",
+        "license": "CC BY-SA 4.0",
+        "artist": "Liuxingy",
+        "local": "photos/18-2.jpg"
+      },
+      {
+        "title": "File:澜沧 景迈山茶林古树 01.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/%E6%BE%9C%E6%B2%A7_%E6%99%AF%E8%BF%88%E5%B1%B1%E8%8C%B6%E6%9E%97%E5%8F%A4%E6%A0%91_01.jpg/1280px-%E6%BE%9C%E6%B2%A7_%E6%99%AF%E8%BF%88%E5%B1%B1%E8%8C%B6%E6%9E%97%E5%8F%A4%E6%A0%91_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source": "https://commons.wikimedia.org/wiki/File:%E6%BE%9C%E6%B2%A7_%E6%99%AF%E8%BF%88%E5%B1%B1%E8%8C%B6%E6%9E%97%E5%8F%A4%E6%A0%91_01.jpg",
+        "license": "CC BY-SA 4.0",
+        "artist": "Liuxingy"
+      }
+    ],
+    "gallery": [
+      {
+        "title": "File:澜沧 景迈山茶林古树 02.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/%E6%BE%9C%E6%B2%A7_%E6%99%AF%E8%BF%88%E5%B1%B1%E8%8C%B6%E6%9E%97%E5%8F%A4%E6%A0%91_02.jpg/1280px-%E6%BE%9C%E6%B2%A7_%E6%99%AF%E8%BF%88%E5%B1%B1%E8%8C%B6%E6%9E%97%E5%8F%A4%E6%A0%91_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source": "https://commons.wikimedia.org/wiki/File:%E6%BE%9C%E6%B2%A7_%E6%99%AF%E8%BF%88%E5%B1%B1%E8%8C%B6%E6%9E%97%E5%8F%A4%E6%A0%91_02.jpg",
+        "license": "CC BY-SA 4.0",
+        "artist": "Liuxingy",
+        "local": "photos/18-2.jpg"
+      }
+    ]
   },
   "19": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Heshun_Tengchong_-_panoramio.jpg/960px-Heshun_Tengchong_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -149,7 +714,41 @@
     "title": "File:Heshun Tengchong - panoramio.jpg",
     "license": "CC BY-SA 3.0",
     "artist": "<a rel=\"nofollow\" class=\"external text\" href=\"https://web.archive.org/web/20161020041317/http://www.panoramio.com/user/5937190?with_photo_id=53912805\">oldhouse.yin</a>",
-    "local": "photos/19.jpg"
+    "local": "photos/19.jpg",
+    "alternatives": [
+      {
+        "title": "File:Huadamen Hostel (Heshun, Tengchong County, Yunnan), far view.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Huadamen_Hostel_%28Heshun%2C_Tengchong_County%2C_Yunnan%29%2C_far_view.jpg/1280px-Huadamen_Hostel_%28Heshun%2C_Tengchong_County%2C_Yunnan%29%2C_far_view.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source": "https://commons.wikimedia.org/wiki/File:Huadamen_Hostel_(Heshun,_Tengchong_County,_Yunnan),_far_view.jpg",
+        "license": "CC BY-SA 3.0",
+        "artist": "oldhouse.yin",
+        "local": "photos/19-2.jpg"
+      },
+      {
+        "title": "File:Huadamen Hostel (Heshun, Tengchong County, Yunnan).jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Huadamen_Hostel_%28Heshun%2C_Tengchong_County%2C_Yunnan%29.jpg/1280px-Huadamen_Hostel_%28Heshun%2C_Tengchong_County%2C_Yunnan%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source": "https://commons.wikimedia.org/wiki/File:Huadamen_Hostel_(Heshun,_Tengchong_County,_Yunnan).jpg",
+        "license": "CC BY-SA 3.0",
+        "artist": "oldhouse.yin"
+      },
+      {
+        "title": "File:Huadamen Hotel(Hostel), Heshun, Tengchong - panoramio.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Huadamen_Hotel%28Hostel%29%2C_Heshun%2C_Tengchong_-_panoramio.jpg/1280px-Huadamen_Hotel%28Hostel%29%2C_Heshun%2C_Tengchong_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source": "https://commons.wikimedia.org/wiki/File:Huadamen_Hotel(Hostel),_Heshun,_Tengchong_-_panoramio.jpg",
+        "license": "CC BY-SA 3.0",
+        "artist": "oldhouse.yin"
+      }
+    ],
+    "gallery": [
+      {
+        "title": "File:Huadamen Hostel (Heshun, Tengchong County, Yunnan), far view.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Huadamen_Hostel_%28Heshun%2C_Tengchong_County%2C_Yunnan%29%2C_far_view.jpg/1280px-Huadamen_Hostel_%28Heshun%2C_Tengchong_County%2C_Yunnan%29%2C_far_view.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source": "https://commons.wikimedia.org/wiki/File:Huadamen_Hostel_(Heshun,_Tengchong_County,_Yunnan),_far_view.jpg",
+        "license": "CC BY-SA 3.0",
+        "artist": "oldhouse.yin",
+        "local": "photos/19-2.jpg"
+      }
+    ]
   },
   "20": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Rehai%2C_Tengchong_07.jpg/960px-Rehai%2C_Tengchong_07.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -157,7 +756,41 @@
     "title": "File:Rehai, Tengchong 07.jpg",
     "license": "CC BY-SA 4.0",
     "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Kcx36\" title=\"User:Kcx36\">Kcx36</a>",
-    "local": "photos/20.jpg"
+    "local": "photos/20.jpg",
+    "alternatives": [
+      {
+        "title": "File:Rehai, Tengchong 08.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Rehai%2C_Tengchong_08.jpg/1280px-Rehai%2C_Tengchong_08.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source": "https://commons.wikimedia.org/wiki/File:Rehai,_Tengchong_08.jpg",
+        "license": "CC BY-SA 4.0",
+        "artist": "Kcx36",
+        "local": "photos/20-2.jpg"
+      },
+      {
+        "title": "File:Rehai, Tengchong 01.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Rehai%2C_Tengchong_01.jpg/1280px-Rehai%2C_Tengchong_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source": "https://commons.wikimedia.org/wiki/File:Rehai,_Tengchong_01.jpg",
+        "license": "CC BY-SA 4.0",
+        "artist": "Kcx36"
+      },
+      {
+        "title": "File:Rehai, Tengchong 09.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Rehai%2C_Tengchong_09.jpg/1280px-Rehai%2C_Tengchong_09.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source": "https://commons.wikimedia.org/wiki/File:Rehai,_Tengchong_09.jpg",
+        "license": "CC BY-SA 4.0",
+        "artist": "Kcx36"
+      }
+    ],
+    "gallery": [
+      {
+        "title": "File:Rehai, Tengchong 08.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Rehai%2C_Tengchong_08.jpg/1280px-Rehai%2C_Tengchong_08.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source": "https://commons.wikimedia.org/wiki/File:Rehai,_Tengchong_08.jpg",
+        "license": "CC BY-SA 4.0",
+        "artist": "Kcx36",
+        "local": "photos/20-2.jpg"
+      }
+    ]
   },
   "21": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Nujiang_river_Bingzhongluo_1.jpg/960px-Nujiang_river_Bingzhongluo_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -165,7 +798,30 @@
     "title": "File:Nujiang river Bingzhongluo 1.jpg",
     "license": "CC BY-SA 2.0",
     "artist": "Michael Woodhead",
-    "local": "photos/21.jpg"
+    "local": "photos/21.jpg",
+    "alternatives": [
+      {
+        "title": "File:Puhua Si, Nujiang.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Puhua_Si%2C_Nujiang.jpg/1280px-Puhua_Si%2C_Nujiang.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source": "https://commons.wikimedia.org/wiki/File:Puhua_Si,_Nujiang.jpg",
+        "license": "CC BY-SA 2.0",
+        "artist": "Michael Woodhead"
+      },
+      {
+        "title": "File:Carpesium abrotanoides (GBIF 1426082254).jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Carpesium_abrotanoides_%28GBIF_1426082254%29.jpg/1280px-Carpesium_abrotanoides_%28GBIF_1426082254%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source": "https://commons.wikimedia.org/wiki/File:Carpesium_abrotanoides_(GBIF_1426082254).jpg",
+        "license": "CC0",
+        "artist": "California Academy of Sciences"
+      },
+      {
+        "title": "File:Carpesium cernuum (GBIF 1426062056).jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Carpesium_cernuum_%28GBIF_1426062056%29.jpg/1280px-Carpesium_cernuum_%28GBIF_1426062056%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source": "https://commons.wikimedia.org/wiki/File:Carpesium_cernuum_(GBIF_1426062056).jpg",
+        "license": "CC0",
+        "artist": "California Academy of Sciences"
+      }
+    ]
   },
   "22": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Luoping_-_panoramio.jpg/960px-Luoping_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -173,7 +829,41 @@
     "title": "File:Luoping - panoramio.jpg",
     "license": "CC BY 3.0",
     "artist": "<a rel=\"nofollow\" class=\"external text\" href=\"https://web.archive.org/web/20161030052709/http://www.panoramio.com/user/6925966?with_photo_id=105407314\">Anders Johnson</a>",
-    "local": "photos/22.jpg"
+    "local": "photos/22.jpg",
+    "alternatives": [
+      {
+        "title": "File:Luoping - panoramio (2).jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Luoping_-_panoramio_%282%29.jpg/1280px-Luoping_-_panoramio_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source": "https://commons.wikimedia.org/wiki/File:Luoping_-_panoramio_(2).jpg",
+        "license": "CC BY 3.0",
+        "artist": "Anders Johnson",
+        "local": "photos/22-2.jpg"
+      },
+      {
+        "title": "File:Luoping - panoramio (1).jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Luoping_-_panoramio_%281%29.jpg/1280px-Luoping_-_panoramio_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source": "https://commons.wikimedia.org/wiki/File:Luoping_-_panoramio_(1).jpg",
+        "license": "CC BY 3.0",
+        "artist": "Anders Johnson"
+      },
+      {
+        "title": "File:Canola field in Luoping.JPG",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Canola_field_in_Luoping.JPG/1280px-Canola_field_in_Luoping.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source": "https://commons.wikimedia.org/wiki/File:Canola_field_in_Luoping.JPG",
+        "license": "CC BY-SA 3.0",
+        "artist": "Fanghong"
+      }
+    ],
+    "gallery": [
+      {
+        "title": "File:Luoping - panoramio (2).jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Luoping_-_panoramio_%282%29.jpg/1280px-Luoping_-_panoramio_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source": "https://commons.wikimedia.org/wiki/File:Luoping_-_panoramio_(2).jpg",
+        "license": "CC BY 3.0",
+        "artist": "Anders Johnson",
+        "local": "photos/22-2.jpg"
+      }
+    ]
   },
   "23": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Puzhehei_in_Yunnan%2C_China.jpg/960px-Puzhehei_in_Yunnan%2C_China.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -181,7 +871,41 @@
     "title": "File:Puzhehei in Yunnan, China.jpg",
     "license": "CC BY-SA 3.0",
     "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Zhangmoon618\" title=\"User:Zhangmoon618\">Zhangmoon618</a>",
-    "local": "photos/23.jpg"
+    "local": "photos/23.jpg",
+    "alternatives": [
+      {
+        "title": "File:Puzhehei Yunnan - panoramio.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Puzhehei_Yunnan_-_panoramio.jpg/1280px-Puzhehei_Yunnan_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source": "https://commons.wikimedia.org/wiki/File:Puzhehei_Yunnan_-_panoramio.jpg",
+        "license": "CC BY 3.0",
+        "artist": "Anders Johnson",
+        "local": "photos/23-2.jpg"
+      },
+      {
+        "title": "File:Puzhehei Yunnan - panoramio (4).jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Puzhehei_Yunnan_-_panoramio_%284%29.jpg/1280px-Puzhehei_Yunnan_-_panoramio_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source": "https://commons.wikimedia.org/wiki/File:Puzhehei_Yunnan_-_panoramio_(4).jpg",
+        "license": "CC BY 3.0",
+        "artist": "Anders Johnson"
+      },
+      {
+        "title": "File:Puzhehei Yunnan - panoramio (3).jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Puzhehei_Yunnan_-_panoramio_%283%29.jpg/1280px-Puzhehei_Yunnan_-_panoramio_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source": "https://commons.wikimedia.org/wiki/File:Puzhehei_Yunnan_-_panoramio_(3).jpg",
+        "license": "CC BY 3.0",
+        "artist": "Anders Johnson"
+      }
+    ],
+    "gallery": [
+      {
+        "title": "File:Puzhehei Yunnan - panoramio.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Puzhehei_Yunnan_-_panoramio.jpg/1280px-Puzhehei_Yunnan_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source": "https://commons.wikimedia.org/wiki/File:Puzhehei_Yunnan_-_panoramio.jpg",
+        "license": "CC BY 3.0",
+        "artist": "Anders Johnson",
+        "local": "photos/23-2.jpg"
+      }
+    ]
   },
   "24": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/DJI-Honghe_Water_Town%2C_Mile_City_2026.jpg/960px-DJI-Honghe_Water_Town%2C_Mile_City_2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -189,7 +913,41 @@
     "title": "File:DJI-Honghe Water Town, Mile City 2026.jpg",
     "license": "CC BY 4.0",
     "artist": "<a href=\"//commons.wikimedia.org/wiki/User:CatOnMars\" class=\"mw-redirect\" title=\"User:CatOnMars\">User:CatOnMars</a>",
-    "local": "photos/24.jpg"
+    "local": "photos/24.jpg",
+    "alternatives": [
+      {
+        "title": "File:DJI-Huquan Water Town, Mile City 2026.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/DJI-Huquan_Water_Town%2C_Mile_City_2026.jpg/1280px-DJI-Huquan_Water_Town%2C_Mile_City_2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source": "https://commons.wikimedia.org/wiki/File:DJI-Huquan_Water_Town,_Mile_City_2026.jpg",
+        "license": "CC BY 4.0",
+        "artist": "User:CatOnMars",
+        "local": "photos/24-2.jpg"
+      },
+      {
+        "title": "File:云南万里香 Yunnan 10-Thousand Mile Fragrance CNY4 - Snack Alley, Wuhou Ci Park (1578241024).jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/%E4%BA%91%E5%8D%97%E4%B8%87%E9%87%8C%E9%A6%99_Yunnan_10-Thousand_Mile_Fragrance_CNY4_-_Snack_Alley%2C_Wuhou_Ci_Park_%281578241024%29.jpg/1280px-%E4%BA%91%E5%8D%97%E4%B8%87%E9%87%8C%E9%A6%99_Yunnan_10-Thousand_Mile_Fragrance_CNY4_-_Snack_Alley%2C_Wuhou_Ci_Park_%281578241024%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source": "https://commons.wikimedia.org/wiki/File:%E4%BA%91%E5%8D%97%E4%B8%87%E9%87%8C%E9%A6%99_Yunnan_10-Thousand_Mile_Fragrance_CNY4_-_Snack_Alley,_Wuhou_Ci_Park_(1578241024).jpg",
+        "license": "CC BY-SA 2.0",
+        "artist": "Alpha from Melbourne, Australia"
+      },
+      {
+        "title": "File:Journey from Yunnan to Assam.djvu",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Journey_from_Yunnan_to_Assam.djvu/page1-500px-Journey_from_Yunnan_to_Assam.djvu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source": "https://commons.wikimedia.org/wiki/File:Journey_from_Yunnan_to_Assam.djvu",
+        "license": "Public domain",
+        "artist": "\nYoung from GJv30"
+      }
+    ],
+    "gallery": [
+      {
+        "title": "File:DJI-Huquan Water Town, Mile City 2026.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/DJI-Huquan_Water_Town%2C_Mile_City_2026.jpg/1280px-DJI-Huquan_Water_Town%2C_Mile_City_2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source": "https://commons.wikimedia.org/wiki/File:DJI-Huquan_Water_Town,_Mile_City_2026.jpg",
+        "license": "CC BY 4.0",
+        "artist": "User:CatOnMars",
+        "local": "photos/24-2.jpg"
+      }
+    ]
   },
   "32": {
     "url": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Yuanmou_County_%28Yunnan%29_banner_Earth_Forest.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
@@ -197,7 +955,41 @@
     "title": "File:Yuanmou County (Yunnan) banner Earth Forest.jpg",
     "license": "CC BY-SA 3.0",
     "artist": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.panoramio.com/user/1734684?with_photo_id=33469332\">zhanyoun</a>",
-    "local": "photos/32.jpg"
+    "local": "photos/32.jpg",
+    "alternatives": [
+      {
+        "title": "File:Earth forest1.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Earth_forest1.jpg/1280px-Earth_forest1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source": "https://commons.wikimedia.org/wiki/File:Earth_forest1.jpg",
+        "license": "CC BY-SA 4.0",
+        "artist": "Lph4444",
+        "local": "photos/32-2.jpg"
+      },
+      {
+        "title": "File:Earth forest2.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Earth_forest2.jpg/1280px-Earth_forest2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source": "https://commons.wikimedia.org/wiki/File:Earth_forest2.jpg",
+        "license": "CC BY-SA 4.0",
+        "artist": "Lph4444"
+      },
+      {
+        "title": "File:Earth forest3.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Earth_forest3.jpg/1280px-Earth_forest3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source": "https://commons.wikimedia.org/wiki/File:Earth_forest3.jpg",
+        "license": "CC BY-SA 4.0",
+        "artist": "Lph4444"
+      }
+    ],
+    "gallery": [
+      {
+        "title": "File:Earth forest1.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Earth_forest1.jpg/1280px-Earth_forest1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source": "https://commons.wikimedia.org/wiki/File:Earth_forest1.jpg",
+        "license": "CC BY-SA 4.0",
+        "artist": "Lph4444",
+        "local": "photos/32-2.jpg"
+      }
+    ]
   },
   "25": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/%E5%A4%A7%E5%B1%B1%E5%8C%85_-_panoramio.jpg/960px-%E5%A4%A7%E5%B1%B1%E5%8C%85_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -205,7 +997,8 @@
     "title": "File:大山包 - panoramio.jpg",
     "license": "CC BY-SA 3.0",
     "artist": "<a rel=\"nofollow\" class=\"external text\" href=\"https://web.archive.org/web/20161014131337/http://www.panoramio.com/user/224632?with_photo_id=20389026\">hilloo</a>",
-    "local": "photos/25.jpg"
+    "local": "photos/25.jpg",
+    "alternatives": []
   },
   "26": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/%E8%B1%86%E6%B2%99%E5%85%B3_-_panoramio.jpg/960px-%E8%B1%86%E6%B2%99%E5%85%B3_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -213,7 +1006,8 @@
     "title": "File:豆沙关 - panoramio.jpg",
     "license": "CC BY 3.0",
     "artist": "<a rel=\"nofollow\" class=\"external text\" href=\"https://web.archive.org/web/20161025211603/http://www.panoramio.com/user/1873947?with_photo_id=75049250\">dgykx</a>",
-    "local": "photos/26.jpg"
+    "local": "photos/26.jpg",
+    "alternatives": []
   },
   "27": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/%E4%BA%91%E5%8D%97%E7%9C%81%E6%9B%B2%E9%9D%96%E5%B8%82%E4%BC%9A%E6%B3%BD%E5%8E%BF%E5%A4%A7%E6%B5%B7%E8%8D%89%E5%B1%B1_2.jpg/960px-%E4%BA%91%E5%8D%97%E7%9C%81%E6%9B%B2%E9%9D%96%E5%B8%82%E4%BC%9A%E6%B3%BD%E5%8E%BF%E5%A4%A7%E6%B5%B7%E8%8D%89%E5%B1%B1_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -221,7 +1015,8 @@
     "title": "File:云南省曲靖市会泽县大海草山 2.jpg",
     "license": "CC BY-SA 4.0",
     "artist": "<a href=\"//commons.wikimedia.org/wiki/User:%E7%B6%AD%E5%9F%BA%E5%B0%8F%E9%9C%B8%E7%8E%8B\" title=\"User:維基小霸王\">維基小霸王</a>",
-    "local": "photos/27.jpg"
+    "local": "photos/27.jpg",
+    "alternatives": []
   },
   "28": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/%E5%8B%90%E7%84%95%E5%A4%A7%E9%87%91%E5%A1%9401.jpg/960px-%E5%8B%90%E7%84%95%E5%A4%A7%E9%87%91%E5%A1%9401.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -229,7 +1024,27 @@
     "title": "File:勐焕大金塔01.jpg",
     "license": "CC BY-SA 4.0",
     "artist": "<a href=\"//commons.wikimedia.org/wiki/User:%E7%91%9E%E4%B8%BD%E6%B1%9F%E7%9A%84%E6%B2%B3%E6%B0%B4\" title=\"User:瑞丽江的河水\">瑞丽江的河水</a>",
-    "local": "photos/28.jpg"
+    "local": "photos/28.jpg",
+    "alternatives": [
+      {
+        "title": "File:- panoramio (2469).jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/-_panoramio_%282469%29.jpg/1280px--_panoramio_%282469%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source": "https://commons.wikimedia.org/wiki/File:-_panoramio_(2469).jpg",
+        "license": "CC BY 3.0",
+        "artist": "pzhui",
+        "local": "photos/28-2.jpg"
+      }
+    ],
+    "gallery": [
+      {
+        "title": "File:- panoramio (2469).jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/-_panoramio_%282469%29.jpg/1280px--_panoramio_%282469%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source": "https://commons.wikimedia.org/wiki/File:-_panoramio_(2469).jpg",
+        "license": "CC BY 3.0",
+        "artist": "pzhui",
+        "local": "photos/28-2.jpg"
+      }
+    ]
   },
   "29": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Moli_Waterfall_in_Ruili.jpg/960px-Moli_Waterfall_in_Ruili.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -237,7 +1052,8 @@
     "title": "File:Moli Waterfall in Ruili.jpg",
     "license": "CC BY 4.0",
     "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Doge24190\" title=\"User:Doge24190\">Doge24190</a>",
-    "local": "photos/29.jpg"
+    "local": "photos/29.jpg",
+    "alternatives": []
   },
   "30": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/%E7%BF%81%E4%B8%81%E8%80%81%E5%AF%A8_-_%E8%88%AA%E6%8B%8D_-_2024-10-15_04.jpg/960px-%E7%BF%81%E4%B8%81%E8%80%81%E5%AF%A8_-_%E8%88%AA%E6%8B%8D_-_2024-10-15_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -245,7 +1061,41 @@
     "title": "File:翁丁老寨 - 航拍 - 2024-10-15 04.jpg",
     "license": "CC BY-SA 4.0",
     "artist": "<a href=\"//commons.wikimedia.org/wiki/User:%E7%91%9E%E4%B8%BD%E6%B1%9F%E7%9A%84%E6%B2%B3%E6%B0%B4\" title=\"User:瑞丽江的河水\">瑞丽江的河水</a>",
-    "local": "photos/30.jpg"
+    "local": "photos/30.jpg",
+    "alternatives": [
+      {
+        "title": "File:翁丁老寨 - 航拍 - 2024-10-15 06.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/%E7%BF%81%E4%B8%81%E8%80%81%E5%AF%A8_-_%E8%88%AA%E6%8B%8D_-_2024-10-15_06.jpg/1280px-%E7%BF%81%E4%B8%81%E8%80%81%E5%AF%A8_-_%E8%88%AA%E6%8B%8D_-_2024-10-15_06.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source": "https://commons.wikimedia.org/wiki/File:%E7%BF%81%E4%B8%81%E8%80%81%E5%AF%A8_-_%E8%88%AA%E6%8B%8D_-_2024-10-15_06.jpg",
+        "license": "CC BY-SA 4.0",
+        "artist": "瑞丽江的河水",
+        "local": "photos/30-2.jpg"
+      },
+      {
+        "title": "File:翁丁老寨 - 房屋 - 2024-10-15 03.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/%E7%BF%81%E4%B8%81%E8%80%81%E5%AF%A8_-_%E6%88%BF%E5%B1%8B_-_2024-10-15_03.jpg/1280px-%E7%BF%81%E4%B8%81%E8%80%81%E5%AF%A8_-_%E6%88%BF%E5%B1%8B_-_2024-10-15_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source": "https://commons.wikimedia.org/wiki/File:%E7%BF%81%E4%B8%81%E8%80%81%E5%AF%A8_-_%E6%88%BF%E5%B1%8B_-_2024-10-15_03.jpg",
+        "license": "CC BY-SA 4.0",
+        "artist": "瑞丽江的河水"
+      },
+      {
+        "title": "File:翁丁老寨 - 舂粑粑 - 2024-10-15 02.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/%E7%BF%81%E4%B8%81%E8%80%81%E5%AF%A8_-_%E8%88%82%E7%B2%91%E7%B2%91_-_2024-10-15_02.jpg/1280px-%E7%BF%81%E4%B8%81%E8%80%81%E5%AF%A8_-_%E8%88%82%E7%B2%91%E7%B2%91_-_2024-10-15_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source": "https://commons.wikimedia.org/wiki/File:%E7%BF%81%E4%B8%81%E8%80%81%E5%AF%A8_-_%E8%88%82%E7%B2%91%E7%B2%91_-_2024-10-15_02.jpg",
+        "license": "CC BY-SA 4.0",
+        "artist": "瑞丽江的河水"
+      }
+    ],
+    "gallery": [
+      {
+        "title": "File:翁丁老寨 - 航拍 - 2024-10-15 06.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/%E7%BF%81%E4%B8%81%E8%80%81%E5%AF%A8_-_%E8%88%AA%E6%8B%8D_-_2024-10-15_06.jpg/1280px-%E7%BF%81%E4%B8%81%E8%80%81%E5%AF%A8_-_%E8%88%AA%E6%8B%8D_-_2024-10-15_06.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source": "https://commons.wikimedia.org/wiki/File:%E7%BF%81%E4%B8%81%E8%80%81%E5%AF%A8_-_%E8%88%AA%E6%8B%8D_-_2024-10-15_06.jpg",
+        "license": "CC BY-SA 4.0",
+        "artist": "瑞丽江的河水",
+        "local": "photos/30-2.jpg"
+      }
+    ]
   },
   "34": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/2026-04-30_Shiping_Ancient_City_%E7%9F%B3%E5%B1%8F%E5%8F%A4%E5%9F%8E_02.jpg/960px-2026-04-30_Shiping_Ancient_City_%E7%9F%B3%E5%B1%8F%E5%8F%A4%E5%9F%8E_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -253,7 +1103,41 @@
     "title": "File:2026-04-30 Shiping Ancient City 石屏古城 02.jpg",
     "license": "CC BY 4.0",
     "artist": "<a href=\"//commons.wikimedia.org/wiki/User:%E6%BA%90%E7%BE%A9%E4%BF%A1\" title=\"User:源義信\">源義信</a>",
-    "local": "photos/34.jpg"
+    "local": "photos/34.jpg",
+    "alternatives": [
+      {
+        "title": "File:2026-04-30 Shiping Ancient City 石屏古城 01.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/2026-04-30_Shiping_Ancient_City_%E7%9F%B3%E5%B1%8F%E5%8F%A4%E5%9F%8E_01.jpg/1280px-2026-04-30_Shiping_Ancient_City_%E7%9F%B3%E5%B1%8F%E5%8F%A4%E5%9F%8E_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source": "https://commons.wikimedia.org/wiki/File:2026-04-30_Shiping_Ancient_City_%E7%9F%B3%E5%B1%8F%E5%8F%A4%E5%9F%8E_01.jpg",
+        "license": "CC BY 4.0",
+        "artist": "源義信"
+      },
+      {
+        "title": "File:2026-04-30 Map of Shiping Ancient City 石屏古城地图.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/2026-04-30_Map_of_Shiping_Ancient_City_%E7%9F%B3%E5%B1%8F%E5%8F%A4%E5%9F%8E%E5%9C%B0%E5%9B%BE.jpg/1280px-2026-04-30_Map_of_Shiping_Ancient_City_%E7%9F%B3%E5%B1%8F%E5%8F%A4%E5%9F%8E%E5%9C%B0%E5%9B%BE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source": "https://commons.wikimedia.org/wiki/File:2026-04-30_Map_of_Shiping_Ancient_City_%E7%9F%B3%E5%B1%8F%E5%8F%A4%E5%9F%8E%E5%9C%B0%E5%9B%BE.jpg",
+        "license": "CC BY 4.0",
+        "artist": "源義信"
+      },
+      {
+        "title": "File:2026-04-30 Tonggong Gate, Shiping Ancient City 石屏古城通贡门.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/2026-04-30_Tonggong_Gate%2C_Shiping_Ancient_City_%E7%9F%B3%E5%B1%8F%E5%8F%A4%E5%9F%8E%E9%80%9A%E8%B4%A1%E9%97%A8.jpg/1280px-2026-04-30_Tonggong_Gate%2C_Shiping_Ancient_City_%E7%9F%B3%E5%B1%8F%E5%8F%A4%E5%9F%8E%E9%80%9A%E8%B4%A1%E9%97%A8.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source": "https://commons.wikimedia.org/wiki/File:2026-04-30_Tonggong_Gate,_Shiping_Ancient_City_%E7%9F%B3%E5%B1%8F%E5%8F%A4%E5%9F%8E%E9%80%9A%E8%B4%A1%E9%97%A8.jpg",
+        "license": "CC BY 4.0",
+        "artist": "源義信",
+        "local": "photos/34-2.jpg"
+      }
+    ],
+    "gallery": [
+      {
+        "title": "File:2026-04-30 Tonggong Gate, Shiping Ancient City 石屏古城通贡门.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/2026-04-30_Tonggong_Gate%2C_Shiping_Ancient_City_%E7%9F%B3%E5%B1%8F%E5%8F%A4%E5%9F%8E%E9%80%9A%E8%B4%A1%E9%97%A8.jpg/1280px-2026-04-30_Tonggong_Gate%2C_Shiping_Ancient_City_%E7%9F%B3%E5%B1%8F%E5%8F%A4%E5%9F%8E%E9%80%9A%E8%B4%A1%E9%97%A8.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source": "https://commons.wikimedia.org/wiki/File:2026-04-30_Tonggong_Gate,_Shiping_Ancient_City_%E7%9F%B3%E5%B1%8F%E5%8F%A4%E5%9F%8E%E9%80%9A%E8%B4%A1%E9%97%A8.jpg",
+        "license": "CC BY 4.0",
+        "artist": "源義信",
+        "local": "photos/34-2.jpg"
+      }
+    ]
   },
   "31": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/%E4%BA%91%E5%87%A4%E9%AB%98%E9%80%9F_-_%E5%87%A4%E5%BA%86%E6%AE%B5_-_%E8%88%AA%E6%8B%8D_-_2024-10-17_01.jpg/960px-%E4%BA%91%E5%87%A4%E9%AB%98%E9%80%9F_-_%E5%87%A4%E5%BA%86%E6%AE%B5_-_%E8%88%AA%E6%8B%8D_-_2024-10-17_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -261,7 +1145,30 @@
     "title": "File:云凤高速 - 凤庆段 - 航拍 - 2024-10-17 01.jpg",
     "license": "CC BY-SA 4.0",
     "artist": "<a href=\"//commons.wikimedia.org/wiki/User:%E7%91%9E%E4%B8%BD%E6%B1%9F%E7%9A%84%E6%B2%B3%E6%B0%B4\" title=\"User:瑞丽江的河水\">瑞丽江的河水</a>",
-    "local": "photos/31.jpg"
+    "local": "photos/31.jpg",
+    "alternatives": [
+      {
+        "title": "File:Location of Fengqing within Yunnan (China).png",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Location_of_Fengqing_within_Yunnan_%28China%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "source": "https://commons.wikimedia.org/wiki/File:Location_of_Fengqing_within_Yunnan_(China).png",
+        "license": "CC BY 3.0",
+        "artist": "Croquant"
+      },
+      {
+        "title": "File:云凤高速 - 凤庆段 - 航拍 - 2024-10-12 03.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/%E4%BA%91%E5%87%A4%E9%AB%98%E9%80%9F_-_%E5%87%A4%E5%BA%86%E6%AE%B5_-_%E8%88%AA%E6%8B%8D_-_2024-10-12_03.jpg/1280px-%E4%BA%91%E5%87%A4%E9%AB%98%E9%80%9F_-_%E5%87%A4%E5%BA%86%E6%AE%B5_-_%E8%88%AA%E6%8B%8D_-_2024-10-12_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source": "https://commons.wikimedia.org/wiki/File:%E4%BA%91%E5%87%A4%E9%AB%98%E9%80%9F_-_%E5%87%A4%E5%BA%86%E6%AE%B5_-_%E8%88%AA%E6%8B%8D_-_2024-10-12_03.jpg",
+        "license": "CC BY-SA 4.0",
+        "artist": "瑞丽江的河水"
+      },
+      {
+        "title": "File:云凤高速 - 凤庆段 - 航拍 - 2024-10-12 01.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/%E4%BA%91%E5%87%A4%E9%AB%98%E9%80%9F_-_%E5%87%A4%E5%BA%86%E6%AE%B5_-_%E8%88%AA%E6%8B%8D_-_2024-10-12_01.jpg/1280px-%E4%BA%91%E5%87%A4%E9%AB%98%E9%80%9F_-_%E5%87%A4%E5%BA%86%E6%AE%B5_-_%E8%88%AA%E6%8B%8D_-_2024-10-12_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source": "https://commons.wikimedia.org/wiki/File:%E4%BA%91%E5%87%A4%E9%AB%98%E9%80%9F_-_%E5%87%A4%E5%BA%86%E6%AE%B5_-_%E8%88%AA%E6%8B%8D_-_2024-10-12_01.jpg",
+        "license": "CC BY-SA 4.0",
+        "artist": "瑞丽江的河水"
+      }
+    ]
   },
   "33": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/%E5%93%80%E7%89%A2%E5%B1%B1_%E4%B8%9C%E5%8C%97%E4%BE%A7_2.jpg/960px-%E5%93%80%E7%89%A2%E5%B1%B1_%E4%B8%9C%E5%8C%97%E4%BE%A7_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -269,6 +1176,40 @@
     "title": "File:哀牢山 东北侧 2.jpg",
     "license": "CC BY-SA 4.0",
     "artist": "<a href=\"//commons.wikimedia.org/wiki/User:%E7%B6%AD%E5%9F%BA%E5%B0%8F%E9%9C%B8%E7%8E%8B\" title=\"User:維基小霸王\">維基小霸王</a>",
-    "local": "photos/33.jpg"
+    "local": "photos/33.jpg",
+    "alternatives": [
+      {
+        "title": "File:哀牢山 东北侧.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/%E5%93%80%E7%89%A2%E5%B1%B1_%E4%B8%9C%E5%8C%97%E4%BE%A7.jpg/1280px-%E5%93%80%E7%89%A2%E5%B1%B1_%E4%B8%9C%E5%8C%97%E4%BE%A7.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source": "https://commons.wikimedia.org/wiki/File:%E5%93%80%E7%89%A2%E5%B1%B1_%E4%B8%9C%E5%8C%97%E4%BE%A7.jpg",
+        "license": "CC BY-SA 4.0",
+        "artist": "維基小霸王",
+        "local": "photos/33-2.jpg"
+      },
+      {
+        "title": "File:1964-09 1964年 哈尼族人在哀牢山开辟梯田.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/a8/1964-09_1964%E5%B9%B4_%E5%93%88%E5%B0%BC%E6%97%8F%E4%BA%BA%E5%9C%A8%E5%93%80%E7%89%A2%E5%B1%B1%E5%BC%80%E8%BE%9F%E6%A2%AF%E7%94%B0.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "source": "https://commons.wikimedia.org/wiki/File:1964-09_1964%E5%B9%B4_%E5%93%88%E5%B0%BC%E6%97%8F%E4%BA%BA%E5%9C%A8%E5%93%80%E7%89%A2%E5%B1%B1%E5%BC%80%E8%BE%9F%E6%A2%AF%E7%94%B0.jpg",
+        "license": "Public domain",
+        "artist": "《人民画报》"
+      },
+      {
+        "title": "File:哀牢山 东北侧 3.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/%E5%93%80%E7%89%A2%E5%B1%B1_%E4%B8%9C%E5%8C%97%E4%BE%A7_3.jpg/1280px-%E5%93%80%E7%89%A2%E5%B1%B1_%E4%B8%9C%E5%8C%97%E4%BE%A7_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source": "https://commons.wikimedia.org/wiki/File:%E5%93%80%E7%89%A2%E5%B1%B1_%E4%B8%9C%E5%8C%97%E4%BE%A7_3.jpg",
+        "license": "CC BY-SA 4.0",
+        "artist": "維基小霸王"
+      }
+    ],
+    "gallery": [
+      {
+        "title": "File:哀牢山 东北侧.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/%E5%93%80%E7%89%A2%E5%B1%B1_%E4%B8%9C%E5%8C%97%E4%BE%A7.jpg/1280px-%E5%93%80%E7%89%A2%E5%B1%B1_%E4%B8%9C%E5%8C%97%E4%BE%A7.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source": "https://commons.wikimedia.org/wiki/File:%E5%93%80%E7%89%A2%E5%B1%B1_%E4%B8%9C%E5%8C%97%E4%BE%A7.jpg",
+        "license": "CC BY-SA 4.0",
+        "artist": "維基小霸王",
+        "local": "photos/33-2.jpg"
+      }
+    ]
   }
 }
